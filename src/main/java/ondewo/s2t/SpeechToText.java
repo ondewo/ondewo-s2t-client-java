@@ -421,7 +421,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * &lt;p&gt;Latency tier to use for processing an OpenAI request. Affects cost and throughput.&lt;/p&gt;
+   * Latency tier to use for processing an OpenAI request. Affects cost and throughput.
    * </pre>
    *
    * Protobuf enum {@code ondewo.s2t.ServiceTier}
@@ -626,7 +626,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * &lt;p&gt;Verbosity level for the response output.&lt;/p&gt;
+   * Verbosity level for the response output.
    * </pre>
    *
    * Protobuf enum {@code ondewo.s2t.Verbosity}
@@ -797,7 +797,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * &lt;p&gt;Effort level for reasoning models (e.g., o1, o3). Controls the trade-off between speed and quality.&lt;/p&gt;
+   * Effort level for reasoning models (e.g., o1, o3). Controls the trade-off between speed and quality.
    * </pre>
    *
    * Protobuf enum {@code ondewo.s2t.ReasoningEffort}
@@ -985,7 +985,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * &lt;p&gt;VadMethod selects the model used to split the audio stream into utterances.&lt;/p&gt;
+   * VadMethod selects the model used to split the audio stream into utterances.
    * </pre>
    *
    * Protobuf enum {@code ondewo.s2t.VadMethod}
@@ -1141,9 +1141,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   /**
    * <pre>
-   * &lt;p&gt;TsdMethod selects the model used for target-speaker detection (TSD): deciding whether a
-   * newly detected utterance came from the main speaker of the call, so that speech from anyone
-   * else (crosstalk, background speakers, barge-in) can be rejected.&lt;/p&gt;
+   * TsdMethod selects the model used for target-speaker detection (TSD): deciding whether a newly detected utterance came from the main speaker of the call, so that speech from anyone else (crosstalk, background speakers, barge-in) can be rejected.
    * </pre>
    *
    * Protobuf enum {@code ondewo.s2t.TsdMethod}
@@ -1723,7 +1721,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration for a request to transcribe audio&lt;/p&gt;
+   * Configuration for a request to transcribe audio
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscribeRequestConfig}
@@ -2917,7 +2915,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration for a request to transcribe audio&lt;/p&gt;
+     * Configuration for a request to transcribe audio
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscribeRequestConfig}
@@ -5310,7 +5308,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration for cloud provider settings for Speech-to-Text (S2T).&lt;/p&gt;
+   * Configuration for cloud provider settings for Speech-to-Text (S2T).
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfig}
@@ -5723,7 +5721,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration for cloud provider settings for Speech-to-Text (S2T).&lt;/p&gt;
+     * Configuration for cloud provider settings for Speech-to-Text (S2T).
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfig}
@@ -6755,7 +6753,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration details specific to the Amazon web service speech-to-text provider.&lt;/p&gt;
+   * Configuration details specific to the Amazon web service speech-to-text provider.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigAmazon}
@@ -7241,7 +7239,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration details specific to the Amazon web service speech-to-text provider.&lt;/p&gt;
+     * Configuration details specific to the Amazon web service speech-to-text provider.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigAmazon}
@@ -7996,7 +7994,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration details specific to the Deepgram speech-to-text provider.&lt;/p&gt;
+   * Configuration details specific to the Deepgram speech-to-text provider.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigDeepgram}
@@ -8425,7 +8423,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration details specific to the Deepgram speech-to-text provider.&lt;/p&gt;
+     * Configuration details specific to the Deepgram speech-to-text provider.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigDeepgram}
@@ -9086,7 +9084,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration details specific to the Google speech-to-text provider.&lt;/p&gt;
+   * Configuration details specific to the Google speech-to-text provider.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigGoogle}
@@ -9514,7 +9512,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration details specific to the Google speech-to-text provider.&lt;/p&gt;
+     * Configuration details specific to the Google speech-to-text provider.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigGoogle}
@@ -10112,7 +10110,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration details specific to the Microsoft Azure speech-to-text provider.&lt;/p&gt;
+   * Configuration details specific to the Microsoft Azure speech-to-text provider.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigMicrosoft}
@@ -10403,7 +10401,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration details specific to the Microsoft Azure speech-to-text provider.&lt;/p&gt;
+     * Configuration details specific to the Microsoft Azure speech-to-text provider.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudProviderConfigMicrosoft}
@@ -10831,10 +10829,25 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      * @return The returnEndOfSpeechCandidate.
      */
     boolean getReturnEndOfSpeechCandidate();
+
+    /**
+     * <pre>
+     * Optional. Whether the server reports its turn decisions on a stream (see
+     * &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt; for what is sent and when): why each utterance ended, and
+     * each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+     * diagnosis, e.g. a test console. Fixed per stream like &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later
+     * &lt;code&gt;return_options&lt;/code&gt; block replaces every return option at once and must repeat this field. Defaults to
+     * false: no decision is sent, exactly as before this field existed.
+     * </pre>
+     *
+     * <code>bool return_turn_decisions = 10;</code>
+     * @return The returnTurnDecisions.
+     */
+    boolean getReturnTurnDecisions();
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the return values of a transcribe request&lt;/p&gt;
+   * Configuration of the return values of a transcribe request
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscriptionReturnOptions}
@@ -11019,6 +11032,26 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return returnEndOfSpeechCandidate_;
     }
 
+    public static final int RETURN_TURN_DECISIONS_FIELD_NUMBER = 10;
+    private boolean returnTurnDecisions_ = false;
+    /**
+     * <pre>
+     * Optional. Whether the server reports its turn decisions on a stream (see
+     * &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt; for what is sent and when): why each utterance ended, and
+     * each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+     * diagnosis, e.g. a test console. Fixed per stream like &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later
+     * &lt;code&gt;return_options&lt;/code&gt; block replaces every return option at once and must repeat this field. Defaults to
+     * false: no decision is sent, exactly as before this field existed.
+     * </pre>
+     *
+     * <code>bool return_turn_decisions = 10;</code>
+     * @return The returnTurnDecisions.
+     */
+    @java.lang.Override
+    public boolean getReturnTurnDecisions() {
+      return returnTurnDecisions_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11060,6 +11093,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (returnEndOfSpeechCandidate_ != false) {
         output.writeBool(9, returnEndOfSpeechCandidate_);
       }
+      if (returnTurnDecisions_ != false) {
+        output.writeBool(10, returnTurnDecisions_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -11099,6 +11135,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (returnEndOfSpeechCandidate_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, returnEndOfSpeechCandidate_);
+      }
+      if (returnTurnDecisions_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, returnTurnDecisions_);
       }
       return size;
     }
@@ -11142,6 +11182,8 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           != other.getReturnWordTiming()) return false;
       if (getReturnEndOfSpeechCandidate()
           != other.getReturnEndOfSpeechCandidate()) return false;
+      if (getReturnTurnDecisions()
+          != other.getReturnTurnDecisions()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11178,6 +11220,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       hash = (37 * hash) + RETURN_END_OF_SPEECH_CANDIDATE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getReturnEndOfSpeechCandidate());
+      hash = (37 * hash) + RETURN_TURN_DECISIONS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getReturnTurnDecisions());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11277,7 +11322,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the return values of a transcribe request&lt;/p&gt;
+     * Configuration of the return values of a transcribe request
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscriptionReturnOptions}
@@ -11322,6 +11367,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         returnAlternativeWordsNr_ = 0;
         returnWordTiming_ = false;
         returnEndOfSpeechCandidate_ = false;
+        returnTurnDecisions_ = false;
         return this;
       }
 
@@ -11382,6 +11428,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.returnEndOfSpeechCandidate_ = returnEndOfSpeechCandidate_;
         }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.returnTurnDecisions_ = returnTurnDecisions_;
+        }
       }
 
       @java.lang.Override
@@ -11422,6 +11471,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.getReturnEndOfSpeechCandidate() != false) {
           setReturnEndOfSpeechCandidate(other.getReturnEndOfSpeechCandidate());
+        }
+        if (other.getReturnTurnDecisions() != false) {
+          setReturnTurnDecisions(other.getReturnTurnDecisions());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -11494,6 +11546,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 80: {
+                returnTurnDecisions_ = input.readBool();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11925,6 +11982,65 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      private boolean returnTurnDecisions_ ;
+      /**
+       * <pre>
+       * Optional. Whether the server reports its turn decisions on a stream (see
+       * &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt; for what is sent and when): why each utterance ended, and
+       * each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+       * diagnosis, e.g. a test console. Fixed per stream like &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later
+       * &lt;code&gt;return_options&lt;/code&gt; block replaces every return option at once and must repeat this field. Defaults to
+       * false: no decision is sent, exactly as before this field existed.
+       * </pre>
+       *
+       * <code>bool return_turn_decisions = 10;</code>
+       * @return The returnTurnDecisions.
+       */
+      @java.lang.Override
+      public boolean getReturnTurnDecisions() {
+        return returnTurnDecisions_;
+      }
+      /**
+       * <pre>
+       * Optional. Whether the server reports its turn decisions on a stream (see
+       * &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt; for what is sent and when): why each utterance ended, and
+       * each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+       * diagnosis, e.g. a test console. Fixed per stream like &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later
+       * &lt;code&gt;return_options&lt;/code&gt; block replaces every return option at once and must repeat this field. Defaults to
+       * false: no decision is sent, exactly as before this field existed.
+       * </pre>
+       *
+       * <code>bool return_turn_decisions = 10;</code>
+       * @param value The returnTurnDecisions to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReturnTurnDecisions(boolean value) {
+
+        returnTurnDecisions_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Optional. Whether the server reports its turn decisions on a stream (see
+       * &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt; for what is sent and when): why each utterance ended, and
+       * each verdict of the turn detector that kept an utterance open. Only used in TranscribeStream. Meant for
+       * diagnosis, e.g. a test console. Fixed per stream like &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later
+       * &lt;code&gt;return_options&lt;/code&gt; block replaces every return option at once and must repeat this field. Defaults to
+       * false: no decision is sent, exactly as before this field existed.
+       * </pre>
+       *
+       * <code>bool return_turn_decisions = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReturnTurnDecisions() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        returnTurnDecisions_ = false;
+        onChanged();
+        return this;
+      }
+
       // @@protoc_insertion_point(builder_scope:ondewo.s2t.TranscriptionReturnOptions)
     }
 
@@ -12110,7 +12226,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the options to detect utterances&lt;/p&gt;
+   * Configuration of the options to detect utterances
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.UtteranceDetectionOptions}
@@ -12657,7 +12773,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the options to detect utterances&lt;/p&gt;
+     * Configuration of the options to detect utterances
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.UtteranceDetectionOptions}
@@ -13471,7 +13587,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the post-processing options&lt;/p&gt;
+   * Configuration of the post-processing options
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.PostProcessingOptions}
@@ -13806,7 +13922,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the post-processing options&lt;/p&gt;
+     * Configuration of the post-processing options
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.PostProcessingOptions}
@@ -14471,7 +14587,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The transcription message&lt;/p&gt;
+   * The transcription message
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Transcription}
@@ -14914,7 +15030,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The transcription message&lt;/p&gt;
+     * The transcription message
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Transcription}
@@ -16079,7 +16195,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The alternative transcription message&lt;/p&gt;
+   * The alternative transcription message
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscriptionAlternative}
@@ -16446,7 +16562,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The alternative transcription message&lt;/p&gt;
+     * The alternative transcription message
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscriptionAlternative}
@@ -17276,7 +17392,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;WordDetail provides word-specific information for recognized words.&lt;/p&gt;
+   * WordDetail provides word-specific information for recognized words.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.WordDetail}
@@ -17696,7 +17812,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;WordDetail provides word-specific information for recognized words.&lt;/p&gt;
+     * WordDetail provides word-specific information for recognized words.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.WordDetail}
@@ -18560,7 +18676,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The word alternative message&lt;/p&gt;
+   * The word alternative message
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.WordAlternative}
@@ -18842,7 +18958,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The word alternative message&lt;/p&gt;
+     * The word alternative message
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.WordAlternative}
@@ -19244,7 +19360,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Request to transcribe an audio stream&lt;/p&gt;
+   * Request to transcribe an audio stream
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscribeStreamRequest}
@@ -19576,7 +19692,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Request to transcribe an audio stream&lt;/p&gt;
+     * Request to transcribe an audio stream
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscribeStreamRequest}
@@ -20249,6 +20365,51 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     /**
      * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     * @return Whether the turnDecision field is set.
+     */
+    boolean hasTurnDecision();
+    /**
+     * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     * @return The turnDecision.
+     */
+    ondewo.s2t.SpeechToText.TurnDecision getTurnDecision();
+    /**
+     * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     */
+    ondewo.s2t.SpeechToText.TurnDecisionOrBuilder getTurnDecisionOrBuilder();
+
+    /**
+     * <pre>
      * The configuration for the transcription
      * </pre>
      *
@@ -20278,7 +20439,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The response message of a stream transcription&lt;/p&gt;
+   * The response message of a stream transcription
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscribeStreamResponse}
@@ -20325,6 +20486,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               ondewo.s2t.SpeechToText.TranscribeStreamResponse.class, ondewo.s2t.SpeechToText.TranscribeStreamResponse.Builder.class);
     }
 
+    private int bitField0_;
     private int oneofConfigCase_ = 0;
     @SuppressWarnings("serial")
     private java.lang.Object oneofConfig_;
@@ -20575,6 +20737,62 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return endOfSpeechCandidate_;
     }
 
+    public static final int TURN_DECISION_FIELD_NUMBER = 10;
+    private ondewo.s2t.SpeechToText.TurnDecision turnDecision_;
+    /**
+     * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     * @return Whether the turnDecision field is set.
+     */
+    @java.lang.Override
+    public boolean hasTurnDecision() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     * @return The turnDecision.
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.TurnDecision getTurnDecision() {
+      return turnDecision_ == null ? ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance() : turnDecision_;
+    }
+    /**
+     * <pre>
+     * The server's decision about the caller's turn on this chunk. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+     * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+     * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+     * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+     * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+     * otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.TurnDecisionOrBuilder getTurnDecisionOrBuilder() {
+      return turnDecision_ == null ? ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance() : turnDecision_;
+    }
+
     public static final int CONFIG_FIELD_NUMBER = 8;
     /**
      * <pre>
@@ -20659,6 +20877,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (endOfSpeechCandidate_ != false) {
         output.writeBool(9, endOfSpeechCandidate_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(10, getTurnDecision());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -20703,6 +20924,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, endOfSpeechCandidate_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getTurnDecision());
+      }
       return size;
     }
     @java.lang.Override
@@ -20744,6 +20969,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           .equals(other.getAudioUuid())) return false;
       if (getEndOfSpeechCandidate()
           != other.getEndOfSpeechCandidate()) return false;
+      if (hasTurnDecision() != other.hasTurnDecision()) return false;
+      if (hasTurnDecision()) {
+        if (!getTurnDecision()
+            .equals(other.getTurnDecision())) return false;
+      }
       if (!getOneofConfigCase().equals(other.getOneofConfigCase())) return false;
       switch (oneofConfigCase_) {
         case 8:
@@ -20787,6 +21017,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       hash = (37 * hash) + END_OF_SPEECH_CANDIDATE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getEndOfSpeechCandidate());
+      if (hasTurnDecision()) {
+        hash = (37 * hash) + TURN_DECISION_FIELD_NUMBER;
+        hash = (53 * hash) + getTurnDecision().hashCode();
+      }
       switch (oneofConfigCase_) {
         case 8:
           hash = (37 * hash) + CONFIG_FIELD_NUMBER;
@@ -20894,7 +21128,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The response message of a stream transcription&lt;/p&gt;
+     * The response message of a stream transcription
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscribeStreamResponse}
@@ -20918,13 +21152,20 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
       // Construct using ondewo.s2t.SpeechToText.TranscribeStreamResponse.newBuilder()
       private Builder() {
-
+        maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
-
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage
+                .alwaysUseFieldBuilders) {
+          internalGetTranscriptionsFieldBuilder();
+          internalGetTurnDecisionFieldBuilder();
+        }
       }
       @java.lang.Override
       public Builder clear() {
@@ -20944,6 +21185,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         utteranceStart_ = false;
         audioUuid_ = "";
         endOfSpeechCandidate_ = false;
+        turnDecision_ = null;
+        if (turnDecisionBuilder_ != null) {
+          turnDecisionBuilder_.dispose();
+          turnDecisionBuilder_ = null;
+        }
         if (configBuilder_ != null) {
           configBuilder_.clear();
         }
@@ -21017,6 +21263,14 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.endOfSpeechCandidate_ = endOfSpeechCandidate_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.turnDecision_ = turnDecisionBuilder_ == null
+              ? turnDecision_
+              : turnDecisionBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       private void buildPartialOneofs(ondewo.s2t.SpeechToText.TranscribeStreamResponse result) {
@@ -21088,6 +21342,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.getEndOfSpeechCandidate() != false) {
           setEndOfSpeechCandidate(other.getEndOfSpeechCandidate());
+        }
+        if (other.hasTurnDecision()) {
+          mergeTurnDecision(other.getTurnDecision());
         }
         switch (other.getOneofConfigCase()) {
           case CONFIG: {
@@ -21179,6 +21436,13 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 72
+              case 82: {
+                input.readMessage(
+                    internalGetTurnDecisionFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -21915,6 +22179,217 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      private ondewo.s2t.SpeechToText.TurnDecision turnDecision_;
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.TurnDecision, ondewo.s2t.SpeechToText.TurnDecision.Builder, ondewo.s2t.SpeechToText.TurnDecisionOrBuilder> turnDecisionBuilder_;
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       * @return Whether the turnDecision field is set.
+       */
+      public boolean hasTurnDecision() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       * @return The turnDecision.
+       */
+      public ondewo.s2t.SpeechToText.TurnDecision getTurnDecision() {
+        if (turnDecisionBuilder_ == null) {
+          return turnDecision_ == null ? ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance() : turnDecision_;
+        } else {
+          return turnDecisionBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public Builder setTurnDecision(ondewo.s2t.SpeechToText.TurnDecision value) {
+        if (turnDecisionBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          turnDecision_ = value;
+        } else {
+          turnDecisionBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public Builder setTurnDecision(
+          ondewo.s2t.SpeechToText.TurnDecision.Builder builderForValue) {
+        if (turnDecisionBuilder_ == null) {
+          turnDecision_ = builderForValue.build();
+        } else {
+          turnDecisionBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public Builder mergeTurnDecision(ondewo.s2t.SpeechToText.TurnDecision value) {
+        if (turnDecisionBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0) &&
+            turnDecision_ != null &&
+            turnDecision_ != ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance()) {
+            getTurnDecisionBuilder().mergeFrom(value);
+          } else {
+            turnDecision_ = value;
+          }
+        } else {
+          turnDecisionBuilder_.mergeFrom(value);
+        }
+        if (turnDecision_ != null) {
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public Builder clearTurnDecision() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        turnDecision_ = null;
+        if (turnDecisionBuilder_ != null) {
+          turnDecisionBuilder_.dispose();
+          turnDecisionBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public ondewo.s2t.SpeechToText.TurnDecision.Builder getTurnDecisionBuilder() {
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return internalGetTurnDecisionFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      public ondewo.s2t.SpeechToText.TurnDecisionOrBuilder getTurnDecisionOrBuilder() {
+        if (turnDecisionBuilder_ != null) {
+          return turnDecisionBuilder_.getMessageOrBuilder();
+        } else {
+          return turnDecision_ == null ?
+              ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance() : turnDecision_;
+        }
+      }
+      /**
+       * <pre>
+       * The server's decision about the caller's turn on this chunk. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_turn_decisions&lt;/code&gt;: on every final, saying why the utterance ended,
+       * and on every chunk where the turn detector kept the utterance open (not finished, no verdict, the dictation
+       * guard, a hold), including each new verdict of a detector that is asked again while the utterance is held. With
+       * non-final results on it rides on the response the server sends for that chunk anyway; where the chunk would send
+       * nothing, one non-final response carries it with the text so far in &lt;code&gt;transcriptions&lt;/code&gt;. Unset
+       * otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision turn_decision = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.TurnDecision, ondewo.s2t.SpeechToText.TurnDecision.Builder, ondewo.s2t.SpeechToText.TurnDecisionOrBuilder> 
+          internalGetTurnDecisionFieldBuilder() {
+        if (turnDecisionBuilder_ == null) {
+          turnDecisionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              ondewo.s2t.SpeechToText.TurnDecision, ondewo.s2t.SpeechToText.TurnDecision.Builder, ondewo.s2t.SpeechToText.TurnDecisionOrBuilder>(
+                  getTurnDecision(),
+                  getParentForChildren(),
+                  isClean());
+          turnDecision_ = null;
+        }
+        return turnDecisionBuilder_;
+      }
+
       private com.google.protobuf.SingleFieldBuilder<
           ondewo.s2t.SpeechToText.TranscribeRequestConfig, ondewo.s2t.SpeechToText.TranscribeRequestConfig.Builder, ondewo.s2t.SpeechToText.TranscribeRequestConfigOrBuilder> configBuilder_;
       /**
@@ -22144,6 +22619,1579 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   }
 
+  public interface TurnDecisionOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ondewo.s2t.TurnDecision)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * What the server decided.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+     * @return The enum numeric value on the wire for outcome.
+     */
+    int getOutcomeValue();
+    /**
+     * <pre>
+     * What the server decided.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+     * @return The outcome.
+     */
+    ondewo.s2t.SpeechToText.TurnDecision.Outcome getOutcome();
+
+    /**
+     * <pre>
+     * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+     * @return The enum numeric value on the wire for turnDetector.
+     */
+    int getTurnDetectorValue();
+    /**
+     * <pre>
+     * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+     * @return The turnDetector.
+     */
+    ondewo.s2t.SpeechToText.TurnDecision.TurnDetector getTurnDetector();
+
+    /**
+     * <pre>
+     * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+     * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+     * a final the detector was not asked for carry none.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability = 3;</code>
+     * @return Whether the endOfTurnProbability field is set.
+     */
+    boolean hasEndOfTurnProbability();
+    /**
+     * <pre>
+     * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+     * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+     * a final the detector was not asked for carry none.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability = 3;</code>
+     * @return The endOfTurnProbability.
+     */
+    float getEndOfTurnProbability();
+
+    /**
+     * <pre>
+     * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability_threshold = 4;</code>
+     * @return Whether the endOfTurnProbabilityThreshold field is set.
+     */
+    boolean hasEndOfTurnProbabilityThreshold();
+    /**
+     * <pre>
+     * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability_threshold = 4;</code>
+     * @return The endOfTurnProbabilityThreshold.
+     */
+    float getEndOfTurnProbabilityThreshold();
+
+    /**
+     * <pre>
+     * Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+     * chunk. 0 while the caller is still speaking (e.g. &lt;code&gt;OUTCOME_MAX_UTTERANCE_DURATION&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>float silence_seconds = 5;</code>
+     * @return The silenceSeconds.
+     */
+    float getSilenceSeconds();
+  }
+  /**
+   * <pre>
+   * TurnDecision is what the server decided about the caller's turn on one chunk of a stream (see &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt;): why an utterance ended, or why it was kept open.
+   * </pre>
+   *
+   * Protobuf type {@code ondewo.s2t.TurnDecision}
+   */
+  public static final class TurnDecision extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:ondewo.s2t.TurnDecision)
+      TurnDecisionOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 35,
+        /* patch= */ 1,
+        /* suffix= */ "",
+        "TurnDecision");
+    }
+    // Use TurnDecision.newBuilder() to construct.
+    private TurnDecision(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private TurnDecision() {
+      outcome_ = 0;
+      turnDetector_ = 0;
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              ondewo.s2t.SpeechToText.TurnDecision.class, ondewo.s2t.SpeechToText.TurnDecision.Builder.class);
+    }
+
+    /**
+     * <pre>
+     * What the server decided.
+     * </pre>
+     *
+     * Protobuf enum {@code ondewo.s2t.TurnDecision.Outcome}
+     */
+    public enum Outcome
+        implements com.google.protobuf.ProtocolMessageEnum {
+      /**
+       * <pre>
+       * Unspecified. Never sent.
+       * </pre>
+       *
+       * <code>OUTCOME_UNSPECIFIED = 0;</code>
+       */
+      OUTCOME_UNSPECIFIED(0),
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn not finished. The utterance stays open until the caller speaks
+       * again or the silence reaches &lt;code&gt;TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>OUTCOME_NOT_FINISHED = 1;</code>
+       */
+      OUTCOME_NOT_FINISHED(1),
+      /**
+       * <pre>
+       * Not final: the turn detector gave no usable verdict (unreachable, too late or an unusable answer), which
+       * counts as not finished.
+       * </pre>
+       *
+       * <code>OUTCOME_NO_VERDICT = 2;</code>
+       */
+      OUTCOME_NO_VERDICT(2),
+      /**
+       * <pre>
+       * Not final: the text stops in the middle of a dictated value (a number, an IBAN, ...), so the turn counts as
+       * not finished without asking the turn detector.
+       * </pre>
+       *
+       * <code>OUTCOME_DICTATION_GUARD = 3;</code>
+       */
+      OUTCOME_DICTATION_GUARD(3),
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn finished, but with a probability inside a hold band, so the
+       * utterance is held for the band's silence before it is committed.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_UNCERTAIN = 4;</code>
+       */
+      OUTCOME_HOLD_UNCERTAIN(4),
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn finished, committed only after the minimum endpointing delay of
+       * silence.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_MIN_DELAY = 5;</code>
+       */
+      OUTCOME_HOLD_MIN_DELAY(5),
+      /**
+       * <pre>
+       * Final: the turn detector judged the turn finished.
+       * </pre>
+       *
+       * <code>OUTCOME_FINISHED = 6;</code>
+       */
+      OUTCOME_FINISHED(6),
+      /**
+       * <pre>
+       * Final: a hold (&lt;code&gt;OUTCOME_HOLD_UNCERTAIN&lt;/code&gt;, &lt;code&gt;OUTCOME_HOLD_MIN_DELAY&lt;/code&gt;) ran out in silence.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_ELAPSED = 7;</code>
+       */
+      OUTCOME_HOLD_ELAPSED(7),
+      /**
+       * <pre>
+       * Final: after a turn kept open as not finished, the silence reached
+       * &lt;code&gt;TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>OUTCOME_SILENCE_LIMIT = 8;</code>
+       */
+      OUTCOME_SILENCE_LIMIT(8),
+      /**
+       * <pre>
+       * Final: the voice activity detection found the end of speech (&lt;code&gt;min_duration_off&lt;/code&gt; of silence) and no
+       * turn detector was asked: there is no turn detection on the stream (&lt;code&gt;turn_detector&lt;/code&gt; is
+       * &lt;code&gt;TURN_DETECTOR_UNSPECIFIED&lt;/code&gt;), or the audio after the last partial window was too short or too
+       * quiet to judge.
+       * </pre>
+       *
+       * <code>OUTCOME_END_OF_SPEECH = 9;</code>
+       */
+      OUTCOME_END_OF_SPEECH(9),
+      /**
+       * <pre>
+       * Final: the utterance reached the server's maximum utterance duration.
+       * </pre>
+       *
+       * <code>OUTCOME_MAX_UTTERANCE_DURATION = 10;</code>
+       */
+      OUTCOME_MAX_UTTERANCE_DURATION(10),
+      /**
+       * <pre>
+       * Final: the stream ended during the utterance.
+       * </pre>
+       *
+       * <code>OUTCOME_END_OF_STREAM = 11;</code>
+       */
+      OUTCOME_END_OF_STREAM(11),
+      UNRECOGNIZED(-1),
+      ;
+
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 35,
+          /* patch= */ 1,
+          /* suffix= */ "",
+          "Outcome");
+      }
+      /**
+       * <pre>
+       * Unspecified. Never sent.
+       * </pre>
+       *
+       * <code>OUTCOME_UNSPECIFIED = 0;</code>
+       */
+      public static final int OUTCOME_UNSPECIFIED_VALUE = 0;
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn not finished. The utterance stays open until the caller speaks
+       * again or the silence reaches &lt;code&gt;TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>OUTCOME_NOT_FINISHED = 1;</code>
+       */
+      public static final int OUTCOME_NOT_FINISHED_VALUE = 1;
+      /**
+       * <pre>
+       * Not final: the turn detector gave no usable verdict (unreachable, too late or an unusable answer), which
+       * counts as not finished.
+       * </pre>
+       *
+       * <code>OUTCOME_NO_VERDICT = 2;</code>
+       */
+      public static final int OUTCOME_NO_VERDICT_VALUE = 2;
+      /**
+       * <pre>
+       * Not final: the text stops in the middle of a dictated value (a number, an IBAN, ...), so the turn counts as
+       * not finished without asking the turn detector.
+       * </pre>
+       *
+       * <code>OUTCOME_DICTATION_GUARD = 3;</code>
+       */
+      public static final int OUTCOME_DICTATION_GUARD_VALUE = 3;
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn finished, but with a probability inside a hold band, so the
+       * utterance is held for the band's silence before it is committed.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_UNCERTAIN = 4;</code>
+       */
+      public static final int OUTCOME_HOLD_UNCERTAIN_VALUE = 4;
+      /**
+       * <pre>
+       * Not final: the turn detector judged the turn finished, committed only after the minimum endpointing delay of
+       * silence.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_MIN_DELAY = 5;</code>
+       */
+      public static final int OUTCOME_HOLD_MIN_DELAY_VALUE = 5;
+      /**
+       * <pre>
+       * Final: the turn detector judged the turn finished.
+       * </pre>
+       *
+       * <code>OUTCOME_FINISHED = 6;</code>
+       */
+      public static final int OUTCOME_FINISHED_VALUE = 6;
+      /**
+       * <pre>
+       * Final: a hold (&lt;code&gt;OUTCOME_HOLD_UNCERTAIN&lt;/code&gt;, &lt;code&gt;OUTCOME_HOLD_MIN_DELAY&lt;/code&gt;) ran out in silence.
+       * </pre>
+       *
+       * <code>OUTCOME_HOLD_ELAPSED = 7;</code>
+       */
+      public static final int OUTCOME_HOLD_ELAPSED_VALUE = 7;
+      /**
+       * <pre>
+       * Final: after a turn kept open as not finished, the silence reached
+       * &lt;code&gt;TurnDetectionOptions.incomplete_max_silence_seconds&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>OUTCOME_SILENCE_LIMIT = 8;</code>
+       */
+      public static final int OUTCOME_SILENCE_LIMIT_VALUE = 8;
+      /**
+       * <pre>
+       * Final: the voice activity detection found the end of speech (&lt;code&gt;min_duration_off&lt;/code&gt; of silence) and no
+       * turn detector was asked: there is no turn detection on the stream (&lt;code&gt;turn_detector&lt;/code&gt; is
+       * &lt;code&gt;TURN_DETECTOR_UNSPECIFIED&lt;/code&gt;), or the audio after the last partial window was too short or too
+       * quiet to judge.
+       * </pre>
+       *
+       * <code>OUTCOME_END_OF_SPEECH = 9;</code>
+       */
+      public static final int OUTCOME_END_OF_SPEECH_VALUE = 9;
+      /**
+       * <pre>
+       * Final: the utterance reached the server's maximum utterance duration.
+       * </pre>
+       *
+       * <code>OUTCOME_MAX_UTTERANCE_DURATION = 10;</code>
+       */
+      public static final int OUTCOME_MAX_UTTERANCE_DURATION_VALUE = 10;
+      /**
+       * <pre>
+       * Final: the stream ended during the utterance.
+       * </pre>
+       *
+       * <code>OUTCOME_END_OF_STREAM = 11;</code>
+       */
+      public static final int OUTCOME_END_OF_STREAM_VALUE = 11;
+
+
+      public final int getNumber() {
+        if (this == UNRECOGNIZED) {
+          throw new java.lang.IllegalArgumentException(
+              "Can't get the number of an unknown enum value.");
+        }
+        return value;
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       * @deprecated Use {@link #forNumber(int)} instead.
+       */
+      @java.lang.Deprecated
+      public static Outcome valueOf(int value) {
+        return forNumber(value);
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       */
+      public static Outcome forNumber(int value) {
+        switch (value) {
+          case 0: return OUTCOME_UNSPECIFIED;
+          case 1: return OUTCOME_NOT_FINISHED;
+          case 2: return OUTCOME_NO_VERDICT;
+          case 3: return OUTCOME_DICTATION_GUARD;
+          case 4: return OUTCOME_HOLD_UNCERTAIN;
+          case 5: return OUTCOME_HOLD_MIN_DELAY;
+          case 6: return OUTCOME_FINISHED;
+          case 7: return OUTCOME_HOLD_ELAPSED;
+          case 8: return OUTCOME_SILENCE_LIMIT;
+          case 9: return OUTCOME_END_OF_SPEECH;
+          case 10: return OUTCOME_MAX_UTTERANCE_DURATION;
+          case 11: return OUTCOME_END_OF_STREAM;
+          default: return null;
+        }
+      }
+
+      public static com.google.protobuf.Internal.EnumLiteMap<Outcome>
+          internalGetValueMap() {
+        return internalValueMap;
+      }
+      private static final com.google.protobuf.Internal.EnumLiteMap<
+          Outcome> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<Outcome>() {
+              public Outcome findValueByNumber(int number) {
+                return Outcome.forNumber(number);
+              }
+            };
+
+      public final com.google.protobuf.Descriptors.EnumValueDescriptor
+          getValueDescriptor() {
+        if (this == UNRECOGNIZED) {
+          throw new java.lang.IllegalStateException(
+              "Can't get the descriptor of an unrecognized enum value.");
+        }
+        return getDescriptor().getValue(ordinal());
+      }
+      public final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptorForType() {
+        return getDescriptor();
+      }
+      public static com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.TurnDecision.getDescriptor().getEnumType(0);
+      }
+
+      private static final Outcome[] VALUES = values();
+
+      public static Outcome valueOf(
+          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+          throw new java.lang.IllegalArgumentException(
+            "EnumValueDescriptor is not for this type.");
+        }
+        if (desc.getIndex() == -1) {
+          return UNRECOGNIZED;
+        }
+        return VALUES[desc.getIndex()];
+      }
+
+      private final int value;
+
+      private Outcome(int value) {
+        this.value = value;
+      }
+
+      // @@protoc_insertion_point(enum_scope:ondewo.s2t.TurnDecision.Outcome)
+    }
+
+    /**
+     * <pre>
+     * The turn detector of the stream (the variant of &lt;code&gt;TurnDetectionOptions.oneof_turn_detector&lt;/code&gt; in use).
+     * </pre>
+     *
+     * Protobuf enum {@code ondewo.s2t.TurnDecision.TurnDetector}
+     */
+    public enum TurnDetector
+        implements com.google.protobuf.ProtocolMessageEnum {
+      /**
+       * <pre>
+       * No turn detection on this stream.
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_UNSPECIFIED = 0;</code>
+       */
+      TURN_DETECTOR_UNSPECIFIED(0),
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_chat_llm_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_CHAT_LLM = 1;</code>
+       */
+      TURN_DETECTOR_CHAT_LLM(1),
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_end_of_utterance_llm_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_END_OF_UTTERANCE_LLM = 2;</code>
+       */
+      TURN_DETECTOR_END_OF_UTTERANCE_LLM(2),
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_ondewo_de_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_ONDEWO_DE = 3;</code>
+       */
+      TURN_DETECTOR_ONDEWO_DE(3),
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_ondewo_de_fusion_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_ONDEWO_DE_FUSION = 4;</code>
+       */
+      TURN_DETECTOR_ONDEWO_DE_FUSION(4),
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_pipecat_smart_turn_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_PIPECAT_SMART_TURN = 5;</code>
+       */
+      TURN_DETECTOR_PIPECAT_SMART_TURN(5),
+      UNRECOGNIZED(-1),
+      ;
+
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 35,
+          /* patch= */ 1,
+          /* suffix= */ "",
+          "TurnDetector");
+      }
+      /**
+       * <pre>
+       * No turn detection on this stream.
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_UNSPECIFIED = 0;</code>
+       */
+      public static final int TURN_DETECTOR_UNSPECIFIED_VALUE = 0;
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_chat_llm_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_CHAT_LLM = 1;</code>
+       */
+      public static final int TURN_DETECTOR_CHAT_LLM_VALUE = 1;
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_end_of_utterance_llm_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_END_OF_UTTERANCE_LLM = 2;</code>
+       */
+      public static final int TURN_DETECTOR_END_OF_UTTERANCE_LLM_VALUE = 2;
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_ondewo_de_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_ONDEWO_DE = 3;</code>
+       */
+      public static final int TURN_DETECTOR_ONDEWO_DE_VALUE = 3;
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_ondewo_de_fusion_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_ONDEWO_DE_FUSION = 4;</code>
+       */
+      public static final int TURN_DETECTOR_ONDEWO_DE_FUSION_VALUE = 4;
+      /**
+       * <pre>
+       * &lt;code&gt;TurnDetectionOptions.turn_detection_pipecat_smart_turn_options&lt;/code&gt;
+       * </pre>
+       *
+       * <code>TURN_DETECTOR_PIPECAT_SMART_TURN = 5;</code>
+       */
+      public static final int TURN_DETECTOR_PIPECAT_SMART_TURN_VALUE = 5;
+
+
+      public final int getNumber() {
+        if (this == UNRECOGNIZED) {
+          throw new java.lang.IllegalArgumentException(
+              "Can't get the number of an unknown enum value.");
+        }
+        return value;
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       * @deprecated Use {@link #forNumber(int)} instead.
+       */
+      @java.lang.Deprecated
+      public static TurnDetector valueOf(int value) {
+        return forNumber(value);
+      }
+
+      /**
+       * @param value The numeric wire value of the corresponding enum entry.
+       * @return The enum associated with the given numeric wire value.
+       */
+      public static TurnDetector forNumber(int value) {
+        switch (value) {
+          case 0: return TURN_DETECTOR_UNSPECIFIED;
+          case 1: return TURN_DETECTOR_CHAT_LLM;
+          case 2: return TURN_DETECTOR_END_OF_UTTERANCE_LLM;
+          case 3: return TURN_DETECTOR_ONDEWO_DE;
+          case 4: return TURN_DETECTOR_ONDEWO_DE_FUSION;
+          case 5: return TURN_DETECTOR_PIPECAT_SMART_TURN;
+          default: return null;
+        }
+      }
+
+      public static com.google.protobuf.Internal.EnumLiteMap<TurnDetector>
+          internalGetValueMap() {
+        return internalValueMap;
+      }
+      private static final com.google.protobuf.Internal.EnumLiteMap<
+          TurnDetector> internalValueMap =
+            new com.google.protobuf.Internal.EnumLiteMap<TurnDetector>() {
+              public TurnDetector findValueByNumber(int number) {
+                return TurnDetector.forNumber(number);
+              }
+            };
+
+      public final com.google.protobuf.Descriptors.EnumValueDescriptor
+          getValueDescriptor() {
+        if (this == UNRECOGNIZED) {
+          throw new java.lang.IllegalStateException(
+              "Can't get the descriptor of an unrecognized enum value.");
+        }
+        return getDescriptor().getValue(ordinal());
+      }
+      public final com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptorForType() {
+        return getDescriptor();
+      }
+      public static com.google.protobuf.Descriptors.EnumDescriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.TurnDecision.getDescriptor().getEnumType(1);
+      }
+
+      private static final TurnDetector[] VALUES = values();
+
+      public static TurnDetector valueOf(
+          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+        if (desc.getType() != getDescriptor()) {
+          throw new java.lang.IllegalArgumentException(
+            "EnumValueDescriptor is not for this type.");
+        }
+        if (desc.getIndex() == -1) {
+          return UNRECOGNIZED;
+        }
+        return VALUES[desc.getIndex()];
+      }
+
+      private final int value;
+
+      private TurnDetector(int value) {
+        this.value = value;
+      }
+
+      // @@protoc_insertion_point(enum_scope:ondewo.s2t.TurnDecision.TurnDetector)
+    }
+
+    private int bitField0_;
+    public static final int OUTCOME_FIELD_NUMBER = 1;
+    private int outcome_ = 0;
+    /**
+     * <pre>
+     * What the server decided.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+     * @return The enum numeric value on the wire for outcome.
+     */
+    @java.lang.Override public int getOutcomeValue() {
+      return outcome_;
+    }
+    /**
+     * <pre>
+     * What the server decided.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+     * @return The outcome.
+     */
+    @java.lang.Override public ondewo.s2t.SpeechToText.TurnDecision.Outcome getOutcome() {
+      ondewo.s2t.SpeechToText.TurnDecision.Outcome result = ondewo.s2t.SpeechToText.TurnDecision.Outcome.forNumber(outcome_);
+      return result == null ? ondewo.s2t.SpeechToText.TurnDecision.Outcome.UNRECOGNIZED : result;
+    }
+
+    public static final int TURN_DETECTOR_FIELD_NUMBER = 2;
+    private int turnDetector_ = 0;
+    /**
+     * <pre>
+     * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+     * @return The enum numeric value on the wire for turnDetector.
+     */
+    @java.lang.Override public int getTurnDetectorValue() {
+      return turnDetector_;
+    }
+    /**
+     * <pre>
+     * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+     * @return The turnDetector.
+     */
+    @java.lang.Override public ondewo.s2t.SpeechToText.TurnDecision.TurnDetector getTurnDetector() {
+      ondewo.s2t.SpeechToText.TurnDecision.TurnDetector result = ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.forNumber(turnDetector_);
+      return result == null ? ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.UNRECOGNIZED : result;
+    }
+
+    public static final int END_OF_TURN_PROBABILITY_FIELD_NUMBER = 3;
+    private float endOfTurnProbability_ = 0F;
+    /**
+     * <pre>
+     * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+     * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+     * a final the detector was not asked for carry none.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability = 3;</code>
+     * @return Whether the endOfTurnProbability field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndOfTurnProbability() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+     * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+     * a final the detector was not asked for carry none.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability = 3;</code>
+     * @return The endOfTurnProbability.
+     */
+    @java.lang.Override
+    public float getEndOfTurnProbability() {
+      return endOfTurnProbability_;
+    }
+
+    public static final int END_OF_TURN_PROBABILITY_THRESHOLD_FIELD_NUMBER = 4;
+    private float endOfTurnProbabilityThreshold_ = 0F;
+    /**
+     * <pre>
+     * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability_threshold = 4;</code>
+     * @return Whether the endOfTurnProbabilityThreshold field is set.
+     */
+    @java.lang.Override
+    public boolean hasEndOfTurnProbabilityThreshold() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+     * </pre>
+     *
+     * <code>optional float end_of_turn_probability_threshold = 4;</code>
+     * @return The endOfTurnProbabilityThreshold.
+     */
+    @java.lang.Override
+    public float getEndOfTurnProbabilityThreshold() {
+      return endOfTurnProbabilityThreshold_;
+    }
+
+    public static final int SILENCE_SECONDS_FIELD_NUMBER = 5;
+    private float silenceSeconds_ = 0F;
+    /**
+     * <pre>
+     * Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+     * chunk. 0 while the caller is still speaking (e.g. &lt;code&gt;OUTCOME_MAX_UTTERANCE_DURATION&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>float silence_seconds = 5;</code>
+     * @return The silenceSeconds.
+     */
+    @java.lang.Override
+    public float getSilenceSeconds() {
+      return silenceSeconds_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (outcome_ != ondewo.s2t.SpeechToText.TurnDecision.Outcome.OUTCOME_UNSPECIFIED.getNumber()) {
+        output.writeEnum(1, outcome_);
+      }
+      if (turnDetector_ != ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.TURN_DETECTOR_UNSPECIFIED.getNumber()) {
+        output.writeEnum(2, turnDetector_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeFloat(3, endOfTurnProbability_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeFloat(4, endOfTurnProbabilityThreshold_);
+      }
+      if (java.lang.Float.floatToRawIntBits(silenceSeconds_) != 0) {
+        output.writeFloat(5, silenceSeconds_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (outcome_ != ondewo.s2t.SpeechToText.TurnDecision.Outcome.OUTCOME_UNSPECIFIED.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, outcome_);
+      }
+      if (turnDetector_ != ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.TURN_DETECTOR_UNSPECIFIED.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(2, turnDetector_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, endOfTurnProbability_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, endOfTurnProbabilityThreshold_);
+      }
+      if (java.lang.Float.floatToRawIntBits(silenceSeconds_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(5, silenceSeconds_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof ondewo.s2t.SpeechToText.TurnDecision)) {
+        return super.equals(obj);
+      }
+      ondewo.s2t.SpeechToText.TurnDecision other = (ondewo.s2t.SpeechToText.TurnDecision) obj;
+
+      if (outcome_ != other.outcome_) return false;
+      if (turnDetector_ != other.turnDetector_) return false;
+      if (hasEndOfTurnProbability() != other.hasEndOfTurnProbability()) return false;
+      if (hasEndOfTurnProbability()) {
+        if (java.lang.Float.floatToIntBits(getEndOfTurnProbability())
+            != java.lang.Float.floatToIntBits(
+                other.getEndOfTurnProbability())) return false;
+      }
+      if (hasEndOfTurnProbabilityThreshold() != other.hasEndOfTurnProbabilityThreshold()) return false;
+      if (hasEndOfTurnProbabilityThreshold()) {
+        if (java.lang.Float.floatToIntBits(getEndOfTurnProbabilityThreshold())
+            != java.lang.Float.floatToIntBits(
+                other.getEndOfTurnProbabilityThreshold())) return false;
+      }
+      if (java.lang.Float.floatToIntBits(getSilenceSeconds())
+          != java.lang.Float.floatToIntBits(
+              other.getSilenceSeconds())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OUTCOME_FIELD_NUMBER;
+      hash = (53 * hash) + outcome_;
+      hash = (37 * hash) + TURN_DETECTOR_FIELD_NUMBER;
+      hash = (53 * hash) + turnDetector_;
+      if (hasEndOfTurnProbability()) {
+        hash = (37 * hash) + END_OF_TURN_PROBABILITY_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getEndOfTurnProbability());
+      }
+      if (hasEndOfTurnProbabilityThreshold()) {
+        hash = (37 * hash) + END_OF_TURN_PROBABILITY_THRESHOLD_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getEndOfTurnProbabilityThreshold());
+      }
+      hash = (37 * hash) + SILENCE_SECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getSilenceSeconds());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static ondewo.s2t.SpeechToText.TurnDecision parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static ondewo.s2t.SpeechToText.TurnDecision parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.TurnDecision parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(ondewo.s2t.SpeechToText.TurnDecision prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * TurnDecision is what the server decided about the caller's turn on one chunk of a stream (see &lt;code&gt;TranscribeStreamResponse.turn_decision&lt;/code&gt;): why an utterance ended, or why it was kept open.
+     * </pre>
+     *
+     * Protobuf type {@code ondewo.s2t.TurnDecision}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ondewo.s2t.TurnDecision)
+        ondewo.s2t.SpeechToText.TurnDecisionOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                ondewo.s2t.SpeechToText.TurnDecision.class, ondewo.s2t.SpeechToText.TurnDecision.Builder.class);
+      }
+
+      // Construct using ondewo.s2t.SpeechToText.TurnDecision.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        outcome_ = 0;
+        turnDetector_ = 0;
+        endOfTurnProbability_ = 0F;
+        endOfTurnProbabilityThreshold_ = 0F;
+        silenceSeconds_ = 0F;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_TurnDecision_descriptor;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.TurnDecision getDefaultInstanceForType() {
+        return ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.TurnDecision build() {
+        ondewo.s2t.SpeechToText.TurnDecision result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.TurnDecision buildPartial() {
+        ondewo.s2t.SpeechToText.TurnDecision result = new ondewo.s2t.SpeechToText.TurnDecision(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(ondewo.s2t.SpeechToText.TurnDecision result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.outcome_ = outcome_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.turnDetector_ = turnDetector_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.endOfTurnProbability_ = endOfTurnProbability_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.endOfTurnProbabilityThreshold_ = endOfTurnProbabilityThreshold_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.silenceSeconds_ = silenceSeconds_;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof ondewo.s2t.SpeechToText.TurnDecision) {
+          return mergeFrom((ondewo.s2t.SpeechToText.TurnDecision)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(ondewo.s2t.SpeechToText.TurnDecision other) {
+        if (other == ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance()) return this;
+        if (other.outcome_ != 0) {
+          setOutcomeValue(other.getOutcomeValue());
+        }
+        if (other.turnDetector_ != 0) {
+          setTurnDetectorValue(other.getTurnDetectorValue());
+        }
+        if (other.hasEndOfTurnProbability()) {
+          setEndOfTurnProbability(other.getEndOfTurnProbability());
+        }
+        if (other.hasEndOfTurnProbabilityThreshold()) {
+          setEndOfTurnProbabilityThreshold(other.getEndOfTurnProbabilityThreshold());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getSilenceSeconds()) != 0) {
+          setSilenceSeconds(other.getSilenceSeconds());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                outcome_ = input.readEnum();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                turnDetector_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 29: {
+                endOfTurnProbability_ = input.readFloat();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 29
+              case 37: {
+                endOfTurnProbabilityThreshold_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 37
+              case 45: {
+                silenceSeconds_ = input.readFloat();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 45
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int outcome_ = 0;
+      /**
+       * <pre>
+       * What the server decided.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+       * @return The enum numeric value on the wire for outcome.
+       */
+      @java.lang.Override public int getOutcomeValue() {
+        return outcome_;
+      }
+      /**
+       * <pre>
+       * What the server decided.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+       * @param value The enum numeric value on the wire for outcome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutcomeValue(int value) {
+        outcome_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server decided.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+       * @return The outcome.
+       */
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.TurnDecision.Outcome getOutcome() {
+        ondewo.s2t.SpeechToText.TurnDecision.Outcome result = ondewo.s2t.SpeechToText.TurnDecision.Outcome.forNumber(outcome_);
+        return result == null ? ondewo.s2t.SpeechToText.TurnDecision.Outcome.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * What the server decided.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+       * @param value The outcome to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setOutcome(ondewo.s2t.SpeechToText.TurnDecision.Outcome value) {
+        if (value == null) { throw new NullPointerException(); }
+        bitField0_ |= 0x00000001;
+        outcome_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server decided.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.Outcome outcome = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutcome() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        outcome_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int turnDetector_ = 0;
+      /**
+       * <pre>
+       * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+       * @return The enum numeric value on the wire for turnDetector.
+       */
+      @java.lang.Override public int getTurnDetectorValue() {
+        return turnDetector_;
+      }
+      /**
+       * <pre>
+       * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+       * @param value The enum numeric value on the wire for turnDetector to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTurnDetectorValue(int value) {
+        turnDetector_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+       * @return The turnDetector.
+       */
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.TurnDecision.TurnDetector getTurnDetector() {
+        ondewo.s2t.SpeechToText.TurnDecision.TurnDetector result = ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.forNumber(turnDetector_);
+        return result == null ? ondewo.s2t.SpeechToText.TurnDecision.TurnDetector.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+       * @param value The turnDetector to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setTurnDetector(ondewo.s2t.SpeechToText.TurnDecision.TurnDetector value) {
+        if (value == null) { throw new NullPointerException(); }
+        bitField0_ |= 0x00000002;
+        turnDetector_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The turn detector of the stream, also on outcomes it did not decide (e.g. &lt;code&gt;OUTCOME_SILENCE_LIMIT&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>.ondewo.s2t.TurnDecision.TurnDetector turn_detector = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTurnDetector() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        turnDetector_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float endOfTurnProbability_ ;
+      /**
+       * <pre>
+       * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+       * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+       * a final the detector was not asked for carry none.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability = 3;</code>
+       * @return Whether the endOfTurnProbability field is set.
+       */
+      @java.lang.Override
+      public boolean hasEndOfTurnProbability() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+       * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+       * a final the detector was not asked for carry none.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability = 3;</code>
+       * @return The endOfTurnProbability.
+       */
+      @java.lang.Override
+      public float getEndOfTurnProbability() {
+        return endOfTurnProbability_;
+      }
+      /**
+       * <pre>
+       * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+       * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+       * a final the detector was not asked for carry none.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability = 3;</code>
+       * @param value The endOfTurnProbability to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndOfTurnProbability(float value) {
+
+        endOfTurnProbability_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The end-of-turn probability the turn detector gave on this chunk, 0 - 1. Unset when it gave none on this chunk:
+       * a chat LLM answers only yes or no, and &lt;code&gt;OUTCOME_NO_VERDICT&lt;/code&gt;, &lt;code&gt;OUTCOME_DICTATION_GUARD&lt;/code&gt; and
+       * a final the detector was not asked for carry none.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndOfTurnProbability() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        endOfTurnProbability_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float endOfTurnProbabilityThreshold_ ;
+      /**
+       * <pre>
+       * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability_threshold = 4;</code>
+       * @return Whether the endOfTurnProbabilityThreshold field is set.
+       */
+      @java.lang.Override
+      public boolean hasEndOfTurnProbabilityThreshold() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability_threshold = 4;</code>
+       * @return The endOfTurnProbabilityThreshold.
+       */
+      @java.lang.Override
+      public float getEndOfTurnProbabilityThreshold() {
+        return endOfTurnProbabilityThreshold_;
+      }
+      /**
+       * <pre>
+       * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability_threshold = 4;</code>
+       * @param value The endOfTurnProbabilityThreshold to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndOfTurnProbabilityThreshold(float value) {
+
+        endOfTurnProbabilityThreshold_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The threshold &lt;code&gt;end_of_turn_probability&lt;/code&gt; was compared with. Set exactly when the probability is.
+       * </pre>
+       *
+       * <code>optional float end_of_turn_probability_threshold = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndOfTurnProbabilityThreshold() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        endOfTurnProbabilityThreshold_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float silenceSeconds_ ;
+      /**
+       * <pre>
+       * Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+       * chunk. 0 while the caller is still speaking (e.g. &lt;code&gt;OUTCOME_MAX_UTTERANCE_DURATION&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>float silence_seconds = 5;</code>
+       * @return The silenceSeconds.
+       */
+      @java.lang.Override
+      public float getSilenceSeconds() {
+        return silenceSeconds_;
+      }
+      /**
+       * <pre>
+       * Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+       * chunk. 0 while the caller is still speaking (e.g. &lt;code&gt;OUTCOME_MAX_UTTERANCE_DURATION&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>float silence_seconds = 5;</code>
+       * @param value The silenceSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSilenceSeconds(float value) {
+
+        silenceSeconds_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Seconds from the end of the caller's speech, as the voice activity detection placed it, to the end of this
+       * chunk. 0 while the caller is still speaking (e.g. &lt;code&gt;OUTCOME_MAX_UTTERANCE_DURATION&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>float silence_seconds = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSilenceSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        silenceSeconds_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:ondewo.s2t.TurnDecision)
+    }
+
+    // @@protoc_insertion_point(class_scope:ondewo.s2t.TurnDecision)
+    private static final ondewo.s2t.SpeechToText.TurnDecision DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new ondewo.s2t.SpeechToText.TurnDecision();
+    }
+
+    public static ondewo.s2t.SpeechToText.TurnDecision getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<TurnDecision>
+        PARSER = new com.google.protobuf.AbstractParser<TurnDecision>() {
+      @java.lang.Override
+      public TurnDecision parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<TurnDecision> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<TurnDecision> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.TurnDecision getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface TranscribeFileRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:ondewo.s2t.TranscribeFileRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -22187,7 +24235,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;A request to transcribe an audio file&lt;/p&gt;
+   * A request to transcribe an audio file
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscribeFileRequest}
@@ -22465,7 +24513,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;A request to transcribe an audio file&lt;/p&gt;
+     * A request to transcribe an audio file
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscribeFileRequest}
@@ -22964,7 +25012,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The response message for a transcribe file request&lt;/p&gt;
+   * The response message for a transcribe file request
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TranscribeFileResponse}
@@ -23326,7 +25374,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The response message for a transcribe file request&lt;/p&gt;
+     * The response message for a transcribe file request
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TranscribeFileResponse}
@@ -24062,7 +26110,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;The pipeline id for a specific pipeline configuration&lt;/p&gt;
+   * The pipeline id for a specific pipeline configuration
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tPipelineId}
@@ -24316,7 +26364,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;The pipeline id for a specific pipeline configuration&lt;/p&gt;
+     * The pipeline id for a specific pipeline configuration
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tPipelineId}
@@ -24739,7 +26787,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Request to list all speech-to-text pipelines. Optionally also filter criteria can be set&lt;/p&gt;
+   * Request to list all speech-to-text pipelines. Optionally also filter criteria can be set
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tPipelinesRequest}
@@ -25179,7 +27227,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Request to list all speech-to-text pipelines. Optionally also filter criteria can be set&lt;/p&gt;
+     * Request to list all speech-to-text pipelines. Optionally also filter criteria can be set
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tPipelinesRequest}
@@ -25979,7 +28027,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.&lt;/p&gt;
+   * ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tPipelinesResponse}
@@ -26265,7 +28313,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.&lt;/p&gt;
+     * ListS2tPipelinesResponse is used to return a list of all speech-to-text pipelines.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tPipelinesResponse}
@@ -26941,7 +28989,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.&lt;/p&gt;
+   * ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tLanguagesRequest}
@@ -27285,7 +29333,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.&lt;/p&gt;
+     * ListS2tLanguagesRequest is used to request a list of available languages. Optionally, filters can be set.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tLanguagesRequest}
@@ -27854,7 +29902,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Response message to list available languages&lt;/p&gt;
+   * Response message to list available languages
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tLanguagesResponse}
@@ -28122,7 +30170,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Response message to list available languages&lt;/p&gt;
+     * Response message to list available languages
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tLanguagesResponse}
@@ -28555,7 +30603,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Request message to list available domains. Optionally also filters can be set.&lt;/p&gt;
+   * Request message to list available domains. Optionally also filters can be set.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tDomainsRequest}
@@ -28895,7 +30943,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Request message to list available domains. Optionally also filters can be set.&lt;/p&gt;
+     * Request message to list available domains. Optionally also filters can be set.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tDomainsRequest}
@@ -29455,7 +31503,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Response message to list available domains&lt;/p&gt;
+   * Response message to list available domains
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tDomainsResponse}
@@ -29723,7 +31771,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Response message to list available domains&lt;/p&gt;
+     * Response message to list available domains
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tDomainsResponse}
@@ -30094,7 +32142,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.&lt;/p&gt;
+   * S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tGetServiceInfoResponse}
@@ -30348,7 +32396,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.&lt;/p&gt;
+     * S2tGetServiceInfoResponse is used to return version information about the speech-to-text service.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tGetServiceInfoResponse}
@@ -30829,7 +32877,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Speech2TextConfig is a configuration message for the speech-to-text pipeline&lt;/p&gt;
+   * Speech2TextConfig is a configuration message for the speech-to-text pipeline
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Speech2TextConfig}
@@ -31435,7 +33483,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Speech2TextConfig is a configuration message for the speech-to-text pipeline&lt;/p&gt;
+     * Speech2TextConfig is a configuration message for the speech-to-text pipeline
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Speech2TextConfig}
@@ -32941,7 +34989,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tDescription contains descriptive information about the speech-to-text pipeline.&lt;/p&gt;
+   * S2tDescription contains descriptive information about the speech-to-text pipeline.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tDescription}
@@ -33369,7 +35417,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tDescription contains descriptive information about the speech-to-text pipeline.&lt;/p&gt;
+     * S2tDescription contains descriptive information about the speech-to-text pipeline.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tDescription}
@@ -34049,7 +36097,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tInference contains information about inference models used in the speech-to-text pipeline.&lt;/p&gt;
+   * S2tInference contains information about inference models used in the speech-to-text pipeline.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tInference}
@@ -34391,7 +36439,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tInference contains information about inference models used in the speech-to-text pipeline.&lt;/p&gt;
+     * S2tInference contains information about inference models used in the speech-to-text pipeline.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tInference}
@@ -35286,7 +37334,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;AcousticModels contains information about different types of acoustic models.&lt;/p&gt;
+   * AcousticModels contains information about different types of acoustic models.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.AcousticModels}
@@ -36027,7 +38075,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;AcousticModels contains information about different types of acoustic models.&lt;/p&gt;
+     * AcousticModels contains information about different types of acoustic models.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.AcousticModels}
@@ -38049,7 +40097,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.&lt;/p&gt;
+   * S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudServiceAmazon}
@@ -38546,7 +40594,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.&lt;/p&gt;
+     * S2tCloudServiceAmazon message contains settings for the Amazon web service Cloud service inference.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudServiceAmazon}
@@ -39404,7 +41452,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.&lt;/p&gt;
+   * S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudServiceDeepgram}
@@ -39861,7 +41909,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.&lt;/p&gt;
+     * S2tCloudServiceDeepgram message contains settings for the Deepgram Cloud service inference.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudServiceDeepgram}
@@ -40664,7 +42712,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.&lt;/p&gt;
+   * S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudServiceGoogle}
@@ -41120,7 +43168,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.&lt;/p&gt;
+     * S2tCloudServiceGoogle message contains settings for the Google Cloud service inference.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudServiceGoogle}
@@ -41867,7 +43915,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.&lt;/p&gt;
+   * S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tCloudServiceMicrosoft}
@@ -42179,7 +44227,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.&lt;/p&gt;
+     * S2tCloudServiceMicrosoft message contains settings for the Microsoft Azure Cloud service inference.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tCloudServiceMicrosoft}
@@ -42661,7 +44709,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Whisper contains information about the Whisper model.&lt;/p&gt;
+   * Whisper contains information about the Whisper model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Whisper}
@@ -43058,7 +45106,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Whisper contains information about the Whisper model.&lt;/p&gt;
+     * Whisper contains information about the Whisper model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Whisper}
@@ -43755,7 +45803,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;WhisperTriton contains information about the Whisper model using Triton.&lt;/p&gt;
+   * WhisperTriton contains information about the Whisper model using Triton.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.WhisperTriton}
@@ -44353,7 +46401,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;WhisperTriton contains information about the Whisper model using Triton.&lt;/p&gt;
+     * WhisperTriton contains information about the Whisper model using Triton.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.WhisperTriton}
@@ -45314,7 +47362,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Wav2Vec contains information about the Wav2Vec model.&lt;/p&gt;
+   * Wav2Vec contains information about the Wav2Vec model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Wav2Vec}
@@ -45595,7 +47643,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Wav2Vec contains information about the Wav2Vec model.&lt;/p&gt;
+     * Wav2Vec contains information about the Wav2Vec model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Wav2Vec}
@@ -46040,7 +48088,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Wav2VecTriton contains information about the Wav2Vec model using Triton.&lt;/p&gt;
+   * Wav2VecTriton contains information about the Wav2Vec model using Triton.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Wav2VecTriton}
@@ -46522,7 +48570,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Wav2VecTriton contains information about the Wav2Vec model using Triton.&lt;/p&gt;
+     * Wav2VecTriton contains information about the Wav2Vec model using Triton.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Wav2VecTriton}
@@ -47321,7 +49369,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;Parakeet contains information about the Parakeet model.&lt;/p&gt;
+   * Parakeet contains information about the Parakeet model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Parakeet}
@@ -47745,7 +49793,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;Parakeet contains information about the Parakeet model.&lt;/p&gt;
+     * Parakeet contains information about the Parakeet model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Parakeet}
@@ -48398,7 +50446,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;PtFiles contains information about PT files.&lt;/p&gt;
+   * PtFiles contains information about PT files.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.PtFiles}
@@ -48710,7 +50758,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;PtFiles contains information about PT files.&lt;/p&gt;
+     * PtFiles contains information about PT files.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.PtFiles}
@@ -49125,7 +51173,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;CkptFile contains information about checkpoint files.&lt;/p&gt;
+   * CkptFile contains information about checkpoint files.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.CkptFile}
@@ -49379,7 +51427,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;CkptFile contains information about checkpoint files.&lt;/p&gt;
+     * CkptFile contains information about checkpoint files.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.CkptFile}
@@ -49738,7 +51786,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;LanguageModels contains information about language models.&lt;/p&gt;
+   * LanguageModels contains information about language models.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.LanguageModels}
@@ -50133,7 +52181,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;LanguageModels contains information about language models.&lt;/p&gt;
+     * LanguageModels contains information about language models.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.LanguageModels}
@@ -50773,7 +52821,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;StreamingServer contains information about the streaming server.&lt;/p&gt;
+   * StreamingServer contains information about the streaming server.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.StreamingServer}
@@ -51167,7 +53215,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;StreamingServer contains information about the streaming server.&lt;/p&gt;
+     * StreamingServer contains information about the streaming server.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.StreamingServer}
@@ -51935,7 +53983,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;StreamingSpeechRecognition contains information about streaming speech recognition settings.&lt;/p&gt;
+   * StreamingSpeechRecognition contains information about streaming speech recognition settings.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.StreamingSpeechRecognition}
@@ -52431,7 +54479,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;StreamingSpeechRecognition contains information about streaming speech recognition settings.&lt;/p&gt;
+     * StreamingSpeechRecognition contains information about streaming speech recognition settings.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.StreamingSpeechRecognition}
@@ -53293,7 +55341,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return Whether the turnDetectionSystemPrompt field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionSystemPrompt();
@@ -53306,7 +55354,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return The turnDetectionSystemPrompt.
      */
     @java.lang.Deprecated java.lang.String getTurnDetectionSystemPrompt();
@@ -53319,7 +55367,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return The bytes for turnDetectionSystemPrompt.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -53333,7 +55381,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return Whether the turnDetectionUserPrompt field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionUserPrompt();
@@ -53345,7 +55393,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return The turnDetectionUserPrompt.
      */
     @java.lang.Deprecated java.lang.String getTurnDetectionUserPrompt();
@@ -53357,7 +55405,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return The bytes for turnDetectionUserPrompt.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -53377,7 +55425,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1135
+     *     See ondewo/s2t/speech-to-text.proto;l=1243
      * @return Whether the turnDetectionLlmOpenaiOptions field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionLlmOpenaiOptions();
@@ -53395,7 +55443,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1135
+     *     See ondewo/s2t/speech-to-text.proto;l=1243
      * @return The turnDetectionLlmOpenaiOptions.
      */
     @java.lang.Deprecated ondewo.s2t.SpeechToText.OpenaiLlmOptions getTurnDetectionLlmOpenaiOptions();
@@ -53639,14 +55687,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has
-   * finished the turn. Exactly one turn detector is chosen by &lt;code&gt;oneof_turn_detector&lt;/code&gt;; the fields outside it
-   * apply to every detector.&lt;/p&gt;
-   * &lt;p&gt;Precedence for every field: the request config's value
-   * (&lt;code&gt;TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code&gt;), then the pipeline config's value
-   * (&lt;code&gt;StreamingSpeechRecognition.turn_detection&lt;/code&gt;), then the server's configured value. When the request
-   * config chooses a different detector than the pipeline config, the request config's detector is used with only
-   * its own fields: none of the pipeline config's detector fields carry over.&lt;/p&gt;
+   * TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has finished the turn. Exactly one turn detector is chosen by &lt;code&gt;oneof_turn_detector&lt;/code&gt;; the fields outside it apply to every detector.
+   *
+   * Precedence for every field: the request config's value (&lt;code&gt;TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code&gt;), then the pipeline config's value (&lt;code&gt;StreamingSpeechRecognition.turn_detection&lt;/code&gt;), then the server's configured value. When the request config chooses a different detector than the pipeline config, the request config's detector is used with only its own fields: none of the pipeline config's detector fields carry over.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionOptions}
@@ -53811,7 +55854,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return Whether the turnDetectionSystemPrompt field is set.
      */
     @java.lang.Override
@@ -53827,7 +55870,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return The turnDetectionSystemPrompt.
      */
     @java.lang.Override
@@ -53852,7 +55895,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1121
+     *     See ondewo/s2t/speech-to-text.proto;l=1229
      * @return The bytes for turnDetectionSystemPrompt.
      */
     @java.lang.Override
@@ -53881,7 +55924,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return Whether the turnDetectionUserPrompt field is set.
      */
     @java.lang.Override
@@ -53896,7 +55939,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return The turnDetectionUserPrompt.
      */
     @java.lang.Override
@@ -53920,7 +55963,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1125
+     *     See ondewo/s2t/speech-to-text.proto;l=1233
      * @return The bytes for turnDetectionUserPrompt.
      */
     @java.lang.Override
@@ -53954,7 +55997,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1135
+     *     See ondewo/s2t/speech-to-text.proto;l=1243
      * @return Whether the turnDetectionLlmOpenaiOptions field is set.
      */
     @java.lang.Override
@@ -53975,7 +56018,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1135
+     *     See ondewo/s2t/speech-to-text.proto;l=1243
      * @return The turnDetectionLlmOpenaiOptions.
      */
     @java.lang.Override
@@ -54670,14 +56713,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has
-     * finished the turn. Exactly one turn detector is chosen by &lt;code&gt;oneof_turn_detector&lt;/code&gt;; the fields outside it
-     * apply to every detector.&lt;/p&gt;
-     * &lt;p&gt;Precedence for every field: the request config's value
-     * (&lt;code&gt;TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code&gt;), then the pipeline config's value
-     * (&lt;code&gt;StreamingSpeechRecognition.turn_detection&lt;/code&gt;), then the server's configured value. When the request
-     * config chooses a different detector than the pipeline config, the request config's detector is used with only
-     * its own fields: none of the pipeline config's detector fields carry over.&lt;/p&gt;
+     * TurnDetectionOptions configures turn detection: deciding, at a pause of the caller, whether the caller has finished the turn. Exactly one turn detector is chosen by &lt;code&gt;oneof_turn_detector&lt;/code&gt;; the fields outside it apply to every detector.
+     *
+     * Precedence for every field: the request config's value (&lt;code&gt;TranscribeRequestConfig.utterance_detection.turn_detection&lt;/code&gt;), then the pipeline config's value (&lt;code&gt;StreamingSpeechRecognition.turn_detection&lt;/code&gt;), then the server's configured value. When the request config chooses a different detector than the pipeline config, the request config's detector is used with only its own fields: none of the pipeline config's detector fields carry over.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionOptions}
@@ -55171,7 +57209,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @return Whether the turnDetectionSystemPrompt field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionSystemPrompt() {
@@ -55186,7 +57224,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @return The turnDetectionSystemPrompt.
        */
       @java.lang.Deprecated public java.lang.String getTurnDetectionSystemPrompt() {
@@ -55210,7 +57248,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @return The bytes for turnDetectionSystemPrompt.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -55235,7 +57273,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @param value The turnDetectionSystemPrompt to set.
        * @return This builder for chaining.
        */
@@ -55256,7 +57294,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearTurnDetectionSystemPrompt() {
@@ -55274,7 +57312,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1121
+       *     See ondewo/s2t/speech-to-text.proto;l=1229
        * @param value The bytes for turnDetectionSystemPrompt to set.
        * @return This builder for chaining.
        */
@@ -55297,7 +57335,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @return Whether the turnDetectionUserPrompt field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionUserPrompt() {
@@ -55311,7 +57349,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @return The turnDetectionUserPrompt.
        */
       @java.lang.Deprecated public java.lang.String getTurnDetectionUserPrompt() {
@@ -55334,7 +57372,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @return The bytes for turnDetectionUserPrompt.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -55358,7 +57396,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @param value The turnDetectionUserPrompt to set.
        * @return This builder for chaining.
        */
@@ -55378,7 +57416,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearTurnDetectionUserPrompt() {
@@ -55395,7 +57433,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1125
+       *     See ondewo/s2t/speech-to-text.proto;l=1233
        * @param value The bytes for turnDetectionUserPrompt to set.
        * @return This builder for chaining.
        */
@@ -55426,7 +57464,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1135
+       *     See ondewo/s2t/speech-to-text.proto;l=1243
        * @return Whether the turnDetectionLlmOpenaiOptions field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionLlmOpenaiOptions() {
@@ -55446,7 +57484,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1135
+       *     See ondewo/s2t/speech-to-text.proto;l=1243
        * @return The turnDetectionLlmOpenaiOptions.
        */
       @java.lang.Deprecated public ondewo.s2t.SpeechToText.OpenaiLlmOptions getTurnDetectionLlmOpenaiOptions() {
@@ -56995,8 +59033,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts
-   * below and the transcription of the turn, whether the caller has finished.&lt;/p&gt;
+   * TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts below and the transcription of the turn, whether the caller has finished.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionChatLlmOptions}
@@ -57403,8 +59440,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts
-     * below and the transcription of the turn, whether the caller has finished.&lt;/p&gt;
+     * TurnDetectionChatLlmOptions configures a chat LLM as the turn detector: the LLM is asked, with the prompts below and the transcription of the turn, whether the caller has finished.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionChatLlmOptions}
@@ -58164,10 +60200,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g.
-   * &lt;code&gt;livekit/turn-detector&lt;/code&gt;) as the turn detector: the model scores the probability of the
-   * end-of-utterance token after the turn's transcription and, when
-   * &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt; is set, the turns before it.&lt;/p&gt;
+   * TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g. &lt;code&gt;livekit/turn-detector&lt;/code&gt;) as the turn detector: the model scores the probability of the end-of-utterance token after the turn's transcription and, when &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt; is set, the turns before it.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionEndOfUtteranceLlmOptions}
@@ -58630,10 +60663,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g.
-     * &lt;code&gt;livekit/turn-detector&lt;/code&gt;) as the turn detector: the model scores the probability of the
-     * end-of-utterance token after the turn's transcription and, when
-     * &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt; is set, the turns before it.&lt;/p&gt;
+     * TurnDetectionEndOfUtteranceLlmOptions configures an end-of-utterance LLM (LiveKit-shaped, e.g. &lt;code&gt;livekit/turn-detector&lt;/code&gt;) as the turn detector: the model scores the probability of the end-of-utterance token after the turn's transcription and, when &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt; is set, the turns before it.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionEndOfUtteranceLlmOptions}
@@ -59512,8 +61542,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges
-   * the turn from its text and word timing and is served by vLLM.&lt;/p&gt;
+   * TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges the turn from its text and word timing and is served by vLLM.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionOndewoDeOptions}
@@ -59823,8 +61852,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges
-     * the turn from its text and word timing and is served by vLLM.&lt;/p&gt;
+     * TurnDetectionOndewoDeOptions configures the ONDEWO German turn-detection model as the turn detector. It judges the turn from its text and word timing and is served by vLLM.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionOndewoDeOptions}
@@ -60350,9 +62378,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO
-   * German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn
-   * probability. The Triton heads, the text model's served name and the weights file are server settings.&lt;/p&gt;
+   * TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn probability. The Triton heads, the text model's served name and the weights file are server settings.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionOndewoDeFusionOptions}
@@ -60656,9 +62682,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO
-     * German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn
-     * probability. The Triton heads, the text model's served name and the weights file are server settings.&lt;/p&gt;
+     * TurnDetectionOndewoDeFusionOptions configures the ONDEWO German fusion turn detector. It combines the ONDEWO German text model on vLLM, acoustic heads on Triton and signals computed from the stream into one end-of-turn probability. The Triton heads, the text model's served name and the weights file are server settings.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionOndewoDeFusionOptions}
@@ -61281,9 +63305,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the
-   * turn from the caller's audio alone and is served by Triton.&lt;/p&gt;
-   * &lt;p&gt;Model: &lt;a href="https://github.com/pipecat-ai/smart-turn"&gt;pipecat Smart Turn&lt;/a&gt;&lt;/p&gt;
+   * TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the turn from the caller's audio alone and is served by Triton.
+   *
+   * Model: &lt;a href="https://github.com/pipecat-ai/smart-turn"&gt;pipecat Smart Turn&lt;/a&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionPipecatSmartTurnOptions}
@@ -61838,9 +63862,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the
-     * turn from the caller's audio alone and is served by Triton.&lt;/p&gt;
-     * &lt;p&gt;Model: &lt;a href="https://github.com/pipecat-ai/smart-turn"&gt;pipecat Smart Turn&lt;/a&gt;&lt;/p&gt;
+     * TurnDetectionPipecatSmartTurnOptions configures pipecat Smart Turn v3.2 as the turn detector. It judges the turn from the caller's audio alone and is served by Triton.
+     *
+     * Model: &lt;a href="https://github.com/pipecat-ai/smart-turn"&gt;pipecat Smart Turn&lt;/a&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionPipecatSmartTurnOptions}
@@ -62644,9 +64668,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionConversationContext carries the latest turns of the conversation for
-   * &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt; (see
-   * &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt;). No other detector reads it.&lt;/p&gt;
+   * TurnDetectionConversationContext carries the latest turns of the conversation for &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt; (see &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt;). No other detector reads it.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionConversationContext}
@@ -62927,9 +64949,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionConversationContext carries the latest turns of the conversation for
-     * &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt; (see
-     * &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt;). No other detector reads it.&lt;/p&gt;
+     * TurnDetectionConversationContext carries the latest turns of the conversation for &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt; (see &lt;code&gt;TurnDetectionOptions.turn_detection_conversation_context&lt;/code&gt;). No other detector reads it.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionConversationContext}
@@ -63540,8 +65560,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;One turn of the conversation context of the turn detection, read only by
-   * &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.&lt;/p&gt;
+   * One turn of the conversation context of the turn detection, read only by &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionContextTurn}
@@ -63589,7 +65608,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     /**
      * <pre>
-     * &lt;p&gt;Who spoke the turn.&lt;/p&gt;
+     * Who spoke the turn.
      * </pre>
      *
      * Protobuf enum {@code ondewo.s2t.TurnDetectionContextTurn.Role}
@@ -63988,8 +66007,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;One turn of the conversation context of the turn detection, read only by
-     * &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.&lt;/p&gt;
+     * One turn of the conversation context of the turn detection, read only by &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionContextTurn}
@@ -64416,8 +66434,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;TurnDetectionHoldBands carries the hold bands of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;. No other
-   * detector reads them.&lt;/p&gt;
+   * TurnDetectionHoldBands carries the hold bands of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;. No other detector reads them.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionHoldBands}
@@ -64703,8 +66720,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;TurnDetectionHoldBands carries the hold bands of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;. No other
-     * detector reads them.&lt;/p&gt;
+     * TurnDetectionHoldBands carries the hold bands of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;. No other detector reads them.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionHoldBands}
@@ -65315,7 +67331,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
   }
   /**
    * <pre>
-   * &lt;p&gt;One hold band of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.&lt;/p&gt;
+   * One hold band of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TurnDetectionHoldBand}
@@ -65568,7 +67584,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * &lt;p&gt;One hold band of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.&lt;/p&gt;
+     * One hold band of &lt;code&gt;TurnDetectionEndOfUtteranceLlmOptions&lt;/code&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TurnDetectionHoldBand}
@@ -66867,7 +68883,7 @@ java.lang.String defaultValue);
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.&lt;/p&gt;
+   * Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.OpenaiLlmOptions}
@@ -69206,7 +71222,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.&lt;/p&gt;
+     * Configuration options for OpenAI client chat completion requests used in turn detection and LLM post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.OpenaiLlmOptions}
@@ -73552,7 +75568,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;VoiceActivityDetection contains information about voice activity detection settings.&lt;/p&gt;
+   * VoiceActivityDetection contains information about voice activity detection settings.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.VoiceActivityDetection}
@@ -74085,7 +76101,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;VoiceActivityDetection contains information about voice activity detection settings.&lt;/p&gt;
+     * VoiceActivityDetection contains information about voice activity detection settings.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.VoiceActivityDetection}
@@ -75263,8 +77279,9 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Pyannote contains configuration for the Pyannote voice activity detection model.&lt;/p&gt;
-   * &lt;p&gt;Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb"&gt;pyannote-audio&lt;/a&gt;&lt;/p&gt;
+   * Pyannote contains configuration for the Pyannote voice activity detection model.
+   *
+   * Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb"&gt;pyannote-audio&lt;/a&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Pyannote}
@@ -75688,8 +77705,9 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Pyannote contains configuration for the Pyannote voice activity detection model.&lt;/p&gt;
-     * &lt;p&gt;Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb"&gt;pyannote-audio&lt;/a&gt;&lt;/p&gt;
+     * Pyannote contains configuration for the Pyannote voice activity detection model.
+     *
+     * Library: &lt;a href="https://github.com/pyannote/pyannote-audio/blob/develop/tutorials/voice_activity_detection.ipynb"&gt;pyannote-audio&lt;/a&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Pyannote}
@@ -76470,11 +78488,11 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Silero contains configuration for the Silero voice activity detection model.&lt;/p&gt;
-   * &lt;p&gt;Unlike &lt;code&gt;Pyannote&lt;/code&gt;, Silero is configured with its own parameters rather than
-   * &lt;code&gt;(min_duration_on, min_duration_off)&lt;/code&gt;. They carry exactly the meaning they have
-   * upstream in &lt;code&gt;get_speech_timestamps&lt;/code&gt; / &lt;code&gt;VADIterator&lt;/code&gt;.&lt;/p&gt;
-   * &lt;p&gt;Library: &lt;a href="https://github.com/snakers4/silero-vad"&gt;silero-vad&lt;/a&gt;&lt;/p&gt;
+   * Silero contains configuration for the Silero voice activity detection model.
+   *
+   * Unlike &lt;code&gt;Pyannote&lt;/code&gt;, Silero is configured with its own parameters rather than &lt;code&gt;(min_duration_on, min_duration_off)&lt;/code&gt;. They carry exactly the meaning they have upstream in &lt;code&gt;get_speech_timestamps&lt;/code&gt; / &lt;code&gt;VADIterator&lt;/code&gt;.
+   *
+   * Library: &lt;a href="https://github.com/snakers4/silero-vad"&gt;silero-vad&lt;/a&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Silero}
@@ -77041,11 +79059,11 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Silero contains configuration for the Silero voice activity detection model.&lt;/p&gt;
-     * &lt;p&gt;Unlike &lt;code&gt;Pyannote&lt;/code&gt;, Silero is configured with its own parameters rather than
-     * &lt;code&gt;(min_duration_on, min_duration_off)&lt;/code&gt;. They carry exactly the meaning they have
-     * upstream in &lt;code&gt;get_speech_timestamps&lt;/code&gt; / &lt;code&gt;VADIterator&lt;/code&gt;.&lt;/p&gt;
-     * &lt;p&gt;Library: &lt;a href="https://github.com/snakers4/silero-vad"&gt;silero-vad&lt;/a&gt;&lt;/p&gt;
+     * Silero contains configuration for the Silero voice activity detection model.
+     *
+     * Unlike &lt;code&gt;Pyannote&lt;/code&gt;, Silero is configured with its own parameters rather than &lt;code&gt;(min_duration_on, min_duration_off)&lt;/code&gt;. They carry exactly the meaning they have upstream in &lt;code&gt;get_speech_timestamps&lt;/code&gt; / &lt;code&gt;VADIterator&lt;/code&gt;.
+     *
+     * Library: &lt;a href="https://github.com/snakers4/silero-vad"&gt;silero-vad&lt;/a&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Silero}
@@ -77991,11 +80009,9 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD)
-   * model. Given a reference speaker embedding, it decides whether a newly detected utterance
-   * was spoken by the same person, so that speech from a different speaker (e.g. background
-   * noise, crosstalk, or a barge-in) can be rejected.&lt;/p&gt;
-   * &lt;p&gt;Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"&gt;wespeaker-voxceleb-resnet34-LM&lt;/a&gt;&lt;/p&gt;
+   * WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD) model. Given a reference speaker embedding, it decides whether a newly detected utterance was spoken by the same person, so that speech from a different speaker (e.g. background noise, crosstalk, or a barge-in) can be rejected.
+   *
+   * Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"&gt;wespeaker-voxceleb-resnet34-LM&lt;/a&gt;
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.WespeakerTsd}
@@ -78493,11 +80509,9 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD)
-     * model. Given a reference speaker embedding, it decides whether a newly detected utterance
-     * was spoken by the same person, so that speech from a different speaker (e.g. background
-     * noise, crosstalk, or a barge-in) can be rejected.&lt;/p&gt;
-     * &lt;p&gt;Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"&gt;wespeaker-voxceleb-resnet34-LM&lt;/a&gt;&lt;/p&gt;
+     * WespeakerTsd contains configuration for the WeSpeaker target-speaker detection (TSD) model. Given a reference speaker embedding, it decides whether a newly detected utterance was spoken by the same person, so that speech from a different speaker (e.g. background noise, crosstalk, or a barge-in) can be rejected.
+     *
+     * Library: &lt;a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM"&gt;wespeaker-voxceleb-resnet34-LM&lt;/a&gt;
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.WespeakerTsd}
@@ -79295,7 +81309,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;PostProcessing contains the configuration for post-processing.&lt;/p&gt;
+   * PostProcessing contains the configuration for post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.PostProcessing}
@@ -79618,7 +81632,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;PostProcessing contains the configuration for post-processing.&lt;/p&gt;
+     * PostProcessing contains the configuration for post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.PostProcessing}
@@ -80236,7 +82250,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;PostProcessors contains configurations for post-processors.&lt;/p&gt;
+   * PostProcessors contains configurations for post-processors.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.PostProcessors}
@@ -80595,7 +82609,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;PostProcessors contains configurations for post-processors.&lt;/p&gt;
+     * PostProcessors contains configurations for post-processors.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.PostProcessors}
@@ -81363,7 +83377,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;SymSpell contains configuration for the SymSpell spelling correction.&lt;/p&gt;
+   * SymSpell contains configuration for the SymSpell spelling correction.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.SymSpell}
@@ -81672,7 +83686,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;SymSpell contains configuration for the SymSpell spelling correction.&lt;/p&gt;
+     * SymSpell contains configuration for the SymSpell spelling correction.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.SymSpell}
@@ -82137,7 +84151,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tNormalization contains configuration for the speech-to-text normalization.&lt;/p&gt;
+   * S2tNormalization contains configuration for the speech-to-text normalization.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tNormalization}
@@ -82463,7 +84477,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tNormalization contains configuration for the speech-to-text normalization.&lt;/p&gt;
+     * S2tNormalization contains configuration for the speech-to-text normalization.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tNormalization}
@@ -83248,7 +85262,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.&lt;/p&gt;
+   * S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessing}
@@ -84135,7 +86149,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.&lt;/p&gt;
+     * S2tLlmPostProcessing contains configuration for the speech-to-text postprocessing with LLM.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessing}
@@ -86428,7 +88442,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the options to translation task in LLM post-processing.&lt;/p&gt;
+   * Configuration of the options to translation task in LLM post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingTranslationOptions}
@@ -86819,7 +88833,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the options to translation task in LLM post-processing.&lt;/p&gt;
+     * Configuration of the options to translation task in LLM post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingTranslationOptions}
@@ -87490,7 +89504,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the options to inverse-normalization task in LLM post-processing.&lt;/p&gt;
+   * Configuration of the options to inverse-normalization task in LLM post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingInverseNormalizationOptions}
@@ -88055,7 +90069,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the options to inverse-normalization task in LLM post-processing.&lt;/p&gt;
+     * Configuration of the options to inverse-normalization task in LLM post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingInverseNormalizationOptions}
@@ -89569,7 +91583,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the options to normalization task in LLM post-processing.&lt;/p&gt;
+   * Configuration of the options to normalization task in LLM post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingNormalizationOptions}
@@ -90134,7 +92148,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the options to normalization task in LLM post-processing.&lt;/p&gt;
+     * Configuration of the options to normalization task in LLM post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingNormalizationOptions}
@@ -91553,7 +93567,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Configuration of the options to summarization task in LLM post-processing.&lt;/p&gt;
+   * Configuration of the options to summarization task in LLM post-processing.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingSummarizationOptions}
@@ -91955,7 +93969,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Configuration of the options to summarization task in LLM post-processing.&lt;/p&gt;
+     * Configuration of the options to summarization task in LLM post-processing.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingSummarizationOptions}
@@ -92516,9 +94530,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number,
-   * date and time, credit card number, social security number, time zone).
-   * Used by both normalization and inverse-normalization tasks.&lt;/p&gt;
+   * Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number, date and time, credit card number, social security number, time zone). Used by both normalization and inverse-normalization tasks.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingSubTaskOptions}
@@ -92837,9 +94849,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number,
-     * date and time, credit card number, social security number, time zone).
-     * Used by both normalization and inverse-normalization tasks.&lt;/p&gt;
+     * Common configuration for an individual LLM post-processing sub-task (e.g. email, phone number, date and time, credit card number, social security number, time zone). Used by both normalization and inverse-normalization tasks.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.S2tLlmPostProcessingSubTaskOptions}
@@ -93257,7 +95267,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;Logging contains configuration for logging.&lt;/p&gt;
+   * Logging contains configuration for logging.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.Logging}
@@ -93569,7 +95579,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;Logging contains configuration for logging.&lt;/p&gt;
+     * Logging contains configuration for logging.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.Logging}
@@ -94009,7 +96019,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.&lt;/p&gt;
+   * ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tLanguageModelsRequest}
@@ -94281,7 +96291,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.&lt;/p&gt;
+     * ListS2tLanguageModelsRequest is used to request a list of available language models for specified pipelines.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tLanguageModelsRequest}
@@ -94702,7 +96712,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;LanguageModelPipelineId contains information about a pipeline and its available language models.&lt;/p&gt;
+   * LanguageModelPipelineId contains information about a pipeline and its available language models.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.LanguageModelPipelineId}
@@ -95028,7 +97038,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;LanguageModelPipelineId contains information about a pipeline and its available language models.&lt;/p&gt;
+     * LanguageModelPipelineId contains information about a pipeline and its available language models.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.LanguageModelPipelineId}
@@ -95544,7 +97554,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.&lt;/p&gt;
+   * ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tLanguageModelsResponse}
@@ -95835,7 +97845,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.&lt;/p&gt;
+     * ListS2tLanguageModelsResponse is used to return the available language models for specified pipelines.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tLanguageModelsResponse}
@@ -96463,7 +98473,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.&lt;/p&gt;
+   * CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.CreateUserLanguageModelRequest}
@@ -96717,7 +98727,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.&lt;/p&gt;
+     * CreateUserLanguageModelRequest is used to request the creation of a new user-specific language model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.CreateUserLanguageModelRequest}
@@ -97026,7 +99036,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.&lt;/p&gt;
+   * DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.DeleteUserLanguageModelRequest}
@@ -97280,7 +99290,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.&lt;/p&gt;
+     * DeleteUserLanguageModelRequest is used to request the deletion of a user-specific language model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.DeleteUserLanguageModelRequest}
@@ -97600,7 +99610,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.&lt;/p&gt;
+   * AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.AddDataToUserLanguageModelRequest}
@@ -97882,7 +99892,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.&lt;/p&gt;
+     * AddDataToUserLanguageModelRequest is used to request the addition of data to a user-specific language model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.AddDataToUserLanguageModelRequest}
@@ -98260,7 +100270,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;TrainUserLanguageModelRequest is used to request the training of a user-specific language model.&lt;/p&gt;
+   * TrainUserLanguageModelRequest is used to request the training of a user-specific language model.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.TrainUserLanguageModelRequest}
@@ -98541,7 +100551,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;TrainUserLanguageModelRequest is used to request the training of a user-specific language model.&lt;/p&gt;
+     * TrainUserLanguageModelRequest is used to request the training of a user-specific language model.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.TrainUserLanguageModelRequest}
@@ -98906,8 +100916,9 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;The request message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.&lt;/p&gt;
-   * &lt;p&gt;Filter pipelines by attributes in request.&lt;/p&gt;
+   * The request message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.
+   *
+   * Filter pipelines by attributes in request.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tNormalizationPipelinesRequest}
@@ -99161,8 +101172,9 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;The request message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.&lt;/p&gt;
-     * &lt;p&gt;Filter pipelines by attributes in request.&lt;/p&gt;
+     * The request message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.
+     *
+     * Filter pipelines by attributes in request.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tNormalizationPipelinesRequest}
@@ -99500,7 +101512,7 @@ java.lang.String defaultValue) {
   }
   /**
    * <pre>
-   * &lt;p&gt;The response message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.&lt;/p&gt;
+   * The response message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.
    * </pre>
    *
    * Protobuf type {@code ondewo.s2t.ListS2tNormalizationPipelinesResponse}
@@ -99776,7 +101788,7 @@ java.lang.String defaultValue) {
     }
     /**
      * <pre>
-     * &lt;p&gt;The response message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.&lt;/p&gt;
+     * The response message for &lt;code&gt;ListS2tNormalizationPipelines&lt;/code&gt;.
      * </pre>
      *
      * Protobuf type {@code ondewo.s2t.ListS2tNormalizationPipelinesResponse}
@@ -100215,6 +102227,11 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ondewo_s2t_TranscribeStreamResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ondewo_s2t_TurnDecision_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ondewo_s2t_TurnDecision_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_ondewo_s2t_TranscribeFileRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -100610,7 +102627,7 @@ java.lang.String defaultValue) {
       "n_api\030\001 \001(\010H\000\210\001\001\022\'\n\032use_detailed_output_" +
       "format\030\002 \001(\010H\001\210\001\001B\035\n\033_use_fast_transcrip" +
       "tion_apiB\035\n\033_use_detailed_output_format\"" +
-      "\327\002\n\032TranscriptionReturnOptions\022\036\n\026return" +
+      "\366\002\n\032TranscriptionReturnOptions\022\036\n\026return" +
       "_start_of_speech\030\001 \001(\010\022\024\n\014return_audio\030\002" +
       " \001(\010\022\037\n\027return_confidence_score\030\003 \001(\010\022)\n" +
       "!return_alternative_transcriptions\030\004 \001(\010" +
@@ -100618,466 +102635,489 @@ java.lang.String defaultValue) {
       "\030\005 \001(\005\022 \n\030return_alternative_words\030\006 \001(\010" +
       "\022#\n\033return_alternative_words_nr\030\007 \001(\005\022\032\n" +
       "\022return_word_timing\030\010 \001(\010\022&\n\036return_end_" +
-      "of_speech_candidate\030\t \001(\010\"\337\002\n\031UtteranceD" +
-      "etectionOptions\022\036\n\024transcribe_not_final\030" +
-      "\001 \001(\010H\000\022\032\n\022next_chunk_timeout\030\002 \001(\002\022:\n\016t" +
-      "urn_detection\030\003 \001(\0132 .ondewo.s2t.TurnDet" +
-      "ectionOptionsH\001\022!\n\024min_audio_chunk_size\030" +
-      "\004 \001(\003H\002\210\001\001\0220\n#transcribe_not_final_perio" +
-      "d_seconds\030\005 \001(\002H\003\210\001\001B\034\n\032oneof_transcribe" +
-      "_not_finalB\026\n\024oneof_turn_detectionB\027\n\025_m" +
-      "in_audio_chunk_sizeB&\n$_transcribe_not_f" +
-      "inal_period_seconds\"\220\001\n\025PostProcessingOp" +
-      "tions\022\033\n\023spelling_correction\030\001 \001(\010\022\021\n\tno" +
-      "rmalize\030\002 \001(\010\022*\n\006config\030\003 \001(\0132\032.ondewo.s" +
-      "2t.PostProcessing\022\033\n\023llm_post_processing" +
-      "\030\004 \001(\010\"\243\001\n\rTranscription\022\025\n\rtranscriptio" +
-      "n\030\001 \001(\t\022\030\n\020confidence_score\030\002 \001(\002\022%\n\005wor" +
-      "ds\030\003 \003(\0132\026.ondewo.s2t.WordDetail\022:\n\014alte" +
-      "rnatives\030\004 \003(\0132$.ondewo.s2t.Transcriptio" +
-      "nAlternative\"i\n\030TranscriptionAlternative" +
-      "\022\022\n\ntranscript\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002" +
-      "\022%\n\005words\030\003 \003(\0132\026.ondewo.s2t.WordDetail\"" +
-      "\214\001\n\nWordDetail\022\022\n\nstart_time\030\001 \001(\002\022\020\n\010en" +
-      "d_time\030\002 \001(\002\022\014\n\004word\030\003 \001(\t\022\022\n\nconfidence" +
-      "\030\004 \001(\002\0226\n\021word_alternatives\030\005 \003(\0132\033.onde" +
-      "wo.s2t.WordAlternative\"3\n\017WordAlternativ" +
-      "e\022\014\n\004word\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\"\216\001\n\027" +
-      "TranscribeStreamRequest\022\023\n\013audio_chunk\030\001" +
-      " \001(\014\022\025\n\rend_of_stream\030\002 \001(\010\0223\n\006config\030\003 " +
-      "\001(\0132#.ondewo.s2t.TranscribeRequestConfig" +
-      "\022\022\n\nmute_audio\030\004 \001(\010\"\244\002\n\030TranscribeStrea" +
-      "mResponse\0221\n\016transcriptions\030\001 \003(\0132\031.onde" +
-      "wo.s2t.Transcription\022\014\n\004time\030\002 \001(\002\022\r\n\005fi" +
-      "nal\030\003 \001(\010\022\024\n\014return_audio\030\004 \001(\010\022\r\n\005audio" +
-      "\030\005 \001(\014\022\027\n\017utterance_start\030\006 \001(\010\022\022\n\naudio" +
-      "_uuid\030\007 \001(\t\022\037\n\027end_of_speech_candidate\030\t" +
-      " \001(\010\0225\n\006config\030\010 \001(\0132#.ondewo.s2t.Transc" +
-      "ribeRequestConfigH\000B\016\n\014oneof_config\"`\n\025T" +
-      "ranscribeFileRequest\022\022\n\naudio_file\030\001 \001(\014" +
-      "\0223\n\006config\030\002 \001(\0132#.ondewo.s2t.Transcribe" +
-      "RequestConfig\"m\n\026TranscribeFileResponse\022" +
-      "1\n\016transcriptions\030\001 \003(\0132\031.ondewo.s2t.Tra" +
-      "nscription\022\014\n\004time\030\002 \001(\002\022\022\n\naudio_uuid\030\003" +
-      " \001(\t\"\033\n\rS2tPipelineId\022\n\n\002id\030\001 \001(\t\"o\n\027Lis" +
-      "tS2tPipelinesRequest\022\021\n\tlanguages\030\001 \003(\t\022" +
-      "\027\n\017pipeline_owners\030\002 \003(\t\022\017\n\007domains\030\003 \003(" +
-      "\t\022\027\n\017registered_only\030\004 \001(\010\"S\n\030ListS2tPip" +
-      "elinesResponse\0227\n\020pipeline_configs\030\001 \003(\013" +
-      "2\035.ondewo.s2t.Speech2TextConfig\"C\n\027ListS" +
-      "2tLanguagesRequest\022\017\n\007domains\030\001 \003(\t\022\027\n\017p" +
-      "ipeline_owners\030\002 \003(\t\"-\n\030ListS2tLanguages" +
-      "Response\022\021\n\tlanguages\030\001 \003(\t\"C\n\025ListS2tDo" +
-      "mainsRequest\022\021\n\tlanguages\030\001 \003(\t\022\027\n\017pipel" +
-      "ine_owners\030\002 \003(\t\")\n\026ListS2tDomainsRespon" +
-      "se\022\017\n\007domains\030\001 \003(\t\",\n\031S2tGetServiceInfo" +
-      "Response\022\017\n\007version\030\001 \001(\t\"\345\002\n\021Speech2Tex" +
-      "tConfig\022\n\n\002id\030\001 \001(\t\022/\n\013description\030\002 \001(\013" +
-      "2\032.ondewo.s2t.S2tDescription\022\016\n\006active\030\003" +
-      " \001(\010\022+\n\tinference\030\004 \001(\0132\030.ondewo.s2t.S2t" +
-      "Inference\0225\n\020streaming_server\030\005 \001(\0132\033.on" +
-      "dewo.s2t.StreamingServer\022D\n\030voice_activi" +
-      "ty_detection\030\006 \001(\0132\".ondewo.s2t.VoiceAct" +
-      "ivityDetection\0223\n\017post_processing\030\007 \001(\0132" +
-      "\032.ondewo.s2t.PostProcessing\022$\n\007logging\030\010" +
-      " \001(\0132\023.ondewo.s2t.Logging\"\\\n\016S2tDescript" +
-      "ion\022\020\n\010language\030\001 \001(\t\022\026\n\016pipeline_owner\030" +
-      "\002 \001(\t\022\016\n\006domain\030\003 \001(\t\022\020\n\010comments\030\004 \001(\t\"" +
-      "\261\001\n\014S2tInference\0223\n\017acoustic_models\030\001 \001(" +
-      "\0132\032.ondewo.s2t.AcousticModels\0223\n\017languag" +
-      "e_models\030\002 \001(\0132\032.ondewo.s2t.LanguageMode" +
-      "ls\0227\n\021inference_backend\030\003 \001(\0162\034.ondewo.s" +
-      "2t.InferenceBackend\"\226\004\n\016AcousticModels\022\014" +
-      "\n\004type\030\001 \001(\t\022$\n\007wav2vec\030\002 \001(\0132\023.ondewo.s" +
-      "2t.Wav2Vec\0221\n\016wav2vec_triton\030\003 \001(\0132\031.ond" +
-      "ewo.s2t.Wav2VecTriton\022$\n\007whisper\030\004 \001(\0132\023" +
-      ".ondewo.s2t.Whisper\0221\n\016whisper_triton\030\005 " +
-      "\001(\0132\031.ondewo.s2t.WhisperTriton\022C\n\030s2t_cl" +
-      "oud_service_amazon\030\006 \001(\0132!.ondewo.s2t.S2" +
-      "tCloudServiceAmazon\022G\n\032s2t_cloud_service" +
-      "_deepgram\030\007 \001(\0132#.ondewo.s2t.S2tCloudSer" +
-      "viceDeepgram\022C\n\030s2t_cloud_service_google" +
-      "\030\010 \001(\0132!.ondewo.s2t.S2tCloudServiceGoogl" +
-      "e\022I\n\033s2t_cloud_service_microsoft\030\t \001(\0132$" +
-      ".ondewo.s2t.S2tCloudServiceMicrosoft\022&\n\010" +
-      "parakeet\030\n \001(\0132\024.ondewo.s2t.Parakeet\"\315\001\n" +
-      "\025S2tCloudServiceAmazon\022\020\n\010language\030\001 \001(\t" +
-      "\022\033\n\023streaming_available\030\002 \001(\010\022,\n$enable_" +
-      "partial_results_stabilization\030\003 \001(\010\022!\n\031p" +
-      "artial_results_stability\030\004 \001(\t\022\033\n\023langua" +
-      "ge_model_name\030\005 \001(\t\022\027\n\017vocabulary_name\030\006" +
-      " \001(\t\"\243\001\n\027S2tCloudServiceDeepgram\022\022\n\nmode" +
-      "l_name\030\001 \001(\t\022\020\n\010language\030\002 \001(\t\022\021\n\tpunctu" +
-      "ate\030\003 \001(\010\022\024\n\014smart_format\030\004 \001(\010\022\020\n\010numer" +
-      "als\030\005 \001(\010\022\024\n\014measurements\030\006 \001(\010\022\021\n\tdicta" +
-      "tion\030\007 \001(\010\"\341\001\n\025S2tCloudServiceGoogle\022\022\n\n" +
-      "model_name\030\001 \001(\t\022\020\n\010language\030\002 \001(\t\022$\n\034en" +
-      "able_automatic_punctuation\030\003 \001(\010\022 \n\030enab" +
-      "le_word_time_offsets\030\004 \001(\010\022\036\n\026enable_wor" +
-      "d_confidence\030\005 \001(\010\022 \n\030transcript_normali" +
-      "zation\030\006 \001(\010\022\030\n\020max_alternatives\030\007 \001(\005\"t" +
-      "\n\030S2tCloudServiceMicrosoft\022\020\n\010language\030\001" +
-      " \001(\t\022\"\n\032use_fast_transcription_api\030\002 \001(\010" +
-      "\022\"\n\032use_detailed_output_format\030\003 \001(\010\"N\n\007" +
-      "Whisper\022\022\n\nmodel_path\030\001 \001(\t\022\017\n\007use_gpu\030\002" +
-      " \001(\010\022\020\n\010language\030\003 \001(\t\022\014\n\004task\030\004 \001(\t\"\326\001\n" +
-      "\rWhisperTriton\022\026\n\016processor_path\030\001 \001(\t\022\031" +
-      "\n\021triton_model_name\030\002 \001(\t\022\034\n\024triton_mode" +
-      "l_version\030\003 \001(\t\022\034\n\024check_status_timeout\030" +
-      "\004 \001(\003\022\020\n\010language\030\005 \001(\t\022\014\n\004task\030\006 \001(\t\022\032\n" +
-      "\022triton_server_host\030\007 \001(\t\022\032\n\022triton_serv" +
-      "er_port\030\010 \001(\003\".\n\007Wav2Vec\022\022\n\nmodel_path\030\001" +
-      " \001(\t\022\017\n\007use_gpu\030\002 \001(\010\"\266\001\n\rWav2VecTriton\022" +
-      "\026\n\016processor_path\030\001 \001(\t\022\031\n\021triton_model_" +
-      "name\030\002 \001(\t\022\034\n\024triton_model_version\030\003 \001(\t" +
-      "\022\034\n\024check_status_timeout\030\004 \001(\003\022\032\n\022triton" +
-      "_server_host\030\005 \001(\t\022\032\n\022triton_server_port" +
-      "\030\006 \001(\003\"\231\001\n\010Parakeet\022\031\n\021triton_model_name" +
-      "\030\001 \001(\t\022\034\n\024triton_model_version\030\002 \001(\t\022\034\n\024" +
-      "check_status_timeout\030\003 \001(\003\022\032\n\022triton_ser" +
-      "ver_host\030\004 \001(\t\022\032\n\022triton_server_port\030\005 \001" +
-      "(\003\"%\n\007PtFiles\022\014\n\004path\030\001 \001(\t\022\014\n\004step\030\002 \001(" +
-      "\t\"\030\n\010CkptFile\022\014\n\004path\030\001 \001(\t\"\210\001\n\016Language" +
-      "Models\022\014\n\004path\030\001 \001(\t\022\021\n\tbeam_size\030\002 \001(\003\022" +
-      "\022\n\ndefault_lm\030\003 \001(\t\022 \n\030beam_search_score" +
-      "r_alpha\030\004 \001(\002\022\037\n\027beam_search_scorer_beta" +
-      "\030\005 \001(\002\"\221\001\n\017StreamingServer\022\014\n\004host\030\001 \001(\t" +
-      "\022\014\n\004port\030\002 \001(\003\022\024\n\014output_style\030\003 \001(\t\022L\n\034" +
-      "streaming_speech_recognition\030\004 \001(\0132&.ond" +
-      "ewo.s2t.StreamingSpeechRecognition\"\326\002\n\032S" +
-      "treamingSpeechRecognition\022!\n\024transcribe_" +
-      "not_final\030\001 \001(\010H\000\210\001\001\022\027\n\017decoding_method\030" +
-      "\002 \001(\t\022\025\n\rsampling_rate\030\003 \001(\003\022\034\n\024min_audi" +
-      "o_chunk_size\030\004 \001(\003\022\032\n\022next_chunk_timeout" +
-      "\030\005 \001(\002\0228\n\016turn_detection\030\006 \001(\0132 .ondewo." +
-      "s2t.TurnDetectionOptions\0220\n#transcribe_n" +
-      "ot_final_period_seconds\030\007 \001(\002H\001\210\001\001B\027\n\025_t" +
-      "ranscribe_not_finalB&\n$_transcribe_not_f" +
-      "inal_period_seconds\"\335\010\n\024TurnDetectionOpt" +
-      "ions\022\023\n\006active\030\001 \001(\010H\001\210\001\001\022&\n\031full_uttera" +
-      "nce_deployment\030\002 \001(\010H\002\210\001\001\022-\n\034turn_detect" +
-      "ion_system_prompt\030\003 \001(\tB\002\030\001H\003\210\001\001\022+\n\032turn" +
-      "_detection_user_prompt\030\004 \001(\tB\002\030\001H\004\210\001\001\022P\n" +
-      "!turn_detection_llm_openai_options\030\005 \001(\013" +
-      "2\034.ondewo.s2t.OpenaiLlmOptionsB\002\030\001H\005\210\001\001\022" +
-      "+\n\036incomplete_max_silence_seconds\030\006 \001(\002H" +
-      "\006\210\001\001\022^\n#turn_detection_conversation_cont" +
-      "ext\030\007 \001(\0132,.ondewo.s2t.TurnDetectionConv" +
-      "ersationContextH\007\210\001\001\022R\n\037turn_detection_c" +
-      "hat_llm_options\030\010 \001(\0132\'.ondewo.s2t.TurnD" +
-      "etectionChatLlmOptionsH\000\022h\n+turn_detecti" +
-      "on_end_of_utterance_llm_options\030\t \001(\01321." +
-      "ondewo.s2t.TurnDetectionEndOfUtteranceLl" +
-      "mOptionsH\000\022T\n turn_detection_ondewo_de_o" +
-      "ptions\030\n \001(\0132(.ondewo.s2t.TurnDetectionO" +
-      "ndewoDeOptionsH\000\022a\n\'turn_detection_ondew" +
-      "o_de_fusion_options\030\013 \001(\0132..ondewo.s2t.T" +
-      "urnDetectionOndewoDeFusionOptionsH\000\022e\n)t" +
-      "urn_detection_pipecat_smart_turn_options" +
-      "\030\014 \001(\01320.ondewo.s2t.TurnDetectionPipecat" +
-      "SmartTurnOptionsH\000B\025\n\023oneof_turn_detecto" +
-      "rB\t\n\007_activeB\034\n\032_full_utterance_deployme" +
-      "ntB\037\n\035_turn_detection_system_promptB\035\n\033_" +
-      "turn_detection_user_promptB$\n\"_turn_dete" +
-      "ction_llm_openai_optionsB!\n\037_incomplete_" +
-      "max_silence_secondsB&\n$_turn_detection_c" +
-      "onversation_context\"\313\001\n\033TurnDetectionCha" +
-      "tLlmOptions\022=\n\022openai_llm_options\030\001 \001(\0132" +
-      "\034.ondewo.s2t.OpenaiLlmOptionsH\000\210\001\001\022\032\n\rsy" +
-      "stem_prompt\030\002 \001(\tH\001\210\001\001\022\030\n\013user_prompt\030\003 " +
-      "\001(\tH\002\210\001\001B\025\n\023_openai_llm_optionsB\020\n\016_syst" +
-      "em_promptB\016\n\014_user_prompt\"\255\003\n%TurnDetect" +
-      "ionEndOfUtteranceLlmOptions\022=\n\022openai_ll" +
-      "m_options\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlmOp" +
-      "tionsH\000\210\001\001\022.\n!end_of_turn_probability_th" +
-      "reshold\030\002 \001(\002H\001\210\001\001\022J\n\031turn_detection_hol" +
-      "d_bands\030\003 \001(\0132\".ondewo.s2t.TurnDetection" +
-      "HoldBandsH\002\210\001\001\022 \n\023uncertain_min_words\030\004 " +
-      "\001(\rH\003\210\001\001\022\036\n\021exact_probability\030\005 \001(\010H\004\210\001\001" +
-      "B\025\n\023_openai_llm_optionsB$\n\"_end_of_turn_" +
-      "probability_thresholdB\034\n\032_turn_detection" +
-      "_hold_bandsB\026\n\024_uncertain_min_wordsB\024\n\022_" +
-      "exact_probability\"\312\001\n\034TurnDetectionOndew" +
-      "oDeOptions\022=\n\022openai_llm_options\030\001 \001(\0132\034" +
+      "of_speech_candidate\030\t \001(\010\022\035\n\025return_turn" +
+      "_decisions\030\n \001(\010\"\337\002\n\031UtteranceDetectionO" +
+      "ptions\022\036\n\024transcribe_not_final\030\001 \001(\010H\000\022\032" +
+      "\n\022next_chunk_timeout\030\002 \001(\002\022:\n\016turn_detec" +
+      "tion\030\003 \001(\0132 .ondewo.s2t.TurnDetectionOpt" +
+      "ionsH\001\022!\n\024min_audio_chunk_size\030\004 \001(\003H\002\210\001" +
+      "\001\0220\n#transcribe_not_final_period_seconds" +
+      "\030\005 \001(\002H\003\210\001\001B\034\n\032oneof_transcribe_not_fina" +
+      "lB\026\n\024oneof_turn_detectionB\027\n\025_min_audio_" +
+      "chunk_sizeB&\n$_transcribe_not_final_peri" +
+      "od_seconds\"\220\001\n\025PostProcessingOptions\022\033\n\023" +
+      "spelling_correction\030\001 \001(\010\022\021\n\tnormalize\030\002" +
+      " \001(\010\022*\n\006config\030\003 \001(\0132\032.ondewo.s2t.PostPr" +
+      "ocessing\022\033\n\023llm_post_processing\030\004 \001(\010\"\243\001" +
+      "\n\rTranscription\022\025\n\rtranscription\030\001 \001(\t\022\030" +
+      "\n\020confidence_score\030\002 \001(\002\022%\n\005words\030\003 \003(\0132" +
+      "\026.ondewo.s2t.WordDetail\022:\n\014alternatives\030" +
+      "\004 \003(\0132$.ondewo.s2t.TranscriptionAlternat" +
+      "ive\"i\n\030TranscriptionAlternative\022\022\n\ntrans" +
+      "cript\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\022%\n\005words" +
+      "\030\003 \003(\0132\026.ondewo.s2t.WordDetail\"\214\001\n\nWordD" +
+      "etail\022\022\n\nstart_time\030\001 \001(\002\022\020\n\010end_time\030\002 " +
+      "\001(\002\022\014\n\004word\030\003 \001(\t\022\022\n\nconfidence\030\004 \001(\002\0226\n" +
+      "\021word_alternatives\030\005 \003(\0132\033.ondewo.s2t.Wo" +
+      "rdAlternative\"3\n\017WordAlternative\022\014\n\004word" +
+      "\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\"\216\001\n\027Transcrib" +
+      "eStreamRequest\022\023\n\013audio_chunk\030\001 \001(\014\022\025\n\re" +
+      "nd_of_stream\030\002 \001(\010\0223\n\006config\030\003 \001(\0132#.ond" +
+      "ewo.s2t.TranscribeRequestConfig\022\022\n\nmute_" +
+      "audio\030\004 \001(\010\"\325\002\n\030TranscribeStreamResponse" +
+      "\0221\n\016transcriptions\030\001 \003(\0132\031.ondewo.s2t.Tr" +
+      "anscription\022\014\n\004time\030\002 \001(\002\022\r\n\005final\030\003 \001(\010" +
+      "\022\024\n\014return_audio\030\004 \001(\010\022\r\n\005audio\030\005 \001(\014\022\027\n" +
+      "\017utterance_start\030\006 \001(\010\022\022\n\naudio_uuid\030\007 \001" +
+      "(\t\022\037\n\027end_of_speech_candidate\030\t \001(\010\022/\n\rt" +
+      "urn_decision\030\n \001(\0132\030.ondewo.s2t.TurnDeci" +
+      "sion\0225\n\006config\030\010 \001(\0132#.ondewo.s2t.Transc" +
+      "ribeRequestConfigH\000B\016\n\014oneof_config\"\334\006\n\014" +
+      "TurnDecision\0221\n\007outcome\030\001 \001(\0162 .ondewo.s" +
+      "2t.TurnDecision.Outcome\022<\n\rturn_detector" +
+      "\030\002 \001(\0162%.ondewo.s2t.TurnDecision.TurnDet" +
+      "ector\022$\n\027end_of_turn_probability\030\003 \001(\002H\000" +
+      "\210\001\001\022.\n!end_of_turn_probability_threshold" +
+      "\030\004 \001(\002H\001\210\001\001\022\027\n\017silence_seconds\030\005 \001(\002\"\316\002\n" +
+      "\007Outcome\022\027\n\023OUTCOME_UNSPECIFIED\020\000\022\030\n\024OUT" +
+      "COME_NOT_FINISHED\020\001\022\026\n\022OUTCOME_NO_VERDIC" +
+      "T\020\002\022\033\n\027OUTCOME_DICTATION_GUARD\020\003\022\032\n\026OUTC" +
+      "OME_HOLD_UNCERTAIN\020\004\022\032\n\026OUTCOME_HOLD_MIN" +
+      "_DELAY\020\005\022\024\n\020OUTCOME_FINISHED\020\006\022\030\n\024OUTCOM" +
+      "E_HOLD_ELAPSED\020\007\022\031\n\025OUTCOME_SILENCE_LIMI" +
+      "T\020\010\022\031\n\025OUTCOME_END_OF_SPEECH\020\t\022\"\n\036OUTCOM" +
+      "E_MAX_UTTERANCE_DURATION\020\n\022\031\n\025OUTCOME_EN" +
+      "D_OF_STREAM\020\013\"\330\001\n\014TurnDetector\022\035\n\031TURN_D" +
+      "ETECTOR_UNSPECIFIED\020\000\022\032\n\026TURN_DETECTOR_C" +
+      "HAT_LLM\020\001\022&\n\"TURN_DETECTOR_END_OF_UTTERA" +
+      "NCE_LLM\020\002\022\033\n\027TURN_DETECTOR_ONDEWO_DE\020\003\022\"" +
+      "\n\036TURN_DETECTOR_ONDEWO_DE_FUSION\020\004\022$\n TU" +
+      "RN_DETECTOR_PIPECAT_SMART_TURN\020\005B\032\n\030_end" +
+      "_of_turn_probabilityB$\n\"_end_of_turn_pro" +
+      "bability_threshold\"`\n\025TranscribeFileRequ" +
+      "est\022\022\n\naudio_file\030\001 \001(\014\0223\n\006config\030\002 \001(\0132" +
+      "#.ondewo.s2t.TranscribeRequestConfig\"m\n\026" +
+      "TranscribeFileResponse\0221\n\016transcriptions" +
+      "\030\001 \003(\0132\031.ondewo.s2t.Transcription\022\014\n\004tim" +
+      "e\030\002 \001(\002\022\022\n\naudio_uuid\030\003 \001(\t\"\033\n\rS2tPipeli" +
+      "neId\022\n\n\002id\030\001 \001(\t\"o\n\027ListS2tPipelinesRequ" +
+      "est\022\021\n\tlanguages\030\001 \003(\t\022\027\n\017pipeline_owner" +
+      "s\030\002 \003(\t\022\017\n\007domains\030\003 \003(\t\022\027\n\017registered_o" +
+      "nly\030\004 \001(\010\"S\n\030ListS2tPipelinesResponse\0227\n" +
+      "\020pipeline_configs\030\001 \003(\0132\035.ondewo.s2t.Spe" +
+      "ech2TextConfig\"C\n\027ListS2tLanguagesReques" +
+      "t\022\017\n\007domains\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 " +
+      "\003(\t\"-\n\030ListS2tLanguagesResponse\022\021\n\tlangu" +
+      "ages\030\001 \003(\t\"C\n\025ListS2tDomainsRequest\022\021\n\tl" +
+      "anguages\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 \003(\t\"" +
+      ")\n\026ListS2tDomainsResponse\022\017\n\007domains\030\001 \003" +
+      "(\t\",\n\031S2tGetServiceInfoResponse\022\017\n\007versi" +
+      "on\030\001 \001(\t\"\345\002\n\021Speech2TextConfig\022\n\n\002id\030\001 \001" +
+      "(\t\022/\n\013description\030\002 \001(\0132\032.ondewo.s2t.S2t" +
+      "Description\022\016\n\006active\030\003 \001(\010\022+\n\tinference" +
+      "\030\004 \001(\0132\030.ondewo.s2t.S2tInference\0225\n\020stre" +
+      "aming_server\030\005 \001(\0132\033.ondewo.s2t.Streamin" +
+      "gServer\022D\n\030voice_activity_detection\030\006 \001(" +
+      "\0132\".ondewo.s2t.VoiceActivityDetection\0223\n" +
+      "\017post_processing\030\007 \001(\0132\032.ondewo.s2t.Post" +
+      "Processing\022$\n\007logging\030\010 \001(\0132\023.ondewo.s2t" +
+      ".Logging\"\\\n\016S2tDescription\022\020\n\010language\030\001" +
+      " \001(\t\022\026\n\016pipeline_owner\030\002 \001(\t\022\016\n\006domain\030\003" +
+      " \001(\t\022\020\n\010comments\030\004 \001(\t\"\261\001\n\014S2tInference\022" +
+      "3\n\017acoustic_models\030\001 \001(\0132\032.ondewo.s2t.Ac" +
+      "ousticModels\0223\n\017language_models\030\002 \001(\0132\032." +
+      "ondewo.s2t.LanguageModels\0227\n\021inference_b" +
+      "ackend\030\003 \001(\0162\034.ondewo.s2t.InferenceBacke" +
+      "nd\"\226\004\n\016AcousticModels\022\014\n\004type\030\001 \001(\t\022$\n\007w" +
+      "av2vec\030\002 \001(\0132\023.ondewo.s2t.Wav2Vec\0221\n\016wav" +
+      "2vec_triton\030\003 \001(\0132\031.ondewo.s2t.Wav2VecTr" +
+      "iton\022$\n\007whisper\030\004 \001(\0132\023.ondewo.s2t.Whisp" +
+      "er\0221\n\016whisper_triton\030\005 \001(\0132\031.ondewo.s2t." +
+      "WhisperTriton\022C\n\030s2t_cloud_service_amazo" +
+      "n\030\006 \001(\0132!.ondewo.s2t.S2tCloudServiceAmaz" +
+      "on\022G\n\032s2t_cloud_service_deepgram\030\007 \001(\0132#" +
+      ".ondewo.s2t.S2tCloudServiceDeepgram\022C\n\030s" +
+      "2t_cloud_service_google\030\010 \001(\0132!.ondewo.s" +
+      "2t.S2tCloudServiceGoogle\022I\n\033s2t_cloud_se" +
+      "rvice_microsoft\030\t \001(\0132$.ondewo.s2t.S2tCl" +
+      "oudServiceMicrosoft\022&\n\010parakeet\030\n \001(\0132\024." +
+      "ondewo.s2t.Parakeet\"\315\001\n\025S2tCloudServiceA" +
+      "mazon\022\020\n\010language\030\001 \001(\t\022\033\n\023streaming_ava" +
+      "ilable\030\002 \001(\010\022,\n$enable_partial_results_s" +
+      "tabilization\030\003 \001(\010\022!\n\031partial_results_st" +
+      "ability\030\004 \001(\t\022\033\n\023language_model_name\030\005 \001" +
+      "(\t\022\027\n\017vocabulary_name\030\006 \001(\t\"\243\001\n\027S2tCloud" +
+      "ServiceDeepgram\022\022\n\nmodel_name\030\001 \001(\t\022\020\n\010l" +
+      "anguage\030\002 \001(\t\022\021\n\tpunctuate\030\003 \001(\010\022\024\n\014smar" +
+      "t_format\030\004 \001(\010\022\020\n\010numerals\030\005 \001(\010\022\024\n\014meas" +
+      "urements\030\006 \001(\010\022\021\n\tdictation\030\007 \001(\010\"\341\001\n\025S2" +
+      "tCloudServiceGoogle\022\022\n\nmodel_name\030\001 \001(\t\022" +
+      "\020\n\010language\030\002 \001(\t\022$\n\034enable_automatic_pu" +
+      "nctuation\030\003 \001(\010\022 \n\030enable_word_time_offs" +
+      "ets\030\004 \001(\010\022\036\n\026enable_word_confidence\030\005 \001(" +
+      "\010\022 \n\030transcript_normalization\030\006 \001(\010\022\030\n\020m" +
+      "ax_alternatives\030\007 \001(\005\"t\n\030S2tCloudService" +
+      "Microsoft\022\020\n\010language\030\001 \001(\t\022\"\n\032use_fast_" +
+      "transcription_api\030\002 \001(\010\022\"\n\032use_detailed_" +
+      "output_format\030\003 \001(\010\"N\n\007Whisper\022\022\n\nmodel_" +
+      "path\030\001 \001(\t\022\017\n\007use_gpu\030\002 \001(\010\022\020\n\010language\030" +
+      "\003 \001(\t\022\014\n\004task\030\004 \001(\t\"\326\001\n\rWhisperTriton\022\026\n" +
+      "\016processor_path\030\001 \001(\t\022\031\n\021triton_model_na" +
+      "me\030\002 \001(\t\022\034\n\024triton_model_version\030\003 \001(\t\022\034" +
+      "\n\024check_status_timeout\030\004 \001(\003\022\020\n\010language" +
+      "\030\005 \001(\t\022\014\n\004task\030\006 \001(\t\022\032\n\022triton_server_ho" +
+      "st\030\007 \001(\t\022\032\n\022triton_server_port\030\010 \001(\003\".\n\007" +
+      "Wav2Vec\022\022\n\nmodel_path\030\001 \001(\t\022\017\n\007use_gpu\030\002" +
+      " \001(\010\"\266\001\n\rWav2VecTriton\022\026\n\016processor_path" +
+      "\030\001 \001(\t\022\031\n\021triton_model_name\030\002 \001(\t\022\034\n\024tri" +
+      "ton_model_version\030\003 \001(\t\022\034\n\024check_status_" +
+      "timeout\030\004 \001(\003\022\032\n\022triton_server_host\030\005 \001(" +
+      "\t\022\032\n\022triton_server_port\030\006 \001(\003\"\231\001\n\010Parake" +
+      "et\022\031\n\021triton_model_name\030\001 \001(\t\022\034\n\024triton_" +
+      "model_version\030\002 \001(\t\022\034\n\024check_status_time" +
+      "out\030\003 \001(\003\022\032\n\022triton_server_host\030\004 \001(\t\022\032\n" +
+      "\022triton_server_port\030\005 \001(\003\"%\n\007PtFiles\022\014\n\004" +
+      "path\030\001 \001(\t\022\014\n\004step\030\002 \001(\t\"\030\n\010CkptFile\022\014\n\004" +
+      "path\030\001 \001(\t\"\210\001\n\016LanguageModels\022\014\n\004path\030\001 " +
+      "\001(\t\022\021\n\tbeam_size\030\002 \001(\003\022\022\n\ndefault_lm\030\003 \001" +
+      "(\t\022 \n\030beam_search_scorer_alpha\030\004 \001(\002\022\037\n\027" +
+      "beam_search_scorer_beta\030\005 \001(\002\"\221\001\n\017Stream" +
+      "ingServer\022\014\n\004host\030\001 \001(\t\022\014\n\004port\030\002 \001(\003\022\024\n" +
+      "\014output_style\030\003 \001(\t\022L\n\034streaming_speech_" +
+      "recognition\030\004 \001(\0132&.ondewo.s2t.Streaming" +
+      "SpeechRecognition\"\326\002\n\032StreamingSpeechRec" +
+      "ognition\022!\n\024transcribe_not_final\030\001 \001(\010H\000" +
+      "\210\001\001\022\027\n\017decoding_method\030\002 \001(\t\022\025\n\rsampling" +
+      "_rate\030\003 \001(\003\022\034\n\024min_audio_chunk_size\030\004 \001(" +
+      "\003\022\032\n\022next_chunk_timeout\030\005 \001(\002\0228\n\016turn_de" +
+      "tection\030\006 \001(\0132 .ondewo.s2t.TurnDetection" +
+      "Options\0220\n#transcribe_not_final_period_s" +
+      "econds\030\007 \001(\002H\001\210\001\001B\027\n\025_transcribe_not_fin" +
+      "alB&\n$_transcribe_not_final_period_secon" +
+      "ds\"\335\010\n\024TurnDetectionOptions\022\023\n\006active\030\001 " +
+      "\001(\010H\001\210\001\001\022&\n\031full_utterance_deployment\030\002 " +
+      "\001(\010H\002\210\001\001\022-\n\034turn_detection_system_prompt" +
+      "\030\003 \001(\tB\002\030\001H\003\210\001\001\022+\n\032turn_detection_user_p" +
+      "rompt\030\004 \001(\tB\002\030\001H\004\210\001\001\022P\n!turn_detection_l" +
+      "lm_openai_options\030\005 \001(\0132\034.ondewo.s2t.Ope" +
+      "naiLlmOptionsB\002\030\001H\005\210\001\001\022+\n\036incomplete_max" +
+      "_silence_seconds\030\006 \001(\002H\006\210\001\001\022^\n#turn_dete" +
+      "ction_conversation_context\030\007 \001(\0132,.ondew" +
+      "o.s2t.TurnDetectionConversationContextH\007" +
+      "\210\001\001\022R\n\037turn_detection_chat_llm_options\030\010" +
+      " \001(\0132\'.ondewo.s2t.TurnDetectionChatLlmOp" +
+      "tionsH\000\022h\n+turn_detection_end_of_utteran" +
+      "ce_llm_options\030\t \001(\01321.ondewo.s2t.TurnDe" +
+      "tectionEndOfUtteranceLlmOptionsH\000\022T\n tur" +
+      "n_detection_ondewo_de_options\030\n \001(\0132(.on" +
+      "dewo.s2t.TurnDetectionOndewoDeOptionsH\000\022" +
+      "a\n\'turn_detection_ondewo_de_fusion_optio" +
+      "ns\030\013 \001(\0132..ondewo.s2t.TurnDetectionOndew" +
+      "oDeFusionOptionsH\000\022e\n)turn_detection_pip" +
+      "ecat_smart_turn_options\030\014 \001(\01320.ondewo.s" +
+      "2t.TurnDetectionPipecatSmartTurnOptionsH" +
+      "\000B\025\n\023oneof_turn_detectorB\t\n\007_activeB\034\n\032_" +
+      "full_utterance_deploymentB\037\n\035_turn_detec" +
+      "tion_system_promptB\035\n\033_turn_detection_us" +
+      "er_promptB$\n\"_turn_detection_llm_openai_" +
+      "optionsB!\n\037_incomplete_max_silence_secon" +
+      "dsB&\n$_turn_detection_conversation_conte" +
+      "xt\"\313\001\n\033TurnDetectionChatLlmOptions\022=\n\022op" +
+      "enai_llm_options\030\001 \001(\0132\034.ondewo.s2t.Open" +
+      "aiLlmOptionsH\000\210\001\001\022\032\n\rsystem_prompt\030\002 \001(\t" +
+      "H\001\210\001\001\022\030\n\013user_prompt\030\003 \001(\tH\002\210\001\001B\025\n\023_open" +
+      "ai_llm_optionsB\020\n\016_system_promptB\016\n\014_use" +
+      "r_prompt\"\255\003\n%TurnDetectionEndOfUtterance" +
+      "LlmOptions\022=\n\022openai_llm_options\030\001 \001(\0132\034" +
       ".ondewo.s2t.OpenaiLlmOptionsH\000\210\001\001\022.\n!end" +
       "_of_turn_probability_threshold\030\002 \001(\002H\001\210\001" +
-      "\001B\025\n\023_openai_llm_optionsB$\n\"_end_of_turn" +
-      "_probability_threshold\"\320\001\n\"TurnDetection" +
-      "OndewoDeFusionOptions\022=\n\022openai_llm_opti" +
-      "ons\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlmOptionsH" +
-      "\000\210\001\001\022.\n!end_of_turn_probability_threshol" +
-      "d\030\002 \001(\002H\001\210\001\001B\025\n\023_openai_llm_optionsB$\n\"_" +
-      "end_of_turn_probability_threshold\"\374\002\n$Tu" +
-      "rnDetectionPipecatSmartTurnOptions\022\027\n\nmo" +
-      "del_name\030\001 \001(\tH\000\210\001\001\022\037\n\022triton_server_hos" +
-      "t\030\002 \001(\tH\001\210\001\001\022\037\n\022triton_server_port\030\003 \001(\003" +
-      "H\002\210\001\001\022\036\n\021max_audio_seconds\030\004 \001(\002H\003\210\001\001\022\034\n" +
-      "\017timeout_seconds\030\005 \001(\002H\004\210\001\001\022.\n!end_of_tu" +
-      "rn_probability_threshold\030\006 \001(\002H\005\210\001\001B\r\n\013_" +
-      "model_nameB\025\n\023_triton_server_hostB\025\n\023_tr" +
-      "iton_server_portB\024\n\022_max_audio_secondsB\022" +
-      "\n\020_timeout_secondsB$\n\"_end_of_turn_proba" +
-      "bility_threshold\"n\n TurnDetectionConvers" +
-      "ationContext\022J\n\034turn_detection_context_t" +
-      "urns\030\001 \003(\0132$.ondewo.s2t.TurnDetectionCon" +
-      "textTurn\"\242\001\n\030TurnDetectionContextTurn\0227\n" +
-      "\004role\030\001 \001(\0162).ondewo.s2t.TurnDetectionCo" +
-      "ntextTurn.Role\022\014\n\004text\030\002 \001(\t\"?\n\004Role\022\024\n\020" +
-      "ROLE_UNSPECIFIED\020\000\022\r\n\tROLE_USER\020\001\022\022\n\016ROL" +
-      "E_ASSISTANT\020\002\"^\n\026TurnDetectionHoldBands\022" +
-      "D\n\031turn_detection_hold_bands\030\001 \003(\0132!.ond" +
-      "ewo.s2t.TurnDetectionHoldBand\"O\n\025TurnDet" +
-      "ectionHoldBand\022\031\n\021upper_probability\030\001 \001(" +
-      "\002\022\033\n\023max_silence_seconds\030\002 \001(\002\"\336\r\n\020Opena" +
-      "iLlmOptions\022\024\n\007api_key\030\001 \001(\tH\000\210\001\001\022\031\n\014org" +
-      "anization\030\002 \001(\tH\001\210\001\001\022\024\n\007project\030\003 \001(\tH\002\210" +
-      "\001\001\022\033\n\016webhook_secret\030\004 \001(\tH\003\210\001\001\022\025\n\010base_" +
-      "url\030\005 \001(\tH\004\210\001\001\022\037\n\022websocket_base_url\030\006 \001" +
-      "(\tH\005\210\001\001\022\024\n\007timeout\030\007 \001(\002H\006\210\001\001\022\030\n\013max_ret" +
-      "ries\030\010 \001(\005H\007\210\001\001\022I\n\017default_headers\030\t \003(\013" +
-      "20.ondewo.s2t.OpenaiLlmOptions.DefaultHe" +
-      "adersEntry\0223\n\rdefault_query\030\n \001(\0132\027.goog" +
-      "le.protobuf.StructH\010\210\001\001\022\'\n\032strict_respon" +
-      "se_validation\030\013 \001(\010H\t\210\001\001\022\r\n\005model\030\014 \001(\t\022" +
-      "\036\n\021frequency_penalty\030\r \001(\002H\n\210\001\001\022?\n\nlogit" +
-      "_bias\030\016 \003(\0132+.ondewo.s2t.OpenaiLlmOption" +
-      "s.LogitBiasEntry\022\025\n\010logprobs\030\017 \001(\010H\013\210\001\001\022" +
-      "\"\n\025max_completion_tokens\030\020 \001(\005H\014\210\001\001\022\027\n\nm" +
-      "ax_tokens\030\021 \001(\005H\r\210\001\001\022.\n\010metadata\030\022 \001(\0132\027" +
-      ".google.protobuf.StructH\016\210\001\001\022\016\n\001n\030\023 \001(\005H" +
-      "\017\210\001\001\022\035\n\020presence_penalty\030\024 \001(\002H\020\210\001\001\022\035\n\020p" +
-      "rompt_cache_key\030\025 \001(\tH\021\210\001\001\022:\n\020reasoning_" +
-      "effort\030\026 \001(\0162\033.ondewo.s2t.ReasoningEffor" +
-      "tH\022\210\001\001\022\021\n\004seed\030\027 \001(\003H\023\210\001\001\0222\n\014service_tie" +
-      "r\030\030 \001(\0162\027.ondewo.s2t.ServiceTierH\024\210\001\001\022\014\n" +
-      "\004stop\030\031 \003(\t\022\022\n\005store\030\032 \001(\010H\025\210\001\001\022\030\n\013tempe" +
-      "rature\030\033 \001(\002H\026\210\001\001\022\031\n\014top_logprobs\030\034 \001(\005H" +
-      "\027\210\001\001\022\022\n\005top_p\030\035 \001(\002H\030\210\001\001\022\021\n\004user\030\036 \001(\tH\031" +
-      "\210\001\001\022-\n\tverbosity\030\037 \001(\0162\025.ondewo.s2t.Verb" +
-      "osityH\032\210\001\001\0223\n\rextra_headers\030  \001(\0132\027.goog" +
-      "le.protobuf.StructH\033\210\001\001\0221\n\013extra_query\030!" +
-      " \001(\0132\027.google.protobuf.StructH\034\210\001\001\0220\n\nex" +
-      "tra_body\030\" \001(\0132\027.google.protobuf.StructH" +
-      "\035\210\001\001\0325\n\023DefaultHeadersEntry\022\013\n\003key\030\001 \001(\t" +
-      "\022\r\n\005value\030\002 \001(\t:\0028\001\0320\n\016LogitBiasEntry\022\013\n" +
-      "\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001B\n\n\010_api_ke" +
-      "yB\017\n\r_organizationB\n\n\010_projectB\021\n\017_webho" +
-      "ok_secretB\013\n\t_base_urlB\025\n\023_websocket_bas" +
-      "e_urlB\n\n\010_timeoutB\016\n\014_max_retriesB\020\n\016_de" +
-      "fault_queryB\035\n\033_strict_response_validati" +
-      "onB\024\n\022_frequency_penaltyB\013\n\t_logprobsB\030\n" +
-      "\026_max_completion_tokensB\r\n\013_max_tokensB\013" +
-      "\n\t_metadataB\004\n\002_nB\023\n\021_presence_penaltyB\023" +
-      "\n\021_prompt_cache_keyB\023\n\021_reasoning_effort" +
-      "B\007\n\005_seedB\017\n\r_service_tierB\010\n\006_storeB\016\n\014" +
-      "_temperatureB\017\n\r_top_logprobsB\010\n\006_top_pB" +
-      "\007\n\005_userB\014\n\n_verbosityB\020\n\016_extra_headers" +
-      "B\016\n\014_extra_queryB\r\n\013_extra_body\"\222\002\n\026Voic" +
-      "eActivityDetection\022\016\n\006active\030\001 \001(\t\022\025\n\rsa" +
-      "mpling_rate\030\002 \001(\003\022&\n\010pyannote\030\003 \001(\0132\024.on" +
-      "dewo.s2t.Pyannote\022\"\n\006silero\030\004 \001(\0132\022.onde" +
-      "wo.s2t.Silero\022/\n\rwespeaker_tsd\030\005 \001(\0132\030.o" +
-      "ndewo.s2t.WespeakerTsd\022)\n\nvad_method\030\006 \001" +
-      "(\0162\025.ondewo.s2t.VadMethod\022)\n\ntsd_method\030" +
-      "\007 \001(\0162\025.ondewo.s2t.TsdMethod\"\241\001\n\010Pyannot" +
-      "e\022\022\n\nmodel_name\030\001 \001(\t\022\026\n\016min_audio_size\030" +
-      "\002 \001(\003\022\030\n\020min_duration_off\030\003 \001(\002\022\027\n\017min_d" +
-      "uration_on\030\004 \001(\002\022\032\n\022triton_server_host\030\005" +
-      " \001(\t\022\032\n\022triton_server_port\030\006 \001(\003\"\302\002\n\006Sil" +
-      "ero\022\022\n\nmodel_name\030\001 \001(\t\022\026\n\016min_audio_siz" +
-      "e\030\002 \001(\003\022\026\n\tthreshold\030\003 \001(\002H\000\210\001\001\022#\n\026min_s" +
-      "peech_duration_ms\030\004 \001(\002H\001\210\001\001\022$\n\027min_sile" +
-      "nce_duration_ms\030\005 \001(\002H\002\210\001\001\022\032\n\rspeech_pad" +
-      "_ms\030\006 \001(\002H\003\210\001\001\022\032\n\022triton_server_host\030\007 \001" +
-      "(\t\022\032\n\022triton_server_port\030\010 \001(\003B\014\n\n_thres" +
-      "holdB\031\n\027_min_speech_duration_msB\032\n\030_min_" +
-      "silence_duration_msB\020\n\016_speech_pad_ms\"\370\001" +
-      "\n\014WespeakerTsd\022\016\n\006active\030\001 \001(\010\022\022\n\nmodel_" +
-      "name\030\002 \001(\t\022\032\n\022triton_server_host\030\003 \001(\t\022\032" +
-      "\n\022triton_server_port\030\004 \001(\003\022!\n\024similarity" +
-      "_threshold\030\005 \001(\002H\000\210\001\001\022\035\n\020min_audio_lengt" +
-      "h\030\006 \001(\002H\001\210\001\001\022\034\n\024reference_max_length\030\007 \001" +
-      "(\002B\027\n\025_similarity_thresholdB\023\n\021_min_audi" +
-      "o_length\"W\n\016PostProcessing\022\020\n\010pipeline\030\001" +
-      " \003(\t\0223\n\017post_processors\030\002 \001(\0132\032.ondewo.s" +
-      "2t.PostProcessors\"\255\001\n\016PostProcessors\022\'\n\t" +
-      "sym_spell\030\001 \001(\0132\024.ondewo.s2t.SymSpell\0223\n" +
-      "\rnormalization\030\002 \001(\0132\034.ondewo.s2t.S2tNor" +
-      "malization\022=\n\023llm_post_processing\030\003 \001(\0132" +
-      " .ondewo.s2t.S2tLlmPostProcessing\"Z\n\010Sym" +
-      "Spell\022\021\n\tdict_path\030\001 \001(\t\022$\n\034max_dictiona" +
-      "ry_edit_distance\030\002 \001(\003\022\025\n\rprefix_length\030" +
-      "\003 \001(\003\"6\n\020S2tNormalization\022\020\n\010language\030\001 " +
-      "\001(\t\022\020\n\010pipeline\030\002 \003(\t\"\211\016\n\024S2tLlmPostProc" +
-      "essing\022Q\n&s2t_llm_post_processing_openai" +
-      "_options\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlmOpt" +
-      "ionsH\000\210\001\001\0222\n%s2t_llm_post_processing_sys" +
-      "tem_prompt\030\002 \001(\tH\001\210\001\001\0222\n%s2t_llm_post_pr" +
-      "ocessing_ending_prompt\030\003 \001(\tH\002\210\001\001\022c\n&s2t" +
-      "_llm_post_processing_casing_options\030\004 \001(" +
-      "\0132..ondewo.s2t.S2tLlmPostProcessingSubTa" +
-      "skOptionsH\003\210\001\001\022h\n+s2t_llm_post_processin" +
-      "g_punctuation_options\030\005 \001(\0132..ondewo.s2t" +
-      ".S2tLlmPostProcessingSubTaskOptionsH\004\210\001\001" +
-      "\022p\n3s2t_llm_post_processing_spelling_cor" +
-      "rection_options\030\006 \001(\0132..ondewo.s2t.S2tLl" +
-      "mPostProcessingSubTaskOptionsH\005\210\001\001\022p\n3s2" +
-      "t_llm_post_processing_semantic_correctio" +
-      "n_options\030\007 \001(\0132..ondewo.s2t.S2tLlmPostP" +
-      "rocessingSubTaskOptionsH\006\210\001\001\022l\n+s2t_llm_" +
-      "post_processing_translation_options\030\010 \001(" +
-      "\01322.ondewo.s2t.S2tLlmPostProcessingTrans" +
-      "lationOptionsH\007\210\001\001\022\177\n5s2t_llm_post_proce" +
-      "ssing_inverse_normalization_options\030\t \001(" +
-      "\0132;.ondewo.s2t.S2tLlmPostProcessingInver" +
-      "seNormalizationOptionsH\010\210\001\001\022p\n-s2t_llm_p" +
-      "ost_processing_normalization_options\030\n \001" +
-      "(\01324.ondewo.s2t.S2tLlmPostProcessingNorm" +
-      "alizationOptionsH\t\210\001\001\022p\n-s2t_llm_post_pr" +
-      "ocessing_summarization_options\030\013 \001(\01324.o" +
-      "ndewo.s2t.S2tLlmPostProcessingSummarizat" +
-      "ionOptionsH\n\210\001\001\022h\n+s2t_llm_post_processi" +
-      "ng_user_prompt_options\030\014 \001(\0132..ondewo.s2" +
-      "t.S2tLlmPostProcessingSubTaskOptionsH\013\210\001" +
-      "\001B)\n\'_s2t_llm_post_processing_openai_opt" +
-      "ionsB(\n&_s2t_llm_post_processing_system_" +
-      "promptB(\n&_s2t_llm_post_processing_endin" +
-      "g_promptB)\n\'_s2t_llm_post_processing_cas" +
-      "ing_optionsB.\n,_s2t_llm_post_processing_" +
-      "punctuation_optionsB6\n4_s2t_llm_post_pro" +
-      "cessing_spelling_correction_optionsB6\n4_" +
-      "s2t_llm_post_processing_semantic_correct" +
-      "ion_optionsB.\n,_s2t_llm_post_processing_",
-      "translation_optionsB8\n6_s2t_llm_post_pro" +
-      "cessing_inverse_normalization_optionsB0\n" +
-      "._s2t_llm_post_processing_normalization_" +
-      "optionsB0\n._s2t_llm_post_processing_summ" +
-      "arization_optionsB.\n,_s2t_llm_post_proce" +
-      "ssing_user_prompt_options\"\214\001\n&S2tLlmPost" +
-      "ProcessingTranslationOptions\022\023\n\006active\030\001" +
-      " \001(\010H\000\210\001\001\022\025\n\010language\030\002 \001(\tH\001\210\001\001\022\023\n\006prom" +
-      "pt\030\003 \001(\tH\002\210\001\001B\t\n\007_activeB\013\n\t_languageB\t\n" +
-      "\007_prompt\"\207\005\n/S2tLlmPostProcessingInverse" +
-      "NormalizationOptions\022\023\n\006active\030\001 \001(\010H\000\210\001" +
-      "\001\022B\n\005email\030\002 \001(\0132..ondewo.s2t.S2tLlmPost" +
-      "ProcessingSubTaskOptionsH\001\210\001\001\022I\n\014phone_n" +
-      "umber\030\003 \001(\0132..ondewo.s2t.S2tLlmPostProce" +
-      "ssingSubTaskOptionsH\002\210\001\001\022J\n\rdate_and_tim" +
-      "e\030\004 \001(\0132..ondewo.s2t.S2tLlmPostProcessin" +
-      "gSubTaskOptionsH\003\210\001\001\022O\n\022credit_card_numb" +
-      "er\030\005 \001(\0132..ondewo.s2t.S2tLlmPostProcessi" +
-      "ngSubTaskOptionsH\004\210\001\001\022S\n\026social_security" +
-      "_number\030\006 \001(\0132..ondewo.s2t.S2tLlmPostPro" +
-      "cessingSubTaskOptionsH\005\210\001\001\022F\n\ttime_zone\030" +
-      "\007 \001(\0132..ondewo.s2t.S2tLlmPostProcessingS" +
-      "ubTaskOptionsH\006\210\001\001B\t\n\007_activeB\010\n\006_emailB" +
-      "\017\n\r_phone_numberB\020\n\016_date_and_timeB\025\n\023_c" +
-      "redit_card_numberB\031\n\027_social_security_nu" +
-      "mberB\014\n\n_time_zone\"\200\005\n(S2tLlmPostProcess" +
-      "ingNormalizationOptions\022\023\n\006active\030\001 \001(\010H" +
-      "\000\210\001\001\022B\n\005email\030\002 \001(\0132..ondewo.s2t.S2tLlmP" +
-      "ostProcessingSubTaskOptionsH\001\210\001\001\022I\n\014phon" +
-      "e_number\030\003 \001(\0132..ondewo.s2t.S2tLlmPostPr" +
-      "ocessingSubTaskOptionsH\002\210\001\001\022J\n\rdate_and_" +
-      "time\030\004 \001(\0132..ondewo.s2t.S2tLlmPostProces" +
-      "singSubTaskOptionsH\003\210\001\001\022O\n\022credit_card_n" +
-      "umber\030\005 \001(\0132..ondewo.s2t.S2tLlmPostProce" +
-      "ssingSubTaskOptionsH\004\210\001\001\022S\n\026social_secur" +
-      "ity_number\030\006 \001(\0132..ondewo.s2t.S2tLlmPost" +
-      "ProcessingSubTaskOptionsH\005\210\001\001\022F\n\ttime_zo" +
-      "ne\030\007 \001(\0132..ondewo.s2t.S2tLlmPostProcessi" +
-      "ngSubTaskOptionsH\006\210\001\001B\t\n\007_activeB\010\n\006_ema" +
-      "ilB\017\n\r_phone_numberB\020\n\016_date_and_timeB\025\n" +
-      "\023_credit_card_numberB\031\n\027_social_security" +
-      "_numberB\014\n\n_time_zone\"\266\001\n(S2tLlmPostProc" +
-      "essingSummarizationOptions\022\023\n\006active\030\001 \001" +
-      "(\010H\000\210\001\001\022\023\n\006prompt\030\002 \001(\tH\001\210\001\001\022\026\n\tmin_char" +
-      "s\030\003 \001(\005H\002\210\001\001\022\026\n\tmax_chars\030\004 \001(\005H\003\210\001\001B\t\n\007" +
-      "_activeB\t\n\007_promptB\014\n\n_min_charsB\014\n\n_max" +
-      "_chars\"d\n\"S2tLlmPostProcessingSubTaskOpt" +
-      "ions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\023\n\006prompt\030\002 \001(" +
-      "\tH\001\210\001\001B\t\n\007_activeB\t\n\007_prompt\"%\n\007Logging\022" +
-      "\014\n\004type\030\001 \001(\t\022\014\n\004path\030\002 \001(\t\"+\n\034ListS2tLa" +
-      "nguageModelsRequest\022\013\n\003ids\030\001 \003(\t\"C\n\027Lang" +
-      "uageModelPipelineId\022\023\n\013pipeline_id\030\001 \001(\t" +
-      "\022\023\n\013model_names\030\002 \003(\t\"]\n\035ListS2tLanguage" +
-      "ModelsResponse\022<\n\017lm_pipeline_ids\030\001 \003(\0132" +
-      "#.ondewo.s2t.LanguageModelPipelineId\"=\n\036" +
-      "CreateUserLanguageModelRequest\022\033\n\023langua" +
-      "ge_model_name\030\001 \001(\t\"=\n\036DeleteUserLanguag" +
+      "\001\022J\n\031turn_detection_hold_bands\030\003 \001(\0132\".o" +
+      "ndewo.s2t.TurnDetectionHoldBandsH\002\210\001\001\022 \n" +
+      "\023uncertain_min_words\030\004 \001(\rH\003\210\001\001\022\036\n\021exact" +
+      "_probability\030\005 \001(\010H\004\210\001\001B\025\n\023_openai_llm_o" +
+      "ptionsB$\n\"_end_of_turn_probability_thres" +
+      "holdB\034\n\032_turn_detection_hold_bandsB\026\n\024_u" +
+      "ncertain_min_wordsB\024\n\022_exact_probability" +
+      "\"\312\001\n\034TurnDetectionOndewoDeOptions\022=\n\022ope" +
+      "nai_llm_options\030\001 \001(\0132\034.ondewo.s2t.Opena" +
+      "iLlmOptionsH\000\210\001\001\022.\n!end_of_turn_probabil" +
+      "ity_threshold\030\002 \001(\002H\001\210\001\001B\025\n\023_openai_llm_" +
+      "optionsB$\n\"_end_of_turn_probability_thre" +
+      "shold\"\320\001\n\"TurnDetectionOndewoDeFusionOpt" +
+      "ions\022=\n\022openai_llm_options\030\001 \001(\0132\034.ondew" +
+      "o.s2t.OpenaiLlmOptionsH\000\210\001\001\022.\n!end_of_tu" +
+      "rn_probability_threshold\030\002 \001(\002H\001\210\001\001B\025\n\023_" +
+      "openai_llm_optionsB$\n\"_end_of_turn_proba" +
+      "bility_threshold\"\374\002\n$TurnDetectionPipeca" +
+      "tSmartTurnOptions\022\027\n\nmodel_name\030\001 \001(\tH\000\210" +
+      "\001\001\022\037\n\022triton_server_host\030\002 \001(\tH\001\210\001\001\022\037\n\022t" +
+      "riton_server_port\030\003 \001(\003H\002\210\001\001\022\036\n\021max_audi" +
+      "o_seconds\030\004 \001(\002H\003\210\001\001\022\034\n\017timeout_seconds\030" +
+      "\005 \001(\002H\004\210\001\001\022.\n!end_of_turn_probability_th" +
+      "reshold\030\006 \001(\002H\005\210\001\001B\r\n\013_model_nameB\025\n\023_tr" +
+      "iton_server_hostB\025\n\023_triton_server_portB" +
+      "\024\n\022_max_audio_secondsB\022\n\020_timeout_second" +
+      "sB$\n\"_end_of_turn_probability_threshold\"" +
+      "n\n TurnDetectionConversationContext\022J\n\034t" +
+      "urn_detection_context_turns\030\001 \003(\0132$.onde" +
+      "wo.s2t.TurnDetectionContextTurn\"\242\001\n\030Turn" +
+      "DetectionContextTurn\0227\n\004role\030\001 \001(\0162).ond" +
+      "ewo.s2t.TurnDetectionContextTurn.Role\022\014\n" +
+      "\004text\030\002 \001(\t\"?\n\004Role\022\024\n\020ROLE_UNSPECIFIED\020" +
+      "\000\022\r\n\tROLE_USER\020\001\022\022\n\016ROLE_ASSISTANT\020\002\"^\n\026" +
+      "TurnDetectionHoldBands\022D\n\031turn_detection" +
+      "_hold_bands\030\001 \003(\0132!.ondewo.s2t.TurnDetec" +
+      "tionHoldBand\"O\n\025TurnDetectionHoldBand\022\031\n" +
+      "\021upper_probability\030\001 \001(\002\022\033\n\023max_silence_" +
+      "seconds\030\002 \001(\002\"\336\r\n\020OpenaiLlmOptions\022\024\n\007ap" +
+      "i_key\030\001 \001(\tH\000\210\001\001\022\031\n\014organization\030\002 \001(\tH\001" +
+      "\210\001\001\022\024\n\007project\030\003 \001(\tH\002\210\001\001\022\033\n\016webhook_sec" +
+      "ret\030\004 \001(\tH\003\210\001\001\022\025\n\010base_url\030\005 \001(\tH\004\210\001\001\022\037\n" +
+      "\022websocket_base_url\030\006 \001(\tH\005\210\001\001\022\024\n\007timeou" +
+      "t\030\007 \001(\002H\006\210\001\001\022\030\n\013max_retries\030\010 \001(\005H\007\210\001\001\022I" +
+      "\n\017default_headers\030\t \003(\01320.ondewo.s2t.Ope" +
+      "naiLlmOptions.DefaultHeadersEntry\0223\n\rdef" +
+      "ault_query\030\n \001(\0132\027.google.protobuf.Struc" +
+      "tH\010\210\001\001\022\'\n\032strict_response_validation\030\013 \001" +
+      "(\010H\t\210\001\001\022\r\n\005model\030\014 \001(\t\022\036\n\021frequency_pena" +
+      "lty\030\r \001(\002H\n\210\001\001\022?\n\nlogit_bias\030\016 \003(\0132+.ond" +
+      "ewo.s2t.OpenaiLlmOptions.LogitBiasEntry\022" +
+      "\025\n\010logprobs\030\017 \001(\010H\013\210\001\001\022\"\n\025max_completion" +
+      "_tokens\030\020 \001(\005H\014\210\001\001\022\027\n\nmax_tokens\030\021 \001(\005H\r" +
+      "\210\001\001\022.\n\010metadata\030\022 \001(\0132\027.google.protobuf." +
+      "StructH\016\210\001\001\022\016\n\001n\030\023 \001(\005H\017\210\001\001\022\035\n\020presence_" +
+      "penalty\030\024 \001(\002H\020\210\001\001\022\035\n\020prompt_cache_key\030\025" +
+      " \001(\tH\021\210\001\001\022:\n\020reasoning_effort\030\026 \001(\0162\033.on" +
+      "dewo.s2t.ReasoningEffortH\022\210\001\001\022\021\n\004seed\030\027 " +
+      "\001(\003H\023\210\001\001\0222\n\014service_tier\030\030 \001(\0162\027.ondewo." +
+      "s2t.ServiceTierH\024\210\001\001\022\014\n\004stop\030\031 \003(\t\022\022\n\005st" +
+      "ore\030\032 \001(\010H\025\210\001\001\022\030\n\013temperature\030\033 \001(\002H\026\210\001\001" +
+      "\022\031\n\014top_logprobs\030\034 \001(\005H\027\210\001\001\022\022\n\005top_p\030\035 \001" +
+      "(\002H\030\210\001\001\022\021\n\004user\030\036 \001(\tH\031\210\001\001\022-\n\tverbosity\030" +
+      "\037 \001(\0162\025.ondewo.s2t.VerbosityH\032\210\001\001\0223\n\rext" +
+      "ra_headers\030  \001(\0132\027.google.protobuf.Struc" +
+      "tH\033\210\001\001\0221\n\013extra_query\030! \001(\0132\027.google.pro" +
+      "tobuf.StructH\034\210\001\001\0220\n\nextra_body\030\" \001(\0132\027." +
+      "google.protobuf.StructH\035\210\001\001\0325\n\023DefaultHe" +
+      "adersEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002" +
+      "8\001\0320\n\016LogitBiasEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
+      "ue\030\002 \001(\005:\0028\001B\n\n\010_api_keyB\017\n\r_organizatio" +
+      "nB\n\n\010_projectB\021\n\017_webhook_secretB\013\n\t_bas" +
+      "e_urlB\025\n\023_websocket_base_urlB\n\n\010_timeout" +
+      "B\016\n\014_max_retriesB\020\n\016_default_queryB\035\n\033_s" +
+      "trict_response_validationB\024\n\022_frequency_" +
+      "penaltyB\013\n\t_logprobsB\030\n\026_max_completion_" +
+      "tokensB\r\n\013_max_tokensB\013\n\t_metadataB\004\n\002_n" +
+      "B\023\n\021_presence_penaltyB\023\n\021_prompt_cache_k" +
+      "eyB\023\n\021_reasoning_effortB\007\n\005_seedB\017\n\r_ser" +
+      "vice_tierB\010\n\006_storeB\016\n\014_temperatureB\017\n\r_" +
+      "top_logprobsB\010\n\006_top_pB\007\n\005_userB\014\n\n_verb" +
+      "osityB\020\n\016_extra_headersB\016\n\014_extra_queryB" +
+      "\r\n\013_extra_body\"\222\002\n\026VoiceActivityDetectio" +
+      "n\022\016\n\006active\030\001 \001(\t\022\025\n\rsampling_rate\030\002 \001(\003" +
+      "\022&\n\010pyannote\030\003 \001(\0132\024.ondewo.s2t.Pyannote" +
+      "\022\"\n\006silero\030\004 \001(\0132\022.ondewo.s2t.Silero\022/\n\r" +
+      "wespeaker_tsd\030\005 \001(\0132\030.ondewo.s2t.Wespeak" +
+      "erTsd\022)\n\nvad_method\030\006 \001(\0162\025.ondewo.s2t.V" +
+      "adMethod\022)\n\ntsd_method\030\007 \001(\0162\025.ondewo.s2" +
+      "t.TsdMethod\"\241\001\n\010Pyannote\022\022\n\nmodel_name\030\001" +
+      " \001(\t\022\026\n\016min_audio_size\030\002 \001(\003\022\030\n\020min_dura" +
+      "tion_off\030\003 \001(\002\022\027\n\017min_duration_on\030\004 \001(\002\022" +
+      "\032\n\022triton_server_host\030\005 \001(\t\022\032\n\022triton_se" +
+      "rver_port\030\006 \001(\003\"\302\002\n\006Silero\022\022\n\nmodel_name" +
+      "\030\001 \001(\t\022\026\n\016min_audio_size\030\002 \001(\003\022\026\n\tthresh" +
+      "old\030\003 \001(\002H\000\210\001\001\022#\n\026min_speech_duration_ms" +
+      "\030\004 \001(\002H\001\210\001\001\022$\n\027min_silence_duration_ms\030\005" +
+      " \001(\002H\002\210\001\001\022\032\n\rspeech_pad_ms\030\006 \001(\002H\003\210\001\001\022\032\n" +
+      "\022triton_server_host\030\007 \001(\t\022\032\n\022triton_serv" +
+      "er_port\030\010 \001(\003B\014\n\n_thresholdB\031\n\027_min_spee" +
+      "ch_duration_msB\032\n\030_min_silence_duration_" +
+      "msB\020\n\016_speech_pad_ms\"\370\001\n\014WespeakerTsd\022\016\n" +
+      "\006active\030\001 \001(\010\022\022\n\nmodel_name\030\002 \001(\t\022\032\n\022tri" +
+      "ton_server_host\030\003 \001(\t\022\032\n\022triton_server_p" +
+      "ort\030\004 \001(\003\022!\n\024similarity_threshold\030\005 \001(\002H" +
+      "\000\210\001\001\022\035\n\020min_audio_length\030\006 \001(\002H\001\210\001\001\022\034\n\024r" +
+      "eference_max_length\030\007 \001(\002B\027\n\025_similarity" +
+      "_thresholdB\023\n\021_min_audio_length\"W\n\016PostP" +
+      "rocessing\022\020\n\010pipeline\030\001 \003(\t\0223\n\017post_proc" +
+      "essors\030\002 \001(\0132\032.ondewo.s2t.PostProcessors" +
+      "\"\255\001\n\016PostProcessors\022\'\n\tsym_spell\030\001 \001(\0132\024" +
+      ".ondewo.s2t.SymSpell\0223\n\rnormalization\030\002 " +
+      "\001(\0132\034.ondewo.s2t.S2tNormalization\022=\n\023llm" +
+      "_post_processing\030\003 \001(\0132 .ondewo.s2t.S2tL" +
+      "lmPostProcessing\"Z\n\010SymSpell\022\021\n\tdict_pat" +
+      "h\030\001 \001(\t\022$\n\034max_dictionary_edit_distance\030" +
+      "\002 \001(\003\022\025\n\rprefix_length\030\003 \001(\003\"6\n\020S2tNorma" +
+      "lization\022\020\n\010language\030\001 \001(\t\022\020\n\010pipeline\030\002" +
+      " \003(\t\"\211\016\n\024S2tLlmPostProcessing\022Q\n&s2t_llm" +
+      "_post_processing_openai_options\030\001 \001(\0132\034." +
+      "ondewo.s2t.OpenaiLlmOptionsH\000\210\001\001\0222\n%s2t_" +
+      "llm_post_processing_system_prompt\030\002 \001(\tH" +
+      "\001\210\001\001\0222\n%s2t_llm_post_processing_ending_p" +
+      "rompt\030\003 \001(\tH\002\210\001\001\022c\n&s2t_llm_post_process" +
+      "ing_casing_options\030\004 \001(\0132..ondewo.s2t.S2" +
+      "tLlmPostProcessingSubTaskOptionsH\003\210\001\001\022h\n" +
+      "+s2t_llm_post_processing_punctuation_opt" +
+      "ions\030\005 \001(\0132..ondewo.s2t.S2tLlmPostProces" +
+      "singSubTaskOptionsH\004\210\001\001\022p\n3s2t_llm_post_" +
+      "processing_spelling_correction_options\030\006" +
+      " \001(\0132..ondewo.s2t.S2tLlmPostProcessingSu" +
+      "bTaskOptionsH\005\210\001\001\022p\n3s2t_llm_post_proces" +
+      "sing_semantic_correction_options\030\007 \001(\0132." +
+      ".ondewo.s2t.S2tLlmPostProcessingSubTaskO",
+      "ptionsH\006\210\001\001\022l\n+s2t_llm_post_processing_t" +
+      "ranslation_options\030\010 \001(\01322.ondewo.s2t.S2" +
+      "tLlmPostProcessingTranslationOptionsH\007\210\001" +
+      "\001\022\177\n5s2t_llm_post_processing_inverse_nor" +
+      "malization_options\030\t \001(\0132;.ondewo.s2t.S2" +
+      "tLlmPostProcessingInverseNormalizationOp" +
+      "tionsH\010\210\001\001\022p\n-s2t_llm_post_processing_no" +
+      "rmalization_options\030\n \001(\01324.ondewo.s2t.S" +
+      "2tLlmPostProcessingNormalizationOptionsH" +
+      "\t\210\001\001\022p\n-s2t_llm_post_processing_summariz" +
+      "ation_options\030\013 \001(\01324.ondewo.s2t.S2tLlmP" +
+      "ostProcessingSummarizationOptionsH\n\210\001\001\022h" +
+      "\n+s2t_llm_post_processing_user_prompt_op" +
+      "tions\030\014 \001(\0132..ondewo.s2t.S2tLlmPostProce" +
+      "ssingSubTaskOptionsH\013\210\001\001B)\n\'_s2t_llm_pos" +
+      "t_processing_openai_optionsB(\n&_s2t_llm_" +
+      "post_processing_system_promptB(\n&_s2t_ll" +
+      "m_post_processing_ending_promptB)\n\'_s2t_" +
+      "llm_post_processing_casing_optionsB.\n,_s" +
+      "2t_llm_post_processing_punctuation_optio" +
+      "nsB6\n4_s2t_llm_post_processing_spelling_" +
+      "correction_optionsB6\n4_s2t_llm_post_proc" +
+      "essing_semantic_correction_optionsB.\n,_s" +
+      "2t_llm_post_processing_translation_optio" +
+      "nsB8\n6_s2t_llm_post_processing_inverse_n" +
+      "ormalization_optionsB0\n._s2t_llm_post_pr" +
+      "ocessing_normalization_optionsB0\n._s2t_l" +
+      "lm_post_processing_summarization_options" +
+      "B.\n,_s2t_llm_post_processing_user_prompt" +
+      "_options\"\214\001\n&S2tLlmPostProcessingTransla" +
+      "tionOptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\025\n\010lang" +
+      "uage\030\002 \001(\tH\001\210\001\001\022\023\n\006prompt\030\003 \001(\tH\002\210\001\001B\t\n\007" +
+      "_activeB\013\n\t_languageB\t\n\007_prompt\"\207\005\n/S2tL" +
+      "lmPostProcessingInverseNormalizationOpti" +
+      "ons\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022B\n\005email\030\002 \001(\0132" +
+      "..ondewo.s2t.S2tLlmPostProcessingSubTask" +
+      "OptionsH\001\210\001\001\022I\n\014phone_number\030\003 \001(\0132..ond" +
+      "ewo.s2t.S2tLlmPostProcessingSubTaskOptio" +
+      "nsH\002\210\001\001\022J\n\rdate_and_time\030\004 \001(\0132..ondewo." +
+      "s2t.S2tLlmPostProcessingSubTaskOptionsH\003" +
+      "\210\001\001\022O\n\022credit_card_number\030\005 \001(\0132..ondewo" +
+      ".s2t.S2tLlmPostProcessingSubTaskOptionsH" +
+      "\004\210\001\001\022S\n\026social_security_number\030\006 \001(\0132..o" +
+      "ndewo.s2t.S2tLlmPostProcessingSubTaskOpt" +
+      "ionsH\005\210\001\001\022F\n\ttime_zone\030\007 \001(\0132..ondewo.s2" +
+      "t.S2tLlmPostProcessingSubTaskOptionsH\006\210\001" +
+      "\001B\t\n\007_activeB\010\n\006_emailB\017\n\r_phone_numberB" +
+      "\020\n\016_date_and_timeB\025\n\023_credit_card_number" +
+      "B\031\n\027_social_security_numberB\014\n\n_time_zon" +
+      "e\"\200\005\n(S2tLlmPostProcessingNormalizationO" +
+      "ptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022B\n\005email\030\002 \001" +
+      "(\0132..ondewo.s2t.S2tLlmPostProcessingSubT" +
+      "askOptionsH\001\210\001\001\022I\n\014phone_number\030\003 \001(\0132.." +
+      "ondewo.s2t.S2tLlmPostProcessingSubTaskOp" +
+      "tionsH\002\210\001\001\022J\n\rdate_and_time\030\004 \001(\0132..onde" +
+      "wo.s2t.S2tLlmPostProcessingSubTaskOption" +
+      "sH\003\210\001\001\022O\n\022credit_card_number\030\005 \001(\0132..ond" +
+      "ewo.s2t.S2tLlmPostProcessingSubTaskOptio" +
+      "nsH\004\210\001\001\022S\n\026social_security_number\030\006 \001(\0132" +
+      "..ondewo.s2t.S2tLlmPostProcessingSubTask" +
+      "OptionsH\005\210\001\001\022F\n\ttime_zone\030\007 \001(\0132..ondewo" +
+      ".s2t.S2tLlmPostProcessingSubTaskOptionsH" +
+      "\006\210\001\001B\t\n\007_activeB\010\n\006_emailB\017\n\r_phone_numb" +
+      "erB\020\n\016_date_and_timeB\025\n\023_credit_card_num" +
+      "berB\031\n\027_social_security_numberB\014\n\n_time_" +
+      "zone\"\266\001\n(S2tLlmPostProcessingSummarizati" +
+      "onOptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\023\n\006prompt" +
+      "\030\002 \001(\tH\001\210\001\001\022\026\n\tmin_chars\030\003 \001(\005H\002\210\001\001\022\026\n\tm" +
+      "ax_chars\030\004 \001(\005H\003\210\001\001B\t\n\007_activeB\t\n\007_promp" +
+      "tB\014\n\n_min_charsB\014\n\n_max_chars\"d\n\"S2tLlmP" +
+      "ostProcessingSubTaskOptions\022\023\n\006active\030\001 " +
+      "\001(\010H\000\210\001\001\022\023\n\006prompt\030\002 \001(\tH\001\210\001\001B\t\n\007_active" +
+      "B\t\n\007_prompt\"%\n\007Logging\022\014\n\004type\030\001 \001(\t\022\014\n\004" +
+      "path\030\002 \001(\t\"+\n\034ListS2tLanguageModelsReque" +
+      "st\022\013\n\003ids\030\001 \003(\t\"C\n\027LanguageModelPipeline" +
+      "Id\022\023\n\013pipeline_id\030\001 \001(\t\022\023\n\013model_names\030\002" +
+      " \003(\t\"]\n\035ListS2tLanguageModelsResponse\022<\n" +
+      "\017lm_pipeline_ids\030\001 \003(\0132#.ondewo.s2t.Lang" +
+      "uageModelPipelineId\"=\n\036CreateUserLanguag" +
       "eModelRequest\022\033\n\023language_model_name\030\001 \001" +
-      "(\t\"U\n!AddDataToUserLanguageModelRequest\022" +
-      "\033\n\023language_model_name\030\001 \001(\t\022\023\n\013zipped_d" +
-      "ata\030\002 \001(\014\"K\n\035TrainUserLanguageModelReque" +
-      "st\022\033\n\023language_model_name\030\001 \001(\t\022\r\n\005order" +
-      "\030\002 \001(\003\"8\n$ListS2tNormalizationPipelinesR" +
-      "equest\022\020\n\010language\030\001 \001(\t\"L\n%ListS2tNorma" +
-      "lizationPipelinesResponse\022#\n\033s2t_normali" +
-      "zation_pipelines\030\001 \003(\t*M\n\010Decoding\022\013\n\007DE" +
-      "FAULT\020\000\022\n\n\006GREEDY\020\001\022\027\n\023BEAM_SEARCH_WITH_" +
-      "LM\020\002\022\017\n\013BEAM_SEARCH\020\003*\241\002\n\020InferenceBacke" +
-      "nd\022\035\n\031INFERENCE_BACKEND_UNKNOWN\020\000\022\035\n\031INF" +
-      "ERENCE_BACKEND_PYTORCH\020\001\022\032\n\026INFERENCE_BA" +
-      "CKEND_FLAX\020\002\022*\n&INFERENCE_BACKEND_CLOUD_" +
-      "SERVICE_AMAZON\020\003\022,\n(INFERENCE_BACKEND_CL" +
-      "OUD_SERVICE_DEEPGRAM\020\004\022*\n&INFERENCE_BACK" +
-      "END_CLOUD_SERVICE_GOOGLE\020\005\022-\n)INFERENCE_" +
-      "BACKEND_CLOUD_SERVICE_MICROSOFT\020\006*\246\001\n\013Se" +
-      "rviceTier\022\034\n\030SERVICE_TIER_UNSPECIFIED\020\000\022" +
-      "\025\n\021SERVICE_TIER_AUTO\020\001\022\030\n\024SERVICE_TIER_D" +
-      "EFAULT\020\002\022\025\n\021SERVICE_TIER_FLEX\020\003\022\026\n\022SERVI" +
-      "CE_TIER_SCALE\020\004\022\031\n\025SERVICE_TIER_PRIORITY" +
-      "\020\005*c\n\tVerbosity\022\031\n\025VERBOSITY_UNSPECIFIED" +
-      "\020\000\022\021\n\rVERBOSITY_LOW\020\001\022\024\n\020VERBOSITY_MEDIU" +
-      "M\020\002\022\022\n\016VERBOSITY_HIGH\020\003*\243\001\n\017ReasoningEff" +
-      "ort\022 \n\034REASONING_EFFORT_UNSPECIFIED\020\000\022\034\n" +
-      "\030REASONING_EFFORT_MINIMAL\020\001\022\030\n\024REASONING" +
-      "_EFFORT_LOW\020\002\022\033\n\027REASONING_EFFORT_MEDIUM" +
-      "\020\003\022\031\n\025REASONING_EFFORT_HIGH\020\004*W\n\tVadMeth" +
-      "od\022\032\n\026VAD_METHOD_UNSPECIFIED\020\000\022\027\n\023VAD_ME" +
-      "THOD_PYANNOTE\020\001\022\025\n\021VAD_METHOD_SILERO\020\002*o" +
-      "\n\tTsdMethod\022\032\n\026TSD_METHOD_UNSPECIFIED\020\000\022" +
-      "\023\n\017TSD_METHOD_NONE\020\001\022\027\n\023TSD_METHOD_PYANN" +
-      "OTE\020\002\022\030\n\024TSD_METHOD_WESPEAKER\020\0032\363\013\n\013Spee" +
-      "ch2Text\022Y\n\016TranscribeFile\022!.ondewo.s2t.T" +
-      "ranscribeFileRequest\032\".ondewo.s2t.Transc" +
-      "ribeFileResponse\"\000\022c\n\020TranscribeStream\022#" +
-      ".ondewo.s2t.TranscribeStreamRequest\032$.on" +
-      "dewo.s2t.TranscribeStreamResponse\"\000(\0010\001\022" +
-      "L\n\016GetS2tPipeline\022\031.ondewo.s2t.S2tPipeli" +
-      "neId\032\035.ondewo.s2t.Speech2TextConfig\"\000\022O\n" +
-      "\021CreateS2tPipeline\022\035.ondewo.s2t.Speech2T" +
-      "extConfig\032\031.ondewo.s2t.S2tPipelineId\"\000\022H" +
-      "\n\021DeleteS2tPipeline\022\031.ondewo.s2t.S2tPipe" +
-      "lineId\032\026.google.protobuf.Empty\"\000\022L\n\021Upda" +
-      "teS2tPipeline\022\035.ondewo.s2t.Speech2TextCo" +
-      "nfig\032\026.google.protobuf.Empty\"\000\022_\n\020ListS2" +
-      "tPipelines\022#.ondewo.s2t.ListS2tPipelines" +
-      "Request\032$.ondewo.s2t.ListS2tPipelinesRes" +
-      "ponse\"\000\022_\n\020ListS2tLanguages\022#.ondewo.s2t" +
-      ".ListS2tLanguagesRequest\032$.ondewo.s2t.Li" +
-      "stS2tLanguagesResponse\"\000\022Y\n\016ListS2tDomai" +
-      "ns\022!.ondewo.s2t.ListS2tDomainsRequest\032\"." +
-      "ondewo.s2t.ListS2tDomainsResponse\"\000\022Q\n\016G" +
-      "etServiceInfo\022\026.google.protobuf.Empty\032%." +
-      "ondewo.s2t.S2tGetServiceInfoResponse\"\000\022n" +
-      "\n\025ListS2tLanguageModels\022(.ondewo.s2t.Lis" +
-      "tS2tLanguageModelsRequest\032).ondewo.s2t.L" +
-      "istS2tLanguageModelsResponse\"\000\022_\n\027Create" +
-      "UserLanguageModel\022*.ondewo.s2t.CreateUse" +
+      "(\t\"=\n\036DeleteUserLanguageModelRequest\022\033\n\023" +
+      "language_model_name\030\001 \001(\t\"U\n!AddDataToUs" +
+      "erLanguageModelRequest\022\033\n\023language_model" +
+      "_name\030\001 \001(\t\022\023\n\013zipped_data\030\002 \001(\014\"K\n\035Trai" +
+      "nUserLanguageModelRequest\022\033\n\023language_mo" +
+      "del_name\030\001 \001(\t\022\r\n\005order\030\002 \001(\003\"8\n$ListS2t" +
+      "NormalizationPipelinesRequest\022\020\n\010languag" +
+      "e\030\001 \001(\t\"L\n%ListS2tNormalizationPipelines" +
+      "Response\022#\n\033s2t_normalization_pipelines\030" +
+      "\001 \003(\t*M\n\010Decoding\022\013\n\007DEFAULT\020\000\022\n\n\006GREEDY" +
+      "\020\001\022\027\n\023BEAM_SEARCH_WITH_LM\020\002\022\017\n\013BEAM_SEAR" +
+      "CH\020\003*\241\002\n\020InferenceBackend\022\035\n\031INFERENCE_B" +
+      "ACKEND_UNKNOWN\020\000\022\035\n\031INFERENCE_BACKEND_PY" +
+      "TORCH\020\001\022\032\n\026INFERENCE_BACKEND_FLAX\020\002\022*\n&I" +
+      "NFERENCE_BACKEND_CLOUD_SERVICE_AMAZON\020\003\022" +
+      ",\n(INFERENCE_BACKEND_CLOUD_SERVICE_DEEPG" +
+      "RAM\020\004\022*\n&INFERENCE_BACKEND_CLOUD_SERVICE" +
+      "_GOOGLE\020\005\022-\n)INFERENCE_BACKEND_CLOUD_SER" +
+      "VICE_MICROSOFT\020\006*\246\001\n\013ServiceTier\022\034\n\030SERV" +
+      "ICE_TIER_UNSPECIFIED\020\000\022\025\n\021SERVICE_TIER_A" +
+      "UTO\020\001\022\030\n\024SERVICE_TIER_DEFAULT\020\002\022\025\n\021SERVI" +
+      "CE_TIER_FLEX\020\003\022\026\n\022SERVICE_TIER_SCALE\020\004\022\031" +
+      "\n\025SERVICE_TIER_PRIORITY\020\005*c\n\tVerbosity\022\031" +
+      "\n\025VERBOSITY_UNSPECIFIED\020\000\022\021\n\rVERBOSITY_L" +
+      "OW\020\001\022\024\n\020VERBOSITY_MEDIUM\020\002\022\022\n\016VERBOSITY_" +
+      "HIGH\020\003*\243\001\n\017ReasoningEffort\022 \n\034REASONING_" +
+      "EFFORT_UNSPECIFIED\020\000\022\034\n\030REASONING_EFFORT" +
+      "_MINIMAL\020\001\022\030\n\024REASONING_EFFORT_LOW\020\002\022\033\n\027" +
+      "REASONING_EFFORT_MEDIUM\020\003\022\031\n\025REASONING_E" +
+      "FFORT_HIGH\020\004*W\n\tVadMethod\022\032\n\026VAD_METHOD_" +
+      "UNSPECIFIED\020\000\022\027\n\023VAD_METHOD_PYANNOTE\020\001\022\025" +
+      "\n\021VAD_METHOD_SILERO\020\002*o\n\tTsdMethod\022\032\n\026TS" +
+      "D_METHOD_UNSPECIFIED\020\000\022\023\n\017TSD_METHOD_NON" +
+      "E\020\001\022\027\n\023TSD_METHOD_PYANNOTE\020\002\022\030\n\024TSD_METH" +
+      "OD_WESPEAKER\020\0032\363\013\n\013Speech2Text\022Y\n\016Transc" +
+      "ribeFile\022!.ondewo.s2t.TranscribeFileRequ" +
+      "est\032\".ondewo.s2t.TranscribeFileResponse\"" +
+      "\000\022c\n\020TranscribeStream\022#.ondewo.s2t.Trans" +
+      "cribeStreamRequest\032$.ondewo.s2t.Transcri" +
+      "beStreamResponse\"\000(\0010\001\022L\n\016GetS2tPipeline" +
+      "\022\031.ondewo.s2t.S2tPipelineId\032\035.ondewo.s2t" +
+      ".Speech2TextConfig\"\000\022O\n\021CreateS2tPipelin" +
+      "e\022\035.ondewo.s2t.Speech2TextConfig\032\031.ondew" +
+      "o.s2t.S2tPipelineId\"\000\022H\n\021DeleteS2tPipeli" +
+      "ne\022\031.ondewo.s2t.S2tPipelineId\032\026.google.p" +
+      "rotobuf.Empty\"\000\022L\n\021UpdateS2tPipeline\022\035.o" +
+      "ndewo.s2t.Speech2TextConfig\032\026.google.pro" +
+      "tobuf.Empty\"\000\022_\n\020ListS2tPipelines\022#.onde" +
+      "wo.s2t.ListS2tPipelinesRequest\032$.ondewo." +
+      "s2t.ListS2tPipelinesResponse\"\000\022_\n\020ListS2" +
+      "tLanguages\022#.ondewo.s2t.ListS2tLanguages" +
+      "Request\032$.ondewo.s2t.ListS2tLanguagesRes" +
+      "ponse\"\000\022Y\n\016ListS2tDomains\022!.ondewo.s2t.L" +
+      "istS2tDomainsRequest\032\".ondewo.s2t.ListS2" +
+      "tDomainsResponse\"\000\022Q\n\016GetServiceInfo\022\026.g" +
+      "oogle.protobuf.Empty\032%.ondewo.s2t.S2tGet" +
+      "ServiceInfoResponse\"\000\022n\n\025ListS2tLanguage" +
+      "Models\022(.ondewo.s2t.ListS2tLanguageModel" +
+      "sRequest\032).ondewo.s2t.ListS2tLanguageMod" +
+      "elsResponse\"\000\022_\n\027CreateUserLanguageModel" +
+      "\022*.ondewo.s2t.CreateUserLanguageModelReq" +
+      "uest\032\026.google.protobuf.Empty\"\000\022_\n\027Delete" +
+      "UserLanguageModel\022*.ondewo.s2t.DeleteUse" +
       "rLanguageModelRequest\032\026.google.protobuf." +
-      "Empty\"\000\022_\n\027DeleteUserLanguageModel\022*.ond" +
-      "ewo.s2t.DeleteUserLanguageModelRequest\032\026" +
-      ".google.protobuf.Empty\"\000\022e\n\032AddDataToUse" +
-      "rLanguageModel\022-.ondewo.s2t.AddDataToUse" +
-      "rLanguageModelRequest\032\026.google.protobuf." +
-      "Empty\"\000\022]\n\026TrainUserLanguageModel\022).onde" +
-      "wo.s2t.TrainUserLanguageModelRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\000\022\204\001\n\035ListS2tNormal" +
-      "izationPipelines\0220.ondewo.s2t.ListS2tNor" +
-      "malizationPipelinesRequest\0321.ondewo.s2t." +
-      "ListS2tNormalizationPipelinesResponseb\006p" +
-      "roto3"
+      "Empty\"\000\022e\n\032AddDataToUserLanguageModel\022-." +
+      "ondewo.s2t.AddDataToUserLanguageModelReq" +
+      "uest\032\026.google.protobuf.Empty\"\000\022]\n\026TrainU" +
+      "serLanguageModel\022).ondewo.s2t.TrainUserL" +
+      "anguageModelRequest\032\026.google.protobuf.Em" +
+      "pty\"\000\022\204\001\n\035ListS2tNormalizationPipelines\022" +
+      "0.ondewo.s2t.ListS2tNormalizationPipelin" +
+      "esRequest\0321.ondewo.s2t.ListS2tNormalizat" +
+      "ionPipelinesResponseb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -101126,7 +103166,7 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscriptionReturnOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscriptionReturnOptions_descriptor,
-        new java.lang.String[] { "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate", });
+        new java.lang.String[] { "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate", "ReturnTurnDecisions", });
     internal_static_ondewo_s2t_UtteranceDetectionOptions_descriptor =
       getDescriptor().getMessageType(7);
     internal_static_ondewo_s2t_UtteranceDetectionOptions_fieldAccessorTable = new
@@ -101174,237 +103214,243 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscribeStreamResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeStreamResponse_descriptor,
-        new java.lang.String[] { "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "Config", "OneofConfig", });
-    internal_static_ondewo_s2t_TranscribeFileRequest_descriptor =
+        new java.lang.String[] { "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "TurnDecision", "Config", "OneofConfig", });
+    internal_static_ondewo_s2t_TurnDecision_descriptor =
       getDescriptor().getMessageType(15);
+    internal_static_ondewo_s2t_TurnDecision_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ondewo_s2t_TurnDecision_descriptor,
+        new java.lang.String[] { "Outcome", "TurnDetector", "EndOfTurnProbability", "EndOfTurnProbabilityThreshold", "SilenceSeconds", });
+    internal_static_ondewo_s2t_TranscribeFileRequest_descriptor =
+      getDescriptor().getMessageType(16);
     internal_static_ondewo_s2t_TranscribeFileRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeFileRequest_descriptor,
         new java.lang.String[] { "AudioFile", "Config", });
     internal_static_ondewo_s2t_TranscribeFileResponse_descriptor =
-      getDescriptor().getMessageType(16);
+      getDescriptor().getMessageType(17);
     internal_static_ondewo_s2t_TranscribeFileResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeFileResponse_descriptor,
         new java.lang.String[] { "Transcriptions", "Time", "AudioUuid", });
     internal_static_ondewo_s2t_S2tPipelineId_descriptor =
-      getDescriptor().getMessageType(17);
+      getDescriptor().getMessageType(18);
     internal_static_ondewo_s2t_S2tPipelineId_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tPipelineId_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_ondewo_s2t_ListS2tPipelinesRequest_descriptor =
-      getDescriptor().getMessageType(18);
+      getDescriptor().getMessageType(19);
     internal_static_ondewo_s2t_ListS2tPipelinesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tPipelinesRequest_descriptor,
         new java.lang.String[] { "Languages", "PipelineOwners", "Domains", "RegisteredOnly", });
     internal_static_ondewo_s2t_ListS2tPipelinesResponse_descriptor =
-      getDescriptor().getMessageType(19);
+      getDescriptor().getMessageType(20);
     internal_static_ondewo_s2t_ListS2tPipelinesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tPipelinesResponse_descriptor,
         new java.lang.String[] { "PipelineConfigs", });
     internal_static_ondewo_s2t_ListS2tLanguagesRequest_descriptor =
-      getDescriptor().getMessageType(20);
+      getDescriptor().getMessageType(21);
     internal_static_ondewo_s2t_ListS2tLanguagesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguagesRequest_descriptor,
         new java.lang.String[] { "Domains", "PipelineOwners", });
     internal_static_ondewo_s2t_ListS2tLanguagesResponse_descriptor =
-      getDescriptor().getMessageType(21);
+      getDescriptor().getMessageType(22);
     internal_static_ondewo_s2t_ListS2tLanguagesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguagesResponse_descriptor,
         new java.lang.String[] { "Languages", });
     internal_static_ondewo_s2t_ListS2tDomainsRequest_descriptor =
-      getDescriptor().getMessageType(22);
+      getDescriptor().getMessageType(23);
     internal_static_ondewo_s2t_ListS2tDomainsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tDomainsRequest_descriptor,
         new java.lang.String[] { "Languages", "PipelineOwners", });
     internal_static_ondewo_s2t_ListS2tDomainsResponse_descriptor =
-      getDescriptor().getMessageType(23);
+      getDescriptor().getMessageType(24);
     internal_static_ondewo_s2t_ListS2tDomainsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tDomainsResponse_descriptor,
         new java.lang.String[] { "Domains", });
     internal_static_ondewo_s2t_S2tGetServiceInfoResponse_descriptor =
-      getDescriptor().getMessageType(24);
+      getDescriptor().getMessageType(25);
     internal_static_ondewo_s2t_S2tGetServiceInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tGetServiceInfoResponse_descriptor,
         new java.lang.String[] { "Version", });
     internal_static_ondewo_s2t_Speech2TextConfig_descriptor =
-      getDescriptor().getMessageType(25);
+      getDescriptor().getMessageType(26);
     internal_static_ondewo_s2t_Speech2TextConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Speech2TextConfig_descriptor,
         new java.lang.String[] { "Id", "Description", "Active", "Inference", "StreamingServer", "VoiceActivityDetection", "PostProcessing", "Logging", });
     internal_static_ondewo_s2t_S2tDescription_descriptor =
-      getDescriptor().getMessageType(26);
+      getDescriptor().getMessageType(27);
     internal_static_ondewo_s2t_S2tDescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tDescription_descriptor,
         new java.lang.String[] { "Language", "PipelineOwner", "Domain", "Comments", });
     internal_static_ondewo_s2t_S2tInference_descriptor =
-      getDescriptor().getMessageType(27);
+      getDescriptor().getMessageType(28);
     internal_static_ondewo_s2t_S2tInference_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tInference_descriptor,
         new java.lang.String[] { "AcousticModels", "LanguageModels", "InferenceBackend", });
     internal_static_ondewo_s2t_AcousticModels_descriptor =
-      getDescriptor().getMessageType(28);
+      getDescriptor().getMessageType(29);
     internal_static_ondewo_s2t_AcousticModels_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_AcousticModels_descriptor,
         new java.lang.String[] { "Type", "Wav2Vec", "Wav2VecTriton", "Whisper", "WhisperTriton", "S2TCloudServiceAmazon", "S2TCloudServiceDeepgram", "S2TCloudServiceGoogle", "S2TCloudServiceMicrosoft", "Parakeet", });
     internal_static_ondewo_s2t_S2tCloudServiceAmazon_descriptor =
-      getDescriptor().getMessageType(29);
+      getDescriptor().getMessageType(30);
     internal_static_ondewo_s2t_S2tCloudServiceAmazon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceAmazon_descriptor,
         new java.lang.String[] { "Language", "StreamingAvailable", "EnablePartialResultsStabilization", "PartialResultsStability", "LanguageModelName", "VocabularyName", });
     internal_static_ondewo_s2t_S2tCloudServiceDeepgram_descriptor =
-      getDescriptor().getMessageType(30);
+      getDescriptor().getMessageType(31);
     internal_static_ondewo_s2t_S2tCloudServiceDeepgram_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceDeepgram_descriptor,
         new java.lang.String[] { "ModelName", "Language", "Punctuate", "SmartFormat", "Numerals", "Measurements", "Dictation", });
     internal_static_ondewo_s2t_S2tCloudServiceGoogle_descriptor =
-      getDescriptor().getMessageType(31);
+      getDescriptor().getMessageType(32);
     internal_static_ondewo_s2t_S2tCloudServiceGoogle_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceGoogle_descriptor,
         new java.lang.String[] { "ModelName", "Language", "EnableAutomaticPunctuation", "EnableWordTimeOffsets", "EnableWordConfidence", "TranscriptNormalization", "MaxAlternatives", });
     internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_descriptor =
-      getDescriptor().getMessageType(32);
+      getDescriptor().getMessageType(33);
     internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_descriptor,
         new java.lang.String[] { "Language", "UseFastTranscriptionApi", "UseDetailedOutputFormat", });
     internal_static_ondewo_s2t_Whisper_descriptor =
-      getDescriptor().getMessageType(33);
+      getDescriptor().getMessageType(34);
     internal_static_ondewo_s2t_Whisper_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Whisper_descriptor,
         new java.lang.String[] { "ModelPath", "UseGpu", "Language", "Task", });
     internal_static_ondewo_s2t_WhisperTriton_descriptor =
-      getDescriptor().getMessageType(34);
+      getDescriptor().getMessageType(35);
     internal_static_ondewo_s2t_WhisperTriton_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_WhisperTriton_descriptor,
         new java.lang.String[] { "ProcessorPath", "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "Language", "Task", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Wav2Vec_descriptor =
-      getDescriptor().getMessageType(35);
+      getDescriptor().getMessageType(36);
     internal_static_ondewo_s2t_Wav2Vec_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Wav2Vec_descriptor,
         new java.lang.String[] { "ModelPath", "UseGpu", });
     internal_static_ondewo_s2t_Wav2VecTriton_descriptor =
-      getDescriptor().getMessageType(36);
+      getDescriptor().getMessageType(37);
     internal_static_ondewo_s2t_Wav2VecTriton_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Wav2VecTriton_descriptor,
         new java.lang.String[] { "ProcessorPath", "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Parakeet_descriptor =
-      getDescriptor().getMessageType(37);
+      getDescriptor().getMessageType(38);
     internal_static_ondewo_s2t_Parakeet_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Parakeet_descriptor,
         new java.lang.String[] { "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_PtFiles_descriptor =
-      getDescriptor().getMessageType(38);
+      getDescriptor().getMessageType(39);
     internal_static_ondewo_s2t_PtFiles_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PtFiles_descriptor,
         new java.lang.String[] { "Path", "Step", });
     internal_static_ondewo_s2t_CkptFile_descriptor =
-      getDescriptor().getMessageType(39);
+      getDescriptor().getMessageType(40);
     internal_static_ondewo_s2t_CkptFile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_CkptFile_descriptor,
         new java.lang.String[] { "Path", });
     internal_static_ondewo_s2t_LanguageModels_descriptor =
-      getDescriptor().getMessageType(40);
+      getDescriptor().getMessageType(41);
     internal_static_ondewo_s2t_LanguageModels_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_LanguageModels_descriptor,
         new java.lang.String[] { "Path", "BeamSize", "DefaultLm", "BeamSearchScorerAlpha", "BeamSearchScorerBeta", });
     internal_static_ondewo_s2t_StreamingServer_descriptor =
-      getDescriptor().getMessageType(41);
+      getDescriptor().getMessageType(42);
     internal_static_ondewo_s2t_StreamingServer_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_StreamingServer_descriptor,
         new java.lang.String[] { "Host", "Port", "OutputStyle", "StreamingSpeechRecognition", });
     internal_static_ondewo_s2t_StreamingSpeechRecognition_descriptor =
-      getDescriptor().getMessageType(42);
+      getDescriptor().getMessageType(43);
     internal_static_ondewo_s2t_StreamingSpeechRecognition_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_StreamingSpeechRecognition_descriptor,
         new java.lang.String[] { "TranscribeNotFinal", "DecodingMethod", "SamplingRate", "MinAudioChunkSize", "NextChunkTimeout", "TurnDetection", "TranscribeNotFinalPeriodSeconds", });
     internal_static_ondewo_s2t_TurnDetectionOptions_descriptor =
-      getDescriptor().getMessageType(43);
+      getDescriptor().getMessageType(44);
     internal_static_ondewo_s2t_TurnDetectionOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOptions_descriptor,
         new java.lang.String[] { "Active", "FullUtteranceDeployment", "TurnDetectionSystemPrompt", "TurnDetectionUserPrompt", "TurnDetectionLlmOpenaiOptions", "IncompleteMaxSilenceSeconds", "TurnDetectionConversationContext", "TurnDetectionChatLlmOptions", "TurnDetectionEndOfUtteranceLlmOptions", "TurnDetectionOndewoDeOptions", "TurnDetectionOndewoDeFusionOptions", "TurnDetectionPipecatSmartTurnOptions", "OneofTurnDetector", });
     internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_descriptor =
-      getDescriptor().getMessageType(44);
+      getDescriptor().getMessageType(45);
     internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "SystemPrompt", "UserPrompt", });
     internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_descriptor =
-      getDescriptor().getMessageType(45);
+      getDescriptor().getMessageType(46);
     internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", "TurnDetectionHoldBands", "UncertainMinWords", "ExactProbability", });
     internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_descriptor =
-      getDescriptor().getMessageType(46);
+      getDescriptor().getMessageType(47);
     internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_descriptor =
-      getDescriptor().getMessageType(47);
+      getDescriptor().getMessageType(48);
     internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_descriptor =
-      getDescriptor().getMessageType(48);
+      getDescriptor().getMessageType(49);
     internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_descriptor,
         new java.lang.String[] { "ModelName", "TritonServerHost", "TritonServerPort", "MaxAudioSeconds", "TimeoutSeconds", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionConversationContext_descriptor =
-      getDescriptor().getMessageType(49);
+      getDescriptor().getMessageType(50);
     internal_static_ondewo_s2t_TurnDetectionConversationContext_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionConversationContext_descriptor,
         new java.lang.String[] { "TurnDetectionContextTurns", });
     internal_static_ondewo_s2t_TurnDetectionContextTurn_descriptor =
-      getDescriptor().getMessageType(50);
+      getDescriptor().getMessageType(51);
     internal_static_ondewo_s2t_TurnDetectionContextTurn_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionContextTurn_descriptor,
         new java.lang.String[] { "Role", "Text", });
     internal_static_ondewo_s2t_TurnDetectionHoldBands_descriptor =
-      getDescriptor().getMessageType(51);
+      getDescriptor().getMessageType(52);
     internal_static_ondewo_s2t_TurnDetectionHoldBands_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionHoldBands_descriptor,
         new java.lang.String[] { "TurnDetectionHoldBands", });
     internal_static_ondewo_s2t_TurnDetectionHoldBand_descriptor =
-      getDescriptor().getMessageType(52);
+      getDescriptor().getMessageType(53);
     internal_static_ondewo_s2t_TurnDetectionHoldBand_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionHoldBand_descriptor,
         new java.lang.String[] { "UpperProbability", "MaxSilenceSeconds", });
     internal_static_ondewo_s2t_OpenaiLlmOptions_descriptor =
-      getDescriptor().getMessageType(53);
+      getDescriptor().getMessageType(54);
     internal_static_ondewo_s2t_OpenaiLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_OpenaiLlmOptions_descriptor,
@@ -101422,145 +103468,145 @@ java.lang.String defaultValue) {
         internal_static_ondewo_s2t_OpenaiLlmOptions_LogitBiasEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_ondewo_s2t_VoiceActivityDetection_descriptor =
-      getDescriptor().getMessageType(54);
+      getDescriptor().getMessageType(55);
     internal_static_ondewo_s2t_VoiceActivityDetection_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_VoiceActivityDetection_descriptor,
         new java.lang.String[] { "Active", "SamplingRate", "Pyannote", "Silero", "WespeakerTsd", "VadMethod", "TsdMethod", });
     internal_static_ondewo_s2t_Pyannote_descriptor =
-      getDescriptor().getMessageType(55);
+      getDescriptor().getMessageType(56);
     internal_static_ondewo_s2t_Pyannote_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Pyannote_descriptor,
         new java.lang.String[] { "ModelName", "MinAudioSize", "MinDurationOff", "MinDurationOn", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Silero_descriptor =
-      getDescriptor().getMessageType(56);
+      getDescriptor().getMessageType(57);
     internal_static_ondewo_s2t_Silero_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Silero_descriptor,
         new java.lang.String[] { "ModelName", "MinAudioSize", "Threshold", "MinSpeechDurationMs", "MinSilenceDurationMs", "SpeechPadMs", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_WespeakerTsd_descriptor =
-      getDescriptor().getMessageType(57);
+      getDescriptor().getMessageType(58);
     internal_static_ondewo_s2t_WespeakerTsd_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_WespeakerTsd_descriptor,
         new java.lang.String[] { "Active", "ModelName", "TritonServerHost", "TritonServerPort", "SimilarityThreshold", "MinAudioLength", "ReferenceMaxLength", });
     internal_static_ondewo_s2t_PostProcessing_descriptor =
-      getDescriptor().getMessageType(58);
+      getDescriptor().getMessageType(59);
     internal_static_ondewo_s2t_PostProcessing_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PostProcessing_descriptor,
         new java.lang.String[] { "Pipeline", "PostProcessors", });
     internal_static_ondewo_s2t_PostProcessors_descriptor =
-      getDescriptor().getMessageType(59);
+      getDescriptor().getMessageType(60);
     internal_static_ondewo_s2t_PostProcessors_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PostProcessors_descriptor,
         new java.lang.String[] { "SymSpell", "Normalization", "LlmPostProcessing", });
     internal_static_ondewo_s2t_SymSpell_descriptor =
-      getDescriptor().getMessageType(60);
+      getDescriptor().getMessageType(61);
     internal_static_ondewo_s2t_SymSpell_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_SymSpell_descriptor,
         new java.lang.String[] { "DictPath", "MaxDictionaryEditDistance", "PrefixLength", });
     internal_static_ondewo_s2t_S2tNormalization_descriptor =
-      getDescriptor().getMessageType(61);
+      getDescriptor().getMessageType(62);
     internal_static_ondewo_s2t_S2tNormalization_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tNormalization_descriptor,
         new java.lang.String[] { "Language", "Pipeline", });
     internal_static_ondewo_s2t_S2tLlmPostProcessing_descriptor =
-      getDescriptor().getMessageType(62);
+      getDescriptor().getMessageType(63);
     internal_static_ondewo_s2t_S2tLlmPostProcessing_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessing_descriptor,
         new java.lang.String[] { "S2TLlmPostProcessingOpenaiOptions", "S2TLlmPostProcessingSystemPrompt", "S2TLlmPostProcessingEndingPrompt", "S2TLlmPostProcessingCasingOptions", "S2TLlmPostProcessingPunctuationOptions", "S2TLlmPostProcessingSpellingCorrectionOptions", "S2TLlmPostProcessingSemanticCorrectionOptions", "S2TLlmPostProcessingTranslationOptions", "S2TLlmPostProcessingInverseNormalizationOptions", "S2TLlmPostProcessingNormalizationOptions", "S2TLlmPostProcessingSummarizationOptions", "S2TLlmPostProcessingUserPromptOptions", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_descriptor =
-      getDescriptor().getMessageType(63);
+      getDescriptor().getMessageType(64);
     internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_descriptor,
         new java.lang.String[] { "Active", "Language", "Prompt", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_descriptor =
-      getDescriptor().getMessageType(64);
+      getDescriptor().getMessageType(65);
     internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_descriptor,
         new java.lang.String[] { "Active", "Email", "PhoneNumber", "DateAndTime", "CreditCardNumber", "SocialSecurityNumber", "TimeZone", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_descriptor =
-      getDescriptor().getMessageType(65);
+      getDescriptor().getMessageType(66);
     internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_descriptor,
         new java.lang.String[] { "Active", "Email", "PhoneNumber", "DateAndTime", "CreditCardNumber", "SocialSecurityNumber", "TimeZone", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_descriptor =
-      getDescriptor().getMessageType(66);
+      getDescriptor().getMessageType(67);
     internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_descriptor,
         new java.lang.String[] { "Active", "Prompt", "MinChars", "MaxChars", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_descriptor =
-      getDescriptor().getMessageType(67);
+      getDescriptor().getMessageType(68);
     internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_descriptor,
         new java.lang.String[] { "Active", "Prompt", });
     internal_static_ondewo_s2t_Logging_descriptor =
-      getDescriptor().getMessageType(68);
+      getDescriptor().getMessageType(69);
     internal_static_ondewo_s2t_Logging_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Logging_descriptor,
         new java.lang.String[] { "Type", "Path", });
     internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_descriptor =
-      getDescriptor().getMessageType(69);
+      getDescriptor().getMessageType(70);
     internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_descriptor,
         new java.lang.String[] { "Ids", });
     internal_static_ondewo_s2t_LanguageModelPipelineId_descriptor =
-      getDescriptor().getMessageType(70);
+      getDescriptor().getMessageType(71);
     internal_static_ondewo_s2t_LanguageModelPipelineId_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_LanguageModelPipelineId_descriptor,
         new java.lang.String[] { "PipelineId", "ModelNames", });
     internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_descriptor =
-      getDescriptor().getMessageType(71);
+      getDescriptor().getMessageType(72);
     internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_descriptor,
         new java.lang.String[] { "LmPipelineIds", });
     internal_static_ondewo_s2t_CreateUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(72);
+      getDescriptor().getMessageType(73);
     internal_static_ondewo_s2t_CreateUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_CreateUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", });
     internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(73);
+      getDescriptor().getMessageType(74);
     internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", });
     internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(74);
+      getDescriptor().getMessageType(75);
     internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", "ZippedData", });
     internal_static_ondewo_s2t_TrainUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(75);
+      getDescriptor().getMessageType(76);
     internal_static_ondewo_s2t_TrainUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TrainUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", "Order", });
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_descriptor =
-      getDescriptor().getMessageType(76);
+      getDescriptor().getMessageType(77);
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_descriptor,
         new java.lang.String[] { "Language", });
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_descriptor =
-      getDescriptor().getMessageType(77);
+      getDescriptor().getMessageType(78);
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_descriptor,
