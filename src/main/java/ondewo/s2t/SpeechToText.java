@@ -1452,7 +1452,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -1461,7 +1463,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     boolean hasPyannote();
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -1470,12 +1474,68 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     ondewo.s2t.SpeechToText.Pyannote getPyannote();
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
      */
     ondewo.s2t.SpeechToText.PyannoteOrBuilder getPyannoteOrBuilder();
+
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     * @return Whether the silero field is set.
+     */
+    boolean hasSilero();
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     * @return The silero.
+     */
+    ondewo.s2t.SpeechToText.Silero getSilero();
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     */
+    ondewo.s2t.SpeechToText.SileroOrBuilder getSileroOrBuilder();
 
     /**
      * <pre>
@@ -1506,7 +1566,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -1515,7 +1579,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     boolean hasLanguage();
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -1524,7 +1592,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     java.lang.String getLanguage();
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -1708,6 +1780,39 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      * <code>optional .ondewo.s2t.S2tCloudProviderConfig s2t_cloud_provider_config = 12;</code>
      */
     ondewo.s2t.SpeechToText.S2tCloudProviderConfigOrBuilder getS2TCloudProviderConfigOrBuilder();
+
+    /**
+     * <pre>
+     * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+     * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+     * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+     * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+     * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+     * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+     * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+     * the cadence at which the server processes the audio of a stream.
+     * </pre>
+     *
+     * <code>optional int64 acoustic_model_lookahead = 20;</code>
+     * @return Whether the acousticModelLookahead field is set.
+     */
+    boolean hasAcousticModelLookahead();
+    /**
+     * <pre>
+     * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+     * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+     * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+     * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+     * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+     * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+     * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+     * the cadence at which the server processes the audio of a stream.
+     * </pre>
+     *
+     * <code>optional int64 acoustic_model_lookahead = 20;</code>
+     * @return The acousticModelLookahead.
+     */
+    long getAcousticModelLookahead();
 
     ondewo.s2t.SpeechToText.TranscribeRequestConfig.OneofLanguageModelNameCase getOneofLanguageModelNameCase();
 
@@ -1897,6 +2002,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
       PYANNOTE(6),
+      SILERO(13),
       VOICEACTIVITYDETECTION_NOT_SET(0);
       private final int value;
       private VoiceActivityDetectionCase(int value) {
@@ -1915,6 +2021,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       public static VoiceActivityDetectionCase forNumber(int value) {
         switch (value) {
           case 6: return PYANNOTE;
+          case 13: return SILERO;
           case 0: return VOICEACTIVITYDETECTION_NOT_SET;
           default: return null;
         }
@@ -2192,7 +2299,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     public static final int PYANNOTE_FIELD_NUMBER = 6;
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -2204,7 +2313,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -2219,7 +2330,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Voice activity detection with pyannote
+     * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+     * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+     * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
      * </pre>
      *
      * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -2230,6 +2343,76 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
          return (ondewo.s2t.SpeechToText.Pyannote) voiceActivityDetection_;
       }
       return ondewo.s2t.SpeechToText.Pyannote.getDefaultInstance();
+    }
+
+    public static final int SILERO_FIELD_NUMBER = 13;
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     * @return Whether the silero field is set.
+     */
+    @java.lang.Override
+    public boolean hasSilero() {
+      return voiceActivityDetectionCase_ == 13;
+    }
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     * @return The silero.
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.Silero getSilero() {
+      if (voiceActivityDetectionCase_ == 13) {
+         return (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_;
+      }
+      return ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
+    }
+    /**
+     * <pre>
+     * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+     * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+     * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+     * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+     * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+     * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+     * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+     * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+     * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+     * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.Silero silero = 13;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.SileroOrBuilder getSileroOrBuilder() {
+      if (voiceActivityDetectionCase_ == 13) {
+         return (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_;
+      }
+      return ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
     }
 
     public static final int RETURN_OPTIONS_FIELD_NUMBER = 8;
@@ -2280,7 +2463,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     private volatile java.lang.Object language_ = "";
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -2292,7 +2479,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -2313,7 +2504,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
     }
     /**
      * <pre>
-     * Optional. Specify language of transcription to return
+     * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+     * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+     * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+     * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+     * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
      * </pre>
      *
      * <code>optional string language = 9;</code>
@@ -2562,6 +2757,47 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return s2TCloudProviderConfig_ == null ? ondewo.s2t.SpeechToText.S2tCloudProviderConfig.getDefaultInstance() : s2TCloudProviderConfig_;
     }
 
+    public static final int ACOUSTIC_MODEL_LOOKAHEAD_FIELD_NUMBER = 20;
+    private long acousticModelLookahead_ = 0L;
+    /**
+     * <pre>
+     * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+     * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+     * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+     * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+     * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+     * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+     * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+     * the cadence at which the server processes the audio of a stream.
+     * </pre>
+     *
+     * <code>optional int64 acoustic_model_lookahead = 20;</code>
+     * @return Whether the acousticModelLookahead field is set.
+     */
+    @java.lang.Override
+    public boolean hasAcousticModelLookahead() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+     * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+     * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+     * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+     * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+     * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+     * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+     * the cadence at which the server processes the audio of a stream.
+     * </pre>
+     *
+     * <code>optional int64 acoustic_model_lookahead = 20;</code>
+     * @return The acousticModelLookahead.
+     */
+    @java.lang.Override
+    public long getAcousticModelLookahead() {
+      return acousticModelLookahead_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2609,6 +2845,12 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(12, getS2TCloudProviderConfig());
       }
+      if (voiceActivityDetectionCase_ == 13) {
+        output.writeMessage(13, (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeInt64(20, acousticModelLookahead_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -2652,6 +2894,14 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(12, getS2TCloudProviderConfig());
+      }
+      if (voiceActivityDetectionCase_ == 13) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(13, (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(20, acousticModelLookahead_);
       }
       return size;
     }
@@ -2700,6 +2950,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (!getS2TCloudProviderConfig()
             .equals(other.getS2TCloudProviderConfig())) return false;
       }
+      if (hasAcousticModelLookahead() != other.hasAcousticModelLookahead()) return false;
+      if (hasAcousticModelLookahead()) {
+        if (getAcousticModelLookahead()
+            != other.getAcousticModelLookahead()) return false;
+      }
       if (!getOneofLanguageModelNameCase().equals(other.getOneofLanguageModelNameCase())) return false;
       switch (oneofLanguageModelNameCase_) {
         case 3:
@@ -2732,6 +2987,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         case 6:
           if (!getPyannote()
               .equals(other.getPyannote())) return false;
+          break;
+        case 13:
+          if (!getSilero()
+              .equals(other.getSilero())) return false;
           break;
         case 0:
         default:
@@ -2776,6 +3035,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         hash = (37 * hash) + S2T_CLOUD_PROVIDER_CONFIG_FIELD_NUMBER;
         hash = (53 * hash) + getS2TCloudProviderConfig().hashCode();
       }
+      if (hasAcousticModelLookahead()) {
+        hash = (37 * hash) + ACOUSTIC_MODEL_LOOKAHEAD_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getAcousticModelLookahead());
+      }
       switch (oneofLanguageModelNameCase_) {
         case 3:
           hash = (37 * hash) + LANGUAGE_MODEL_NAME_FIELD_NUMBER;
@@ -2804,6 +3068,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         case 6:
           hash = (37 * hash) + PYANNOTE_FIELD_NUMBER;
           hash = (53 * hash) + getPyannote().hashCode();
+          break;
+        case 13:
+          hash = (37 * hash) + SILERO_FIELD_NUMBER;
+          hash = (53 * hash) + getSilero().hashCode();
           break;
         case 0:
         default:
@@ -2969,6 +3237,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (pyannoteBuilder_ != null) {
           pyannoteBuilder_.clear();
         }
+        if (sileroBuilder_ != null) {
+          sileroBuilder_.clear();
+        }
         if (returnOptionsBuilder_ != null) {
           returnOptionsBuilder_.clear();
         }
@@ -2984,6 +3255,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           s2TCloudProviderConfigBuilder_.dispose();
           s2TCloudProviderConfigBuilder_ = null;
         }
+        acousticModelLookahead_ = 0L;
         oneofLanguageModelNameCase_ = 0;
         oneofLanguageModelName_ = null;
         oneofPostProcessingCase_ = 0;
@@ -3035,25 +3307,29 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           result.decoding_ = decoding_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.language_ = language_;
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.task_ = task_;
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.s2TServiceConfig_ = s2TServiceConfigBuilder_ == null
               ? s2TServiceConfig_
               : s2TServiceConfigBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.s2TCloudProviderConfig_ = s2TCloudProviderConfigBuilder_ == null
               ? s2TCloudProviderConfig_
               : s2TCloudProviderConfigBuilder_.build();
           to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.acousticModelLookahead_ = acousticModelLookahead_;
+          to_bitField0_ |= 0x00000010;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -3078,6 +3354,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (voiceActivityDetectionCase_ == 6 &&
             pyannoteBuilder_ != null) {
           result.voiceActivityDetection_ = pyannoteBuilder_.build();
+        }
+        if (voiceActivityDetectionCase_ == 13 &&
+            sileroBuilder_ != null) {
+          result.voiceActivityDetection_ = sileroBuilder_.build();
         }
         result.oneofReturnOptionsCase_ = oneofReturnOptionsCase_;
         result.oneofReturnOptions_ = this.oneofReturnOptions_;
@@ -3109,12 +3389,12 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.hasLanguage()) {
           language_ = other.language_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (other.hasTask()) {
           task_ = other.task_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (other.hasS2TServiceConfig()) {
@@ -3122,6 +3402,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.hasS2TCloudProviderConfig()) {
           mergeS2TCloudProviderConfig(other.getS2TCloudProviderConfig());
+        }
+        if (other.hasAcousticModelLookahead()) {
+          setAcousticModelLookahead(other.getAcousticModelLookahead());
         }
         switch (other.getOneofLanguageModelNameCase()) {
           case LANGUAGE_MODEL_NAME: {
@@ -3155,6 +3438,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         switch (other.getVoiceActivityDetectionCase()) {
           case PYANNOTE: {
             mergePyannote(other.getPyannote());
+            break;
+          }
+          case SILERO: {
+            mergeSilero(other.getSilero());
             break;
           }
           case VOICEACTIVITYDETECTION_NOT_SET: {
@@ -3241,28 +3528,40 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               } // case 66
               case 74: {
                 language_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
                 task_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 90: {
                 input.readMessage(
                     internalGetS2TServiceConfigFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 98: {
                 input.readMessage(
                     internalGetS2TCloudProviderConfigFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 98
+              case 106: {
+                input.readMessage(
+                    internalGetSileroFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                voiceActivityDetectionCase_ = 13;
+                break;
+              } // case 106
+              case 160: {
+                acousticModelLookahead_ = input.readInt64();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 160
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3992,7 +4291,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           ondewo.s2t.SpeechToText.Pyannote, ondewo.s2t.SpeechToText.Pyannote.Builder, ondewo.s2t.SpeechToText.PyannoteOrBuilder> pyannoteBuilder_;
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4004,7 +4305,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4026,7 +4329,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4046,7 +4351,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4064,7 +4371,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4091,7 +4400,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4114,7 +4425,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4124,7 +4437,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4142,7 +4457,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Voice activity detection with pyannote
+       * Voice activity detection with pyannote. Applies when the voice activity detection of the pipeline is
+       * Pyannote. On a pipeline whose voice activity detection is Silero the server ignores these options (it logs a
+       * warning) and keeps the pipeline&amp;apos;s Silero settings: send &lt;code&gt;silero&lt;/code&gt; there.
        * </pre>
        *
        * <code>.ondewo.s2t.Pyannote pyannote = 6;</code>
@@ -4164,6 +4481,265 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         voiceActivityDetectionCase_ = 6;
         onChanged();
         return pyannoteBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.Silero, ondewo.s2t.SpeechToText.Silero.Builder, ondewo.s2t.SpeechToText.SileroOrBuilder> sileroBuilder_;
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       * @return Whether the silero field is set.
+       */
+      @java.lang.Override
+      public boolean hasSilero() {
+        return voiceActivityDetectionCase_ == 13;
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       * @return The silero.
+       */
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.Silero getSilero() {
+        if (sileroBuilder_ == null) {
+          if (voiceActivityDetectionCase_ == 13) {
+            return (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_;
+          }
+          return ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
+        } else {
+          if (voiceActivityDetectionCase_ == 13) {
+            return sileroBuilder_.getMessage();
+          }
+          return ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
+        }
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      public Builder setSilero(ondewo.s2t.SpeechToText.Silero value) {
+        if (sileroBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          voiceActivityDetection_ = value;
+          onChanged();
+        } else {
+          sileroBuilder_.setMessage(value);
+        }
+        voiceActivityDetectionCase_ = 13;
+        return this;
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      public Builder setSilero(
+          ondewo.s2t.SpeechToText.Silero.Builder builderForValue) {
+        if (sileroBuilder_ == null) {
+          voiceActivityDetection_ = builderForValue.build();
+          onChanged();
+        } else {
+          sileroBuilder_.setMessage(builderForValue.build());
+        }
+        voiceActivityDetectionCase_ = 13;
+        return this;
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      public Builder mergeSilero(ondewo.s2t.SpeechToText.Silero value) {
+        if (sileroBuilder_ == null) {
+          if (voiceActivityDetectionCase_ == 13 &&
+              voiceActivityDetection_ != ondewo.s2t.SpeechToText.Silero.getDefaultInstance()) {
+            voiceActivityDetection_ = ondewo.s2t.SpeechToText.Silero.newBuilder((ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            voiceActivityDetection_ = value;
+          }
+          onChanged();
+        } else {
+          if (voiceActivityDetectionCase_ == 13) {
+            sileroBuilder_.mergeFrom(value);
+          } else {
+            sileroBuilder_.setMessage(value);
+          }
+        }
+        voiceActivityDetectionCase_ = 13;
+        return this;
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      public Builder clearSilero() {
+        if (sileroBuilder_ == null) {
+          if (voiceActivityDetectionCase_ == 13) {
+            voiceActivityDetectionCase_ = 0;
+            voiceActivityDetection_ = null;
+            onChanged();
+          }
+        } else {
+          if (voiceActivityDetectionCase_ == 13) {
+            voiceActivityDetectionCase_ = 0;
+            voiceActivityDetection_ = null;
+          }
+          sileroBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      public ondewo.s2t.SpeechToText.Silero.Builder getSileroBuilder() {
+        return internalGetSileroFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.SileroOrBuilder getSileroOrBuilder() {
+        if ((voiceActivityDetectionCase_ == 13) && (sileroBuilder_ != null)) {
+          return sileroBuilder_.getMessageOrBuilder();
+        } else {
+          if (voiceActivityDetectionCase_ == 13) {
+            return (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_;
+          }
+          return ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
+        }
+      }
+      /**
+       * <pre>
+       * Voice activity detection with silero. Applies when the voice activity detection of the pipeline is
+       * Silero (e.g. the native nemotron streaming pipelines). Each field that is set overrides the pipeline value
+       * for this request, an unset optional field keeps the pipeline value: &lt;code&gt;threshold&lt;/code&gt; (in [0, 1]),
+       * &lt;code&gt;min_speech_duration_ms&lt;/code&gt;, &lt;code&gt;min_silence_duration_ms&lt;/code&gt; and &lt;code&gt;speech_pad_ms&lt;/code&gt;
+       * (each &amp;gt;= 0); a value out of range is refused (INVALID_ARGUMENT). &lt;code&gt;min_silence_duration_ms&lt;/code&gt; also
+       * sets the silence after which the server ends an utterance and the lower bound of the hold after a turn
+       * judged not finished, as &lt;code&gt;Pyannote.min_duration_off&lt;/code&gt; does on a Pyannote pipeline. &lt;code&gt;model_name&lt;/code&gt;,
+       * &lt;code&gt;min_audio_size&lt;/code&gt;, &lt;code&gt;triton_server_host&lt;/code&gt; and &lt;code&gt;triton_server_port&lt;/code&gt; are not read
+       * from a request: the pipeline&amp;apos;s are used. On a pipeline whose voice activity detection is Pyannote these
+       * options are refused (INVALID_ARGUMENT): send &lt;code&gt;pyannote&lt;/code&gt; there.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.Silero silero = 13;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.Silero, ondewo.s2t.SpeechToText.Silero.Builder, ondewo.s2t.SpeechToText.SileroOrBuilder> 
+          internalGetSileroFieldBuilder() {
+        if (sileroBuilder_ == null) {
+          if (!(voiceActivityDetectionCase_ == 13)) {
+            voiceActivityDetection_ = ondewo.s2t.SpeechToText.Silero.getDefaultInstance();
+          }
+          sileroBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              ondewo.s2t.SpeechToText.Silero, ondewo.s2t.SpeechToText.Silero.Builder, ondewo.s2t.SpeechToText.SileroOrBuilder>(
+                  (ondewo.s2t.SpeechToText.Silero) voiceActivityDetection_,
+                  getParentForChildren(),
+                  isClean());
+          voiceActivityDetection_ = null;
+        }
+        voiceActivityDetectionCase_ = 13;
+        onChanged();
+        return sileroBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
@@ -4347,18 +4923,26 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       private java.lang.Object language_ = "";
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
        * @return Whether the language field is set.
        */
       public boolean hasLanguage() {
-        return ((bitField0_ & 0x00000080) != 0);
+        return ((bitField0_ & 0x00000100) != 0);
       }
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
@@ -4378,7 +4962,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
@@ -4399,7 +4987,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
@@ -4410,13 +5002,17 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         language_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
@@ -4424,13 +5020,17 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearLanguage() {
         language_ = getDefaultInstance().getLanguage();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * Optional. Specify language of transcription to return
+       * Optional. Specify language of transcription to return. For a multilingual acoustic model the language of the
+       * audio: a locale such as &amp;apos;de-DE&amp;apos; (nemotron-3.5-asr-streaming: one of its 40 locales, or a bare code such
+       * as &amp;apos;de&amp;apos;). Nemotron also takes &amp;apos;auto&amp;apos;: the model detects the language itself and every
+       * transcription returns it in &lt;code&gt;Transcription.detected_language&lt;/code&gt;. Unset: the language of the pipeline.
+       * A language the acoustic model does not support is refused (INVALID_ARGUMENT).
        * </pre>
        *
        * <code>optional string language = 9;</code>
@@ -4442,7 +5042,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         language_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4457,7 +5057,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * @return Whether the task field is set.
        */
       public boolean hasTask() {
-        return ((bitField0_ & 0x00000100) != 0);
+        return ((bitField0_ & 0x00000200) != 0);
       }
       /**
        * <pre>
@@ -4513,7 +5113,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         task_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4527,7 +5127,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearTask() {
         task_ = getDefaultInstance().getTask();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -4545,7 +5145,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         task_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4592,7 +5192,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * @return Whether the s2tServiceConfig field is set.
        */
       public boolean hasS2TServiceConfig() {
-        return ((bitField0_ & 0x00000200) != 0);
+        return ((bitField0_ & 0x00000400) != 0);
       }
       /**
        * <pre>
@@ -4685,7 +5285,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         } else {
           s2TServiceConfigBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -4733,7 +5333,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         } else {
           s2TServiceConfigBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -4776,7 +5376,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        */
       public Builder mergeS2TServiceConfig(com.google.protobuf.Struct value) {
         if (s2TServiceConfigBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
+          if (((bitField0_ & 0x00000400) != 0) &&
             s2TServiceConfig_ != null &&
             s2TServiceConfig_ != com.google.protobuf.Struct.getDefaultInstance()) {
             getS2TServiceConfigBuilder().mergeFrom(value);
@@ -4787,7 +5387,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           s2TServiceConfigBuilder_.mergeFrom(value);
         }
         if (s2TServiceConfig_ != null) {
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         return this;
@@ -4830,7 +5430,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * <code>optional .google.protobuf.Struct s2t_service_config = 11;</code>
        */
       public Builder clearS2TServiceConfig() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         s2TServiceConfig_ = null;
         if (s2TServiceConfigBuilder_ != null) {
           s2TServiceConfigBuilder_.dispose();
@@ -4877,7 +5477,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * <code>optional .google.protobuf.Struct s2t_service_config = 11;</code>
        */
       public com.google.protobuf.Struct.Builder getS2TServiceConfigBuilder() {
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return internalGetS2TServiceConfigFieldBuilder().getBuilder();
       }
@@ -4990,7 +5590,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * @return Whether the s2tCloudProviderConfig field is set.
        */
       public boolean hasS2TCloudProviderConfig() {
-        return ((bitField0_ & 0x00000400) != 0);
+        return ((bitField0_ & 0x00000800) != 0);
       }
       /**
        * <pre>
@@ -5025,7 +5625,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         } else {
           s2TCloudProviderConfigBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -5044,7 +5644,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         } else {
           s2TCloudProviderConfigBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -5058,7 +5658,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        */
       public Builder mergeS2TCloudProviderConfig(ondewo.s2t.SpeechToText.S2tCloudProviderConfig value) {
         if (s2TCloudProviderConfigBuilder_ == null) {
-          if (((bitField0_ & 0x00000400) != 0) &&
+          if (((bitField0_ & 0x00000800) != 0) &&
             s2TCloudProviderConfig_ != null &&
             s2TCloudProviderConfig_ != ondewo.s2t.SpeechToText.S2tCloudProviderConfig.getDefaultInstance()) {
             getS2TCloudProviderConfigBuilder().mergeFrom(value);
@@ -5069,7 +5669,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           s2TCloudProviderConfigBuilder_.mergeFrom(value);
         }
         if (s2TCloudProviderConfig_ != null) {
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         return this;
@@ -5083,7 +5683,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * <code>optional .ondewo.s2t.S2tCloudProviderConfig s2t_cloud_provider_config = 12;</code>
        */
       public Builder clearS2TCloudProviderConfig() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         s2TCloudProviderConfig_ = null;
         if (s2TCloudProviderConfigBuilder_ != null) {
           s2TCloudProviderConfigBuilder_.dispose();
@@ -5101,7 +5701,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        * <code>optional .ondewo.s2t.S2tCloudProviderConfig s2t_cloud_provider_config = 12;</code>
        */
       public ondewo.s2t.SpeechToText.S2tCloudProviderConfig.Builder getS2TCloudProviderConfigBuilder() {
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return internalGetS2TCloudProviderConfigFieldBuilder().getBuilder();
       }
@@ -5141,6 +5741,90 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           s2TCloudProviderConfig_ = null;
         }
         return s2TCloudProviderConfigBuilder_;
+      }
+
+      private long acousticModelLookahead_ ;
+      /**
+       * <pre>
+       * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+       * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+       * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+       * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+       * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+       * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+       * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+       * the cadence at which the server processes the audio of a stream.
+       * </pre>
+       *
+       * <code>optional int64 acoustic_model_lookahead = 20;</code>
+       * @return Whether the acousticModelLookahead field is set.
+       */
+      @java.lang.Override
+      public boolean hasAcousticModelLookahead() {
+        return ((bitField0_ & 0x00001000) != 0);
+      }
+      /**
+       * <pre>
+       * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+       * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+       * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+       * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+       * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+       * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+       * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+       * the cadence at which the server processes the audio of a stream.
+       * </pre>
+       *
+       * <code>optional int64 acoustic_model_lookahead = 20;</code>
+       * @return The acousticModelLookahead.
+       */
+      @java.lang.Override
+      public long getAcousticModelLookahead() {
+        return acousticModelLookahead_;
+      }
+      /**
+       * <pre>
+       * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+       * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+       * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+       * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+       * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+       * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+       * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+       * the cadence at which the server processes the audio of a stream.
+       * </pre>
+       *
+       * <code>optional int64 acoustic_model_lookahead = 20;</code>
+       * @param value The acousticModelLookahead to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAcousticModelLookahead(long value) {
+
+        acousticModelLookahead_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Optional. The lookahead of a streaming acoustic model: its right attention context in encoder frames, which sets
+       * the size of the audio chunk the model needs before it emits text, and so its latency (the larger, the more
+       * accurate). nemotron-3.5-asr-streaming (pipelines of acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;, and
+       * type &lt;code&gt;parakeet&lt;/code&gt; pipelines served by a nemotron Triton model) has 80 ms frames and supports
+       * 0 (80 ms chunk), 1 (160 ms), 3 (320 ms), 6 (560 ms) and 13 (1120 ms). Unset: the lookahead of the pipeline.
+       * A value the acoustic model does not support, or any value for an acoustic model without a lookahead, is
+       * refused (INVALID_ARGUMENT). Not to be confused with &lt;code&gt;UtteranceDetectionOptions.min_audio_chunk_size&lt;/code&gt;,
+       * the cadence at which the server processes the audio of a stream.
+       * </pre>
+       *
+       * <code>optional int64 acoustic_model_lookahead = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAcousticModelLookahead() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        acousticModelLookahead_ = 0L;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ondewo.s2t.TranscribeRequestConfig)
@@ -10844,6 +11528,25 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      * @return The returnTurnDecisions.
      */
     boolean getReturnTurnDecisions();
+
+    /**
+     * <pre>
+     * Optional. Whether the server reports what each of its processing steps measured and decided
+     * (&lt;code&gt;ProcessingMetrics&lt;/code&gt;): audio pre-processing, voice activity detection, acoustic model calls, word
+     * timing, turn detection, target speaker detection, post-processing and the response itself, each with its
+     * latency, its score and threshold where the component has one, and its decision. Used in TranscribeStream
+     * (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;) and TranscribeFile
+     * (&lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;). Meant for diagnosis and benchmarks; the server measures
+     * with timers only and makes no extra model call for it. Fixed per stream like
+     * &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later &lt;code&gt;return_options&lt;/code&gt; block replaces every return
+     * option at once and must repeat this field. Defaults to false: no metrics are collected or sent, exactly as
+     * before this field existed. (Field 10 is &lt;code&gt;return_turn_decisions&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>bool return_processing_metrics = 11;</code>
+     * @return The returnProcessingMetrics.
+     */
+    boolean getReturnProcessingMetrics();
   }
   /**
    * <pre>
@@ -11052,6 +11755,30 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return returnTurnDecisions_;
     }
 
+    public static final int RETURN_PROCESSING_METRICS_FIELD_NUMBER = 11;
+    private boolean returnProcessingMetrics_ = false;
+    /**
+     * <pre>
+     * Optional. Whether the server reports what each of its processing steps measured and decided
+     * (&lt;code&gt;ProcessingMetrics&lt;/code&gt;): audio pre-processing, voice activity detection, acoustic model calls, word
+     * timing, turn detection, target speaker detection, post-processing and the response itself, each with its
+     * latency, its score and threshold where the component has one, and its decision. Used in TranscribeStream
+     * (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;) and TranscribeFile
+     * (&lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;). Meant for diagnosis and benchmarks; the server measures
+     * with timers only and makes no extra model call for it. Fixed per stream like
+     * &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later &lt;code&gt;return_options&lt;/code&gt; block replaces every return
+     * option at once and must repeat this field. Defaults to false: no metrics are collected or sent, exactly as
+     * before this field existed. (Field 10 is &lt;code&gt;return_turn_decisions&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>bool return_processing_metrics = 11;</code>
+     * @return The returnProcessingMetrics.
+     */
+    @java.lang.Override
+    public boolean getReturnProcessingMetrics() {
+      return returnProcessingMetrics_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11095,6 +11822,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       if (returnTurnDecisions_ != false) {
         output.writeBool(10, returnTurnDecisions_);
+      }
+      if (returnProcessingMetrics_ != false) {
+        output.writeBool(11, returnProcessingMetrics_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11140,6 +11870,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(10, returnTurnDecisions_);
       }
+      if (returnProcessingMetrics_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, returnProcessingMetrics_);
+      }
       return size;
     }
     @java.lang.Override
@@ -11184,6 +11918,8 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           != other.getReturnEndOfSpeechCandidate()) return false;
       if (getReturnTurnDecisions()
           != other.getReturnTurnDecisions()) return false;
+      if (getReturnProcessingMetrics()
+          != other.getReturnProcessingMetrics()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11223,6 +11959,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       hash = (37 * hash) + RETURN_TURN_DECISIONS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getReturnTurnDecisions());
+      hash = (37 * hash) + RETURN_PROCESSING_METRICS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getReturnProcessingMetrics());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11368,6 +12107,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         returnWordTiming_ = false;
         returnEndOfSpeechCandidate_ = false;
         returnTurnDecisions_ = false;
+        returnProcessingMetrics_ = false;
         return this;
       }
 
@@ -11431,6 +12171,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.returnTurnDecisions_ = returnTurnDecisions_;
         }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.returnProcessingMetrics_ = returnProcessingMetrics_;
+        }
       }
 
       @java.lang.Override
@@ -11474,6 +12217,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.getReturnTurnDecisions() != false) {
           setReturnTurnDecisions(other.getReturnTurnDecisions());
+        }
+        if (other.getReturnProcessingMetrics() != false) {
+          setReturnProcessingMetrics(other.getReturnProcessingMetrics());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -11551,6 +12297,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 80
+              case 88: {
+                returnProcessingMetrics_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12037,6 +12788,77 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       public Builder clearReturnTurnDecisions() {
         bitField0_ = (bitField0_ & ~0x00000200);
         returnTurnDecisions_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean returnProcessingMetrics_ ;
+      /**
+       * <pre>
+       * Optional. Whether the server reports what each of its processing steps measured and decided
+       * (&lt;code&gt;ProcessingMetrics&lt;/code&gt;): audio pre-processing, voice activity detection, acoustic model calls, word
+       * timing, turn detection, target speaker detection, post-processing and the response itself, each with its
+       * latency, its score and threshold where the component has one, and its decision. Used in TranscribeStream
+       * (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;) and TranscribeFile
+       * (&lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;). Meant for diagnosis and benchmarks; the server measures
+       * with timers only and makes no extra model call for it. Fixed per stream like
+       * &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later &lt;code&gt;return_options&lt;/code&gt; block replaces every return
+       * option at once and must repeat this field. Defaults to false: no metrics are collected or sent, exactly as
+       * before this field existed. (Field 10 is &lt;code&gt;return_turn_decisions&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>bool return_processing_metrics = 11;</code>
+       * @return The returnProcessingMetrics.
+       */
+      @java.lang.Override
+      public boolean getReturnProcessingMetrics() {
+        return returnProcessingMetrics_;
+      }
+      /**
+       * <pre>
+       * Optional. Whether the server reports what each of its processing steps measured and decided
+       * (&lt;code&gt;ProcessingMetrics&lt;/code&gt;): audio pre-processing, voice activity detection, acoustic model calls, word
+       * timing, turn detection, target speaker detection, post-processing and the response itself, each with its
+       * latency, its score and threshold where the component has one, and its decision. Used in TranscribeStream
+       * (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;) and TranscribeFile
+       * (&lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;). Meant for diagnosis and benchmarks; the server measures
+       * with timers only and makes no extra model call for it. Fixed per stream like
+       * &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later &lt;code&gt;return_options&lt;/code&gt; block replaces every return
+       * option at once and must repeat this field. Defaults to false: no metrics are collected or sent, exactly as
+       * before this field existed. (Field 10 is &lt;code&gt;return_turn_decisions&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>bool return_processing_metrics = 11;</code>
+       * @param value The returnProcessingMetrics to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReturnProcessingMetrics(boolean value) {
+
+        returnProcessingMetrics_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Optional. Whether the server reports what each of its processing steps measured and decided
+       * (&lt;code&gt;ProcessingMetrics&lt;/code&gt;): audio pre-processing, voice activity detection, acoustic model calls, word
+       * timing, turn detection, target speaker detection, post-processing and the response itself, each with its
+       * latency, its score and threshold where the component has one, and its decision. Used in TranscribeStream
+       * (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;) and TranscribeFile
+       * (&lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;). Meant for diagnosis and benchmarks; the server measures
+       * with timers only and makes no extra model call for it. Fixed per stream like
+       * &lt;code&gt;return_end_of_speech_candidate&lt;/code&gt;: a later &lt;code&gt;return_options&lt;/code&gt; block replaces every return
+       * option at once and must repeat this field. Defaults to false: no metrics are collected or sent, exactly as
+       * before this field existed. (Field 10 is &lt;code&gt;return_turn_decisions&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>bool return_processing_metrics = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReturnProcessingMetrics() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        returnProcessingMetrics_ = false;
         onChanged();
         return this;
       }
@@ -14584,6 +15406,34 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      */
     ondewo.s2t.SpeechToText.TranscriptionAlternativeOrBuilder getAlternativesOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * The language the acoustic model detected in the audio of this transcription, as a locale such as
+     * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+     * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+     * a non-final transcription) or does not detect languages.
+     * </pre>
+     *
+     * <code>string detected_language = 20;</code>
+     * @return The detectedLanguage.
+     */
+    java.lang.String getDetectedLanguage();
+    /**
+     * <pre>
+     * The language the acoustic model detected in the audio of this transcription, as a locale such as
+     * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+     * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+     * a non-final transcription) or does not detect languages.
+     * </pre>
+     *
+     * <code>string detected_language = 20;</code>
+     * @return The bytes for detectedLanguage.
+     */
+    com.google.protobuf.ByteString
+        getDetectedLanguageBytes();
   }
   /**
    * <pre>
@@ -14614,6 +15464,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       transcription_ = "";
       words_ = java.util.Collections.emptyList();
       alternatives_ = java.util.Collections.emptyList();
+      detectedLanguage_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -14819,6 +15670,61 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return alternatives_.get(index);
     }
 
+    public static final int DETECTED_LANGUAGE_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object detectedLanguage_ = "";
+    /**
+     * <pre>
+     * The language the acoustic model detected in the audio of this transcription, as a locale such as
+     * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+     * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+     * a non-final transcription) or does not detect languages.
+     * </pre>
+     *
+     * <code>string detected_language = 20;</code>
+     * @return The detectedLanguage.
+     */
+    @java.lang.Override
+    public java.lang.String getDetectedLanguage() {
+      java.lang.Object ref = detectedLanguage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        detectedLanguage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * The language the acoustic model detected in the audio of this transcription, as a locale such as
+     * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+     * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+     * a non-final transcription) or does not detect languages.
+     * </pre>
+     *
+     * <code>string detected_language = 20;</code>
+     * @return The bytes for detectedLanguage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDetectedLanguageBytes() {
+      java.lang.Object ref = detectedLanguage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        detectedLanguage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14844,6 +15750,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       for (int i = 0; i < alternatives_.size(); i++) {
         output.writeMessage(4, alternatives_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(detectedLanguage_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 20, detectedLanguage_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -14874,6 +15783,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
             }
             size += 1 * count;
           }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(detectedLanguage_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(20, detectedLanguage_);
+      }
       return size;
     }
     @java.lang.Override
@@ -14907,6 +15819,8 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           .equals(other.getWordsList())) return false;
       if (!getAlternativesList()
           .equals(other.getAlternativesList())) return false;
+      if (!getDetectedLanguage()
+          .equals(other.getDetectedLanguage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14931,6 +15845,8 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         hash = (37 * hash) + ALTERNATIVES_FIELD_NUMBER;
         hash = (53 * hash) + getAlternativesList().hashCode();
       }
+      hash = (37 * hash) + DETECTED_LANGUAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getDetectedLanguage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15082,6 +15998,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           alternativesBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000008);
+        detectedLanguage_ = "";
         return this;
       }
 
@@ -15142,6 +16059,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.confidenceScore_ = confidenceScore_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.detectedLanguage_ = detectedLanguage_;
         }
       }
 
@@ -15217,6 +16137,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
             }
           }
         }
+        if (!other.getDetectedLanguage().isEmpty()) {
+          detectedLanguage_ = other.detectedLanguage_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -15279,6 +16204,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 }
                 break;
               } // case 34
+              case 162: {
+                detectedLanguage_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 162
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16057,6 +16987,118 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           alternatives_ = null;
         }
         return alternativesBuilder_;
+      }
+
+      private java.lang.Object detectedLanguage_ = "";
+      /**
+       * <pre>
+       * The language the acoustic model detected in the audio of this transcription, as a locale such as
+       * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+       * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+       * a non-final transcription) or does not detect languages.
+       * </pre>
+       *
+       * <code>string detected_language = 20;</code>
+       * @return The detectedLanguage.
+       */
+      public java.lang.String getDetectedLanguage() {
+        java.lang.Object ref = detectedLanguage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          detectedLanguage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The language the acoustic model detected in the audio of this transcription, as a locale such as
+       * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+       * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+       * a non-final transcription) or does not detect languages.
+       * </pre>
+       *
+       * <code>string detected_language = 20;</code>
+       * @return The bytes for detectedLanguage.
+       */
+      public com.google.protobuf.ByteString
+          getDetectedLanguageBytes() {
+        java.lang.Object ref = detectedLanguage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          detectedLanguage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The language the acoustic model detected in the audio of this transcription, as a locale such as
+       * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+       * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+       * a non-final transcription) or does not detect languages.
+       * </pre>
+       *
+       * <code>string detected_language = 20;</code>
+       * @param value The detectedLanguage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDetectedLanguage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        detectedLanguage_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The language the acoustic model detected in the audio of this transcription, as a locale such as
+       * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+       * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+       * a non-final transcription) or does not detect languages.
+       * </pre>
+       *
+       * <code>string detected_language = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDetectedLanguage() {
+        detectedLanguage_ = getDefaultInstance().getDetectedLanguage();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The language the acoustic model detected in the audio of this transcription, as a locale such as
+       * &amp;apos;de-DE&amp;apos;. Set by acoustic models that detect the language (nemotron-3.5-asr-streaming, mainly with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt; &amp;apos;auto&amp;apos;: the language of the last sentence it
+       * finished, after its terminal punctuation). Empty when the model detected none (e.g. no sentence finished yet in
+       * a non-final transcription) or does not detect languages.
+       * </pre>
+       *
+       * <code>string detected_language = 20;</code>
+       * @param value The bytes for detectedLanguage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDetectedLanguageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        detectedLanguage_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ondewo.s2t.Transcription)
@@ -20410,6 +21452,51 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     /**
      * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     * @return Whether the processingMetrics field is set.
+     */
+    boolean hasProcessingMetrics();
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     * @return The processingMetrics.
+     */
+    ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics();
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     */
+    ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder();
+
+    /**
+     * <pre>
      * The configuration for the transcription
      * </pre>
      *
@@ -20793,6 +21880,62 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return turnDecision_ == null ? ondewo.s2t.SpeechToText.TurnDecision.getDefaultInstance() : turnDecision_;
     }
 
+    public static final int PROCESSING_METRICS_FIELD_NUMBER = 11;
+    private ondewo.s2t.SpeechToText.ProcessingMetrics processingMetrics_;
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     * @return Whether the processingMetrics field is set.
+     */
+    @java.lang.Override
+    public boolean hasProcessingMetrics() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     * @return The processingMetrics.
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics() {
+      return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+    }
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this response. Sent only when the request set
+     * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+     * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+     * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+     * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+     * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+     * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder() {
+      return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+    }
+
     public static final int CONFIG_FIELD_NUMBER = 8;
     /**
      * <pre>
@@ -20880,6 +22023,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(10, getTurnDecision());
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(11, getProcessingMetrics());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -20928,6 +22074,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getTurnDecision());
       }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getProcessingMetrics());
+      }
       return size;
     }
     @java.lang.Override
@@ -20973,6 +22123,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (hasTurnDecision()) {
         if (!getTurnDecision()
             .equals(other.getTurnDecision())) return false;
+      }
+      if (hasProcessingMetrics() != other.hasProcessingMetrics()) return false;
+      if (hasProcessingMetrics()) {
+        if (!getProcessingMetrics()
+            .equals(other.getProcessingMetrics())) return false;
       }
       if (!getOneofConfigCase().equals(other.getOneofConfigCase())) return false;
       switch (oneofConfigCase_) {
@@ -21020,6 +22175,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (hasTurnDecision()) {
         hash = (37 * hash) + TURN_DECISION_FIELD_NUMBER;
         hash = (53 * hash) + getTurnDecision().hashCode();
+      }
+      if (hasProcessingMetrics()) {
+        hash = (37 * hash) + PROCESSING_METRICS_FIELD_NUMBER;
+        hash = (53 * hash) + getProcessingMetrics().hashCode();
       }
       switch (oneofConfigCase_) {
         case 8:
@@ -21165,6 +22324,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 .alwaysUseFieldBuilders) {
           internalGetTranscriptionsFieldBuilder();
           internalGetTurnDecisionFieldBuilder();
+          internalGetProcessingMetricsFieldBuilder();
         }
       }
       @java.lang.Override
@@ -21189,6 +22349,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (turnDecisionBuilder_ != null) {
           turnDecisionBuilder_.dispose();
           turnDecisionBuilder_ = null;
+        }
+        processingMetrics_ = null;
+        if (processingMetricsBuilder_ != null) {
+          processingMetricsBuilder_.dispose();
+          processingMetricsBuilder_ = null;
         }
         if (configBuilder_ != null) {
           configBuilder_.clear();
@@ -21270,6 +22435,12 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               : turnDecisionBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.processingMetrics_ = processingMetricsBuilder_ == null
+              ? processingMetrics_
+              : processingMetricsBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -21345,6 +22516,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.hasTurnDecision()) {
           mergeTurnDecision(other.getTurnDecision());
+        }
+        if (other.hasProcessingMetrics()) {
+          mergeProcessingMetrics(other.getProcessingMetrics());
         }
         switch (other.getOneofConfigCase()) {
           case CONFIG: {
@@ -21443,6 +22617,13 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 82
+              case 90: {
+                input.readMessage(
+                    internalGetProcessingMetricsFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22388,6 +23569,217 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           turnDecision_ = null;
         }
         return turnDecisionBuilder_;
+      }
+
+      private ondewo.s2t.SpeechToText.ProcessingMetrics processingMetrics_;
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder> processingMetricsBuilder_;
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       * @return Whether the processingMetrics field is set.
+       */
+      public boolean hasProcessingMetrics() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       * @return The processingMetrics.
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics() {
+        if (processingMetricsBuilder_ == null) {
+          return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+        } else {
+          return processingMetricsBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public Builder setProcessingMetrics(ondewo.s2t.SpeechToText.ProcessingMetrics value) {
+        if (processingMetricsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          processingMetrics_ = value;
+        } else {
+          processingMetricsBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public Builder setProcessingMetrics(
+          ondewo.s2t.SpeechToText.ProcessingMetrics.Builder builderForValue) {
+        if (processingMetricsBuilder_ == null) {
+          processingMetrics_ = builderForValue.build();
+        } else {
+          processingMetricsBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public Builder mergeProcessingMetrics(ondewo.s2t.SpeechToText.ProcessingMetrics value) {
+        if (processingMetricsBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            processingMetrics_ != null &&
+            processingMetrics_ != ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance()) {
+            getProcessingMetricsBuilder().mergeFrom(value);
+          } else {
+            processingMetrics_ = value;
+          }
+        } else {
+          processingMetricsBuilder_.mergeFrom(value);
+        }
+        if (processingMetrics_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public Builder clearProcessingMetrics() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        processingMetrics_ = null;
+        if (processingMetricsBuilder_ != null) {
+          processingMetricsBuilder_.dispose();
+          processingMetricsBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetrics.Builder getProcessingMetricsBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetProcessingMetricsFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder() {
+        if (processingMetricsBuilder_ != null) {
+          return processingMetricsBuilder_.getMessageOrBuilder();
+        } else {
+          return processingMetrics_ == null ?
+              ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+        }
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this response. Sent only when the request set
+       * &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;, on every response of the stream. A non-final
+       * response carries the steps recorded since the previous response; a final carries every step of its utterance,
+       * i.e. every step since the previous final, including those already sent on the utterance's non-final responses,
+       * so a final alone describes its utterance completely. Steps of chunks that sent no response (silence between
+       * utterances, a buffered chunk) are carried by the next response. Unset otherwise. (Field 10 is
+       * &lt;code&gt;turn_decision&lt;/code&gt; of ondewo-s2t-api 7.7.0.)
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder> 
+          internalGetProcessingMetricsFieldBuilder() {
+        if (processingMetricsBuilder_ == null) {
+          processingMetricsBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder>(
+                  getProcessingMetrics(),
+                  getParentForChildren(),
+                  isClean());
+          processingMetrics_ = null;
+        }
+        return processingMetricsBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
@@ -25009,6 +26401,36 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      */
     com.google.protobuf.ByteString
         getAudioUuidBytes();
+
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     * @return Whether the processingMetrics field is set.
+     */
+    boolean hasProcessingMetrics();
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     * @return The processingMetrics.
+     */
+    ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics();
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     */
+    ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder();
   }
   /**
    * <pre>
@@ -25058,6 +26480,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               ondewo.s2t.SpeechToText.TranscribeFileResponse.class, ondewo.s2t.SpeechToText.TranscribeFileResponse.Builder.class);
     }
 
+    private int bitField0_;
     public static final int TRANSCRIPTIONS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<ondewo.s2t.SpeechToText.Transcription> transcriptions_;
@@ -25181,6 +26604,47 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
     }
 
+    public static final int PROCESSING_METRICS_FIELD_NUMBER = 4;
+    private ondewo.s2t.SpeechToText.ProcessingMetrics processingMetrics_;
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     * @return Whether the processingMetrics field is set.
+     */
+    @java.lang.Override
+    public boolean hasProcessingMetrics() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     * @return The processingMetrics.
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics() {
+      return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+    }
+    /**
+     * <pre>
+     * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+     * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder() {
+      return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -25204,6 +26668,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(audioUuid_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 3, audioUuid_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getProcessingMetrics());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -25223,6 +26690,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(audioUuid_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(3, audioUuid_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getProcessingMetrics());
       }
       return size;
     }
@@ -25255,6 +26726,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               other.getTime())) return false;
       if (!getAudioUuid()
           .equals(other.getAudioUuid())) return false;
+      if (hasProcessingMetrics() != other.hasProcessingMetrics()) return false;
+      if (hasProcessingMetrics()) {
+        if (!getProcessingMetrics()
+            .equals(other.getProcessingMetrics())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25275,6 +26751,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           getTime());
       hash = (37 * hash) + AUDIO_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getAudioUuid().hashCode();
+      if (hasProcessingMetrics()) {
+        hash = (37 * hash) + PROCESSING_METRICS_FIELD_NUMBER;
+        hash = (53 * hash) + getProcessingMetrics().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -25398,13 +26878,20 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
       // Construct using ondewo.s2t.SpeechToText.TranscribeFileResponse.newBuilder()
       private Builder() {
-
+        maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
-
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage
+                .alwaysUseFieldBuilders) {
+          internalGetTranscriptionsFieldBuilder();
+          internalGetProcessingMetricsFieldBuilder();
+        }
       }
       @java.lang.Override
       public Builder clear() {
@@ -25419,6 +26906,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         bitField0_ = (bitField0_ & ~0x00000001);
         time_ = 0F;
         audioUuid_ = "";
+        processingMetrics_ = null;
+        if (processingMetricsBuilder_ != null) {
+          processingMetricsBuilder_.dispose();
+          processingMetricsBuilder_ = null;
+        }
         return this;
       }
 
@@ -25471,6 +26963,14 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.audioUuid_ = audioUuid_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.processingMetrics_ = processingMetricsBuilder_ == null
+              ? processingMetrics_
+              : processingMetricsBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -25518,6 +27018,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           audioUuid_ = other.audioUuid_;
           bitField0_ |= 0x00000004;
           onChanged();
+        }
+        if (other.hasProcessingMetrics()) {
+          mergeProcessingMetrics(other.getProcessingMetrics());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -25568,6 +27071,13 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetProcessingMetricsFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26033,6 +27543,172 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
+      private ondewo.s2t.SpeechToText.ProcessingMetrics processingMetrics_;
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder> processingMetricsBuilder_;
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       * @return Whether the processingMetrics field is set.
+       */
+      public boolean hasProcessingMetrics() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       * @return The processingMetrics.
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetrics getProcessingMetrics() {
+        if (processingMetricsBuilder_ == null) {
+          return processingMetrics_ == null ? ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+        } else {
+          return processingMetricsBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public Builder setProcessingMetrics(ondewo.s2t.SpeechToText.ProcessingMetrics value) {
+        if (processingMetricsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          processingMetrics_ = value;
+        } else {
+          processingMetricsBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public Builder setProcessingMetrics(
+          ondewo.s2t.SpeechToText.ProcessingMetrics.Builder builderForValue) {
+        if (processingMetricsBuilder_ == null) {
+          processingMetrics_ = builderForValue.build();
+        } else {
+          processingMetricsBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public Builder mergeProcessingMetrics(ondewo.s2t.SpeechToText.ProcessingMetrics value) {
+        if (processingMetricsBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            processingMetrics_ != null &&
+            processingMetrics_ != ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance()) {
+            getProcessingMetricsBuilder().mergeFrom(value);
+          } else {
+            processingMetrics_ = value;
+          }
+        } else {
+          processingMetricsBuilder_.mergeFrom(value);
+        }
+        if (processingMetrics_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public Builder clearProcessingMetrics() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        processingMetrics_ = null;
+        if (processingMetricsBuilder_ != null) {
+          processingMetricsBuilder_.dispose();
+          processingMetricsBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetrics.Builder getProcessingMetricsBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetProcessingMetricsFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder getProcessingMetricsOrBuilder() {
+        if (processingMetricsBuilder_ != null) {
+          return processingMetricsBuilder_.getMessageOrBuilder();
+        } else {
+          return processingMetrics_ == null ?
+              ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance() : processingMetrics_;
+        }
+      }
+      /**
+       * <pre>
+       * What the server's processing steps measured and decided for this file: every step of the request. Sent only
+       * when the request set &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;; unset otherwise.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.ProcessingMetrics processing_metrics = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder> 
+          internalGetProcessingMetricsFieldBuilder() {
+        if (processingMetricsBuilder_ == null) {
+          processingMetricsBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              ondewo.s2t.SpeechToText.ProcessingMetrics, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder, ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder>(
+                  getProcessingMetrics(),
+                  getParentForChildren(),
+                  isClean());
+          processingMetrics_ = null;
+        }
+        return processingMetricsBuilder_;
+      }
+
       // @@protoc_insertion_point(builder_scope:ondewo.s2t.TranscribeFileResponse)
     }
 
@@ -26079,6 +27755,3117 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
     @java.lang.Override
     public ondewo.s2t.SpeechToText.TranscribeFileResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ProcessingMetricsOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ondewo.s2t.ProcessingMetrics)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    java.util.List<ondewo.s2t.SpeechToText.ProcessingStep> 
+        getStepsList();
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    ondewo.s2t.SpeechToText.ProcessingStep getSteps(int index);
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    int getStepsCount();
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    java.util.List<? extends ondewo.s2t.SpeechToText.ProcessingStepOrBuilder> 
+        getStepsOrBuilderList();
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    ondewo.s2t.SpeechToText.ProcessingStepOrBuilder getStepsOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     * Steps recorded but not sent, because the steps of one utterance exceeded the server's cap (the oldest ones are
+     * dropped first, e.g. voice activity searches of a long silence). 0 normally.
+     * </pre>
+     *
+     * <code>int32 dropped_steps = 2;</code>
+     * @return The droppedSteps.
+     */
+    int getDroppedSteps();
+
+    /**
+     * <pre>
+     * Seconds of audio the server had received when it built this response (TranscribeFile: the file's duration).
+     * </pre>
+     *
+     * <code>double audio_received_seconds = 3;</code>
+     * @return The audioReceivedSeconds.
+     */
+    double getAudioReceivedSeconds();
+
+    /**
+     * <pre>
+     * Seconds since the request started (the stream's first request, or the file request) when the server built
+     * this response. For a client that streams in real time, &lt;code&gt;elapsed_seconds - audio_received_seconds&lt;/code&gt; is
+     * how far the server lags behind the audio.
+     * </pre>
+     *
+     * <code>double elapsed_seconds = 4;</code>
+     * @return The elapsedSeconds.
+     */
+    double getElapsedSeconds();
+  }
+  /**
+   * <pre>
+   * ProcessingMetrics are the measurements and decisions of the server's processing steps for one response (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;, &lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;), requested with &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;. Each step is one call of one component, in the order the server ran them. The server collects them with timers only, at no extra model call.
+   * </pre>
+   *
+   * Protobuf type {@code ondewo.s2t.ProcessingMetrics}
+   */
+  public static final class ProcessingMetrics extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:ondewo.s2t.ProcessingMetrics)
+      ProcessingMetricsOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 35,
+        /* patch= */ 1,
+        /* suffix= */ "",
+        "ProcessingMetrics");
+    }
+    // Use ProcessingMetrics.newBuilder() to construct.
+    private ProcessingMetrics(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private ProcessingMetrics() {
+      steps_ = java.util.Collections.emptyList();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              ondewo.s2t.SpeechToText.ProcessingMetrics.class, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder.class);
+    }
+
+    public static final int STEPS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<ondewo.s2t.SpeechToText.ProcessingStep> steps_;
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<ondewo.s2t.SpeechToText.ProcessingStep> getStepsList() {
+      return steps_;
+    }
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends ondewo.s2t.SpeechToText.ProcessingStepOrBuilder> 
+        getStepsOrBuilderList() {
+      return steps_;
+    }
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    @java.lang.Override
+    public int getStepsCount() {
+      return steps_.size();
+    }
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingStep getSteps(int index) {
+      return steps_.get(index);
+    }
+    /**
+     * <pre>
+     * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+     * </pre>
+     *
+     * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingStepOrBuilder getStepsOrBuilder(
+        int index) {
+      return steps_.get(index);
+    }
+
+    public static final int DROPPED_STEPS_FIELD_NUMBER = 2;
+    private int droppedSteps_ = 0;
+    /**
+     * <pre>
+     * Steps recorded but not sent, because the steps of one utterance exceeded the server's cap (the oldest ones are
+     * dropped first, e.g. voice activity searches of a long silence). 0 normally.
+     * </pre>
+     *
+     * <code>int32 dropped_steps = 2;</code>
+     * @return The droppedSteps.
+     */
+    @java.lang.Override
+    public int getDroppedSteps() {
+      return droppedSteps_;
+    }
+
+    public static final int AUDIO_RECEIVED_SECONDS_FIELD_NUMBER = 3;
+    private double audioReceivedSeconds_ = 0D;
+    /**
+     * <pre>
+     * Seconds of audio the server had received when it built this response (TranscribeFile: the file's duration).
+     * </pre>
+     *
+     * <code>double audio_received_seconds = 3;</code>
+     * @return The audioReceivedSeconds.
+     */
+    @java.lang.Override
+    public double getAudioReceivedSeconds() {
+      return audioReceivedSeconds_;
+    }
+
+    public static final int ELAPSED_SECONDS_FIELD_NUMBER = 4;
+    private double elapsedSeconds_ = 0D;
+    /**
+     * <pre>
+     * Seconds since the request started (the stream's first request, or the file request) when the server built
+     * this response. For a client that streams in real time, &lt;code&gt;elapsed_seconds - audio_received_seconds&lt;/code&gt; is
+     * how far the server lags behind the audio.
+     * </pre>
+     *
+     * <code>double elapsed_seconds = 4;</code>
+     * @return The elapsedSeconds.
+     */
+    @java.lang.Override
+    public double getElapsedSeconds() {
+      return elapsedSeconds_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < steps_.size(); i++) {
+        output.writeMessage(1, steps_.get(i));
+      }
+      if (droppedSteps_ != 0) {
+        output.writeInt32(2, droppedSteps_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(audioReceivedSeconds_) != 0) {
+        output.writeDouble(3, audioReceivedSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(elapsedSeconds_) != 0) {
+        output.writeDouble(4, elapsedSeconds_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+
+          {
+            final int count = steps_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(steps_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (droppedSteps_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, droppedSteps_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(audioReceivedSeconds_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, audioReceivedSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(elapsedSeconds_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, elapsedSeconds_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof ondewo.s2t.SpeechToText.ProcessingMetrics)) {
+        return super.equals(obj);
+      }
+      ondewo.s2t.SpeechToText.ProcessingMetrics other = (ondewo.s2t.SpeechToText.ProcessingMetrics) obj;
+
+      if (!getStepsList()
+          .equals(other.getStepsList())) return false;
+      if (getDroppedSteps()
+          != other.getDroppedSteps()) return false;
+      if (java.lang.Double.doubleToLongBits(getAudioReceivedSeconds())
+          != java.lang.Double.doubleToLongBits(
+              other.getAudioReceivedSeconds())) return false;
+      if (java.lang.Double.doubleToLongBits(getElapsedSeconds())
+          != java.lang.Double.doubleToLongBits(
+              other.getElapsedSeconds())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getStepsCount() > 0) {
+        hash = (37 * hash) + STEPS_FIELD_NUMBER;
+        hash = (53 * hash) + getStepsList().hashCode();
+      }
+      hash = (37 * hash) + DROPPED_STEPS_FIELD_NUMBER;
+      hash = (53 * hash) + getDroppedSteps();
+      hash = (37 * hash) + AUDIO_RECEIVED_SECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getAudioReceivedSeconds()));
+      hash = (37 * hash) + ELAPSED_SECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getElapsedSeconds()));
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(ondewo.s2t.SpeechToText.ProcessingMetrics prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * ProcessingMetrics are the measurements and decisions of the server's processing steps for one response (&lt;code&gt;TranscribeStreamResponse.processing_metrics&lt;/code&gt;, &lt;code&gt;TranscribeFileResponse.processing_metrics&lt;/code&gt;), requested with &lt;code&gt;TranscriptionReturnOptions.return_processing_metrics&lt;/code&gt;. Each step is one call of one component, in the order the server ran them. The server collects them with timers only, at no extra model call.
+     * </pre>
+     *
+     * Protobuf type {@code ondewo.s2t.ProcessingMetrics}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ondewo.s2t.ProcessingMetrics)
+        ondewo.s2t.SpeechToText.ProcessingMetricsOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                ondewo.s2t.SpeechToText.ProcessingMetrics.class, ondewo.s2t.SpeechToText.ProcessingMetrics.Builder.class);
+      }
+
+      // Construct using ondewo.s2t.SpeechToText.ProcessingMetrics.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (stepsBuilder_ == null) {
+          steps_ = java.util.Collections.emptyList();
+        } else {
+          steps_ = null;
+          stepsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        droppedSteps_ = 0;
+        audioReceivedSeconds_ = 0D;
+        elapsedSeconds_ = 0D;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingMetrics_descriptor;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingMetrics getDefaultInstanceForType() {
+        return ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingMetrics build() {
+        ondewo.s2t.SpeechToText.ProcessingMetrics result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingMetrics buildPartial() {
+        ondewo.s2t.SpeechToText.ProcessingMetrics result = new ondewo.s2t.SpeechToText.ProcessingMetrics(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(ondewo.s2t.SpeechToText.ProcessingMetrics result) {
+        if (stepsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            steps_ = java.util.Collections.unmodifiableList(steps_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.steps_ = steps_;
+        } else {
+          result.steps_ = stepsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(ondewo.s2t.SpeechToText.ProcessingMetrics result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.droppedSteps_ = droppedSteps_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.audioReceivedSeconds_ = audioReceivedSeconds_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.elapsedSeconds_ = elapsedSeconds_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof ondewo.s2t.SpeechToText.ProcessingMetrics) {
+          return mergeFrom((ondewo.s2t.SpeechToText.ProcessingMetrics)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(ondewo.s2t.SpeechToText.ProcessingMetrics other) {
+        if (other == ondewo.s2t.SpeechToText.ProcessingMetrics.getDefaultInstance()) return this;
+        if (stepsBuilder_ == null) {
+          if (!other.steps_.isEmpty()) {
+            if (steps_.isEmpty()) {
+              steps_ = other.steps_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureStepsIsMutable();
+              steps_.addAll(other.steps_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.steps_.isEmpty()) {
+            if (stepsBuilder_.isEmpty()) {
+              stepsBuilder_.dispose();
+              stepsBuilder_ = null;
+              steps_ = other.steps_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              stepsBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetStepsFieldBuilder() : null;
+            } else {
+              stepsBuilder_.addAllMessages(other.steps_);
+            }
+          }
+        }
+        if (other.getDroppedSteps() != 0) {
+          setDroppedSteps(other.getDroppedSteps());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getAudioReceivedSeconds()) != 0) {
+          setAudioReceivedSeconds(other.getAudioReceivedSeconds());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getElapsedSeconds()) != 0) {
+          setElapsedSeconds(other.getElapsedSeconds());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                ondewo.s2t.SpeechToText.ProcessingStep m =
+                    input.readMessage(
+                        ondewo.s2t.SpeechToText.ProcessingStep.parser(),
+                        extensionRegistry);
+                if (stepsBuilder_ == null) {
+                  ensureStepsIsMutable();
+                  steps_.add(m);
+                } else {
+                  stepsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 16: {
+                droppedSteps_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 25: {
+                audioReceivedSeconds_ = input.readDouble();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 25
+              case 33: {
+                elapsedSeconds_ = input.readDouble();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 33
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<ondewo.s2t.SpeechToText.ProcessingStep> steps_ =
+        java.util.Collections.emptyList();
+      private void ensureStepsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          steps_ = new java.util.ArrayList<ondewo.s2t.SpeechToText.ProcessingStep>(steps_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingStep, ondewo.s2t.SpeechToText.ProcessingStep.Builder, ondewo.s2t.SpeechToText.ProcessingStepOrBuilder> stepsBuilder_;
+
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public java.util.List<ondewo.s2t.SpeechToText.ProcessingStep> getStepsList() {
+        if (stepsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(steps_);
+        } else {
+          return stepsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public int getStepsCount() {
+        if (stepsBuilder_ == null) {
+          return steps_.size();
+        } else {
+          return stepsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingStep getSteps(int index) {
+        if (stepsBuilder_ == null) {
+          return steps_.get(index);
+        } else {
+          return stepsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder setSteps(
+          int index, ondewo.s2t.SpeechToText.ProcessingStep value) {
+        if (stepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureStepsIsMutable();
+          steps_.set(index, value);
+          onChanged();
+        } else {
+          stepsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder setSteps(
+          int index, ondewo.s2t.SpeechToText.ProcessingStep.Builder builderForValue) {
+        if (stepsBuilder_ == null) {
+          ensureStepsIsMutable();
+          steps_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          stepsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder addSteps(ondewo.s2t.SpeechToText.ProcessingStep value) {
+        if (stepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureStepsIsMutable();
+          steps_.add(value);
+          onChanged();
+        } else {
+          stepsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder addSteps(
+          int index, ondewo.s2t.SpeechToText.ProcessingStep value) {
+        if (stepsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureStepsIsMutable();
+          steps_.add(index, value);
+          onChanged();
+        } else {
+          stepsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder addSteps(
+          ondewo.s2t.SpeechToText.ProcessingStep.Builder builderForValue) {
+        if (stepsBuilder_ == null) {
+          ensureStepsIsMutable();
+          steps_.add(builderForValue.build());
+          onChanged();
+        } else {
+          stepsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder addSteps(
+          int index, ondewo.s2t.SpeechToText.ProcessingStep.Builder builderForValue) {
+        if (stepsBuilder_ == null) {
+          ensureStepsIsMutable();
+          steps_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          stepsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder addAllSteps(
+          java.lang.Iterable<? extends ondewo.s2t.SpeechToText.ProcessingStep> values) {
+        if (stepsBuilder_ == null) {
+          ensureStepsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, steps_);
+          onChanged();
+        } else {
+          stepsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder clearSteps() {
+        if (stepsBuilder_ == null) {
+          steps_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          stepsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public Builder removeSteps(int index) {
+        if (stepsBuilder_ == null) {
+          ensureStepsIsMutable();
+          steps_.remove(index);
+          onChanged();
+        } else {
+          stepsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingStep.Builder getStepsBuilder(
+          int index) {
+        return internalGetStepsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingStepOrBuilder getStepsOrBuilder(
+          int index) {
+        if (stepsBuilder_ == null) {
+          return steps_.get(index);  } else {
+          return stepsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public java.util.List<? extends ondewo.s2t.SpeechToText.ProcessingStepOrBuilder> 
+           getStepsOrBuilderList() {
+        if (stepsBuilder_ != null) {
+          return stepsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(steps_);
+        }
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingStep.Builder addStepsBuilder() {
+        return internalGetStepsFieldBuilder().addBuilder(
+            ondewo.s2t.SpeechToText.ProcessingStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public ondewo.s2t.SpeechToText.ProcessingStep.Builder addStepsBuilder(
+          int index) {
+        return internalGetStepsFieldBuilder().addBuilder(
+            index, ondewo.s2t.SpeechToText.ProcessingStep.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * The steps, in the order they started. Which steps a response carries: see the field that holds this message.
+       * </pre>
+       *
+       * <code>repeated .ondewo.s2t.ProcessingStep steps = 1;</code>
+       */
+      public java.util.List<ondewo.s2t.SpeechToText.ProcessingStep.Builder> 
+           getStepsBuilderList() {
+        return internalGetStepsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          ondewo.s2t.SpeechToText.ProcessingStep, ondewo.s2t.SpeechToText.ProcessingStep.Builder, ondewo.s2t.SpeechToText.ProcessingStepOrBuilder> 
+          internalGetStepsFieldBuilder() {
+        if (stepsBuilder_ == null) {
+          stepsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              ondewo.s2t.SpeechToText.ProcessingStep, ondewo.s2t.SpeechToText.ProcessingStep.Builder, ondewo.s2t.SpeechToText.ProcessingStepOrBuilder>(
+                  steps_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          steps_ = null;
+        }
+        return stepsBuilder_;
+      }
+
+      private int droppedSteps_ ;
+      /**
+       * <pre>
+       * Steps recorded but not sent, because the steps of one utterance exceeded the server's cap (the oldest ones are
+       * dropped first, e.g. voice activity searches of a long silence). 0 normally.
+       * </pre>
+       *
+       * <code>int32 dropped_steps = 2;</code>
+       * @return The droppedSteps.
+       */
+      @java.lang.Override
+      public int getDroppedSteps() {
+        return droppedSteps_;
+      }
+      /**
+       * <pre>
+       * Steps recorded but not sent, because the steps of one utterance exceeded the server's cap (the oldest ones are
+       * dropped first, e.g. voice activity searches of a long silence). 0 normally.
+       * </pre>
+       *
+       * <code>int32 dropped_steps = 2;</code>
+       * @param value The droppedSteps to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDroppedSteps(int value) {
+
+        droppedSteps_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Steps recorded but not sent, because the steps of one utterance exceeded the server's cap (the oldest ones are
+       * dropped first, e.g. voice activity searches of a long silence). 0 normally.
+       * </pre>
+       *
+       * <code>int32 dropped_steps = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDroppedSteps() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        droppedSteps_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double audioReceivedSeconds_ ;
+      /**
+       * <pre>
+       * Seconds of audio the server had received when it built this response (TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double audio_received_seconds = 3;</code>
+       * @return The audioReceivedSeconds.
+       */
+      @java.lang.Override
+      public double getAudioReceivedSeconds() {
+        return audioReceivedSeconds_;
+      }
+      /**
+       * <pre>
+       * Seconds of audio the server had received when it built this response (TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double audio_received_seconds = 3;</code>
+       * @param value The audioReceivedSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAudioReceivedSeconds(double value) {
+
+        audioReceivedSeconds_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Seconds of audio the server had received when it built this response (TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double audio_received_seconds = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAudioReceivedSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        audioReceivedSeconds_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double elapsedSeconds_ ;
+      /**
+       * <pre>
+       * Seconds since the request started (the stream's first request, or the file request) when the server built
+       * this response. For a client that streams in real time, &lt;code&gt;elapsed_seconds - audio_received_seconds&lt;/code&gt; is
+       * how far the server lags behind the audio.
+       * </pre>
+       *
+       * <code>double elapsed_seconds = 4;</code>
+       * @return The elapsedSeconds.
+       */
+      @java.lang.Override
+      public double getElapsedSeconds() {
+        return elapsedSeconds_;
+      }
+      /**
+       * <pre>
+       * Seconds since the request started (the stream's first request, or the file request) when the server built
+       * this response. For a client that streams in real time, &lt;code&gt;elapsed_seconds - audio_received_seconds&lt;/code&gt; is
+       * how far the server lags behind the audio.
+       * </pre>
+       *
+       * <code>double elapsed_seconds = 4;</code>
+       * @param value The elapsedSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElapsedSeconds(double value) {
+
+        elapsedSeconds_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Seconds since the request started (the stream's first request, or the file request) when the server built
+       * this response. For a client that streams in real time, &lt;code&gt;elapsed_seconds - audio_received_seconds&lt;/code&gt; is
+       * how far the server lags behind the audio.
+       * </pre>
+       *
+       * <code>double elapsed_seconds = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElapsedSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        elapsedSeconds_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:ondewo.s2t.ProcessingMetrics)
+    }
+
+    // @@protoc_insertion_point(class_scope:ondewo.s2t.ProcessingMetrics)
+    private static final ondewo.s2t.SpeechToText.ProcessingMetrics DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new ondewo.s2t.SpeechToText.ProcessingMetrics();
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingMetrics getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ProcessingMetrics>
+        PARSER = new com.google.protobuf.AbstractParser<ProcessingMetrics>() {
+      @java.lang.Override
+      public ProcessingMetrics parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ProcessingMetrics> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ProcessingMetrics> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingMetrics getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ProcessingStepOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ondewo.s2t.ProcessingStep)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+     * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+     * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string component = 1;</code>
+     * @return The component.
+     */
+    java.lang.String getComponent();
+    /**
+     * <pre>
+     * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+     * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+     * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string component = 1;</code>
+     * @return The bytes for component.
+     */
+    com.google.protobuf.ByteString
+        getComponentBytes();
+
+    /**
+     * <pre>
+     * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+     * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string step = 2;</code>
+     * @return The step.
+     */
+    java.lang.String getStep();
+    /**
+     * <pre>
+     * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+     * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string step = 2;</code>
+     * @return The bytes for step.
+     */
+    com.google.protobuf.ByteString
+        getStepBytes();
+
+    /**
+     * <pre>
+     * Seconds of audio of the stream the server had processed when the step ran (the end of the newest processed
+     * chunk; TranscribeFile: the file's duration).
+     * </pre>
+     *
+     * <code>double stream_time_seconds = 3;</code>
+     * @return The streamTimeSeconds.
+     */
+    double getStreamTimeSeconds();
+
+    /**
+     * <pre>
+     * When the step started, in seconds since the request started.
+     * </pre>
+     *
+     * <code>double start_seconds = 4;</code>
+     * @return The startSeconds.
+     */
+    double getStartSeconds();
+
+    /**
+     * <pre>
+     * How long the step took, in milliseconds (wall clock, including waiting for a remote model).
+     * </pre>
+     *
+     * <code>double duration_ms = 5;</code>
+     * @return The durationMs.
+     */
+    double getDurationMs();
+
+    /**
+     * <pre>
+     * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+     * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double score = 6;</code>
+     * @return Whether the score field is set.
+     */
+    boolean hasScore();
+    /**
+     * <pre>
+     * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+     * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double score = 6;</code>
+     * @return The score.
+     */
+    double getScore();
+
+    /**
+     * <pre>
+     * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double threshold = 7;</code>
+     * @return Whether the threshold field is set.
+     */
+    boolean hasThreshold();
+    /**
+     * <pre>
+     * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double threshold = 7;</code>
+     * @return The threshold.
+     */
+    double getThreshold();
+
+    /**
+     * <pre>
+     * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+     * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+     * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+     * (post-processing). Empty for a step that only measures.
+     * </pre>
+     *
+     * <code>string decision = 8;</code>
+     * @return The decision.
+     */
+    java.lang.String getDecision();
+    /**
+     * <pre>
+     * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+     * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+     * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+     * (post-processing). Empty for a step that only measures.
+     * </pre>
+     *
+     * <code>string decision = 8;</code>
+     * @return The bytes for decision.
+     */
+    com.google.protobuf.ByteString
+        getDecisionBytes();
+
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    int getDetailsCount();
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    boolean containsDetails(
+        java.lang.String key);
+    /**
+     * Use {@link #getDetailsMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.String, java.lang.String>
+    getDetails();
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    java.util.Map<java.lang.String, java.lang.String>
+    getDetailsMap();
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    /* nullable */
+java.lang.String getDetailsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue);
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    java.lang.String getDetailsOrThrow(
+        java.lang.String key);
+  }
+  /**
+   * <pre>
+   * ProcessingStep is one call of one processing component of the server: what it took, what it scored and what it decided. The component and step names and the decision values are listed in the ondewo-s2t documentation (&lt;code&gt;docs/PROCESSING_METRICS.md&lt;/code&gt;); a newer server may add names, so a client must accept unknown ones.
+   * </pre>
+   *
+   * Protobuf type {@code ondewo.s2t.ProcessingStep}
+   */
+  public static final class ProcessingStep extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:ondewo.s2t.ProcessingStep)
+      ProcessingStepOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 35,
+        /* patch= */ 1,
+        /* suffix= */ "",
+        "ProcessingStep");
+    }
+    // Use ProcessingStep.newBuilder() to construct.
+    private ProcessingStep(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private ProcessingStep() {
+      component_ = "";
+      step_ = "";
+      decision_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_descriptor;
+    }
+
+    @SuppressWarnings({"rawtypes"})
+    @java.lang.Override
+    protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
+        int number) {
+      switch (number) {
+        case 9:
+          return internalGetDetails();
+        default:
+          throw new RuntimeException(
+              "Invalid map field number: " + number);
+      }
+    }
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              ondewo.s2t.SpeechToText.ProcessingStep.class, ondewo.s2t.SpeechToText.ProcessingStep.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int COMPONENT_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object component_ = "";
+    /**
+     * <pre>
+     * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+     * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+     * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string component = 1;</code>
+     * @return The component.
+     */
+    @java.lang.Override
+    public java.lang.String getComponent() {
+      java.lang.Object ref = component_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        component_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+     * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+     * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string component = 1;</code>
+     * @return The bytes for component.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getComponentBytes() {
+      java.lang.Object ref = component_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        component_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STEP_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object step_ = "";
+    /**
+     * <pre>
+     * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+     * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string step = 2;</code>
+     * @return The step.
+     */
+    @java.lang.Override
+    public java.lang.String getStep() {
+      java.lang.Object ref = step_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        step_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+     * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>string step = 2;</code>
+     * @return The bytes for step.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStepBytes() {
+      java.lang.Object ref = step_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        step_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STREAM_TIME_SECONDS_FIELD_NUMBER = 3;
+    private double streamTimeSeconds_ = 0D;
+    /**
+     * <pre>
+     * Seconds of audio of the stream the server had processed when the step ran (the end of the newest processed
+     * chunk; TranscribeFile: the file's duration).
+     * </pre>
+     *
+     * <code>double stream_time_seconds = 3;</code>
+     * @return The streamTimeSeconds.
+     */
+    @java.lang.Override
+    public double getStreamTimeSeconds() {
+      return streamTimeSeconds_;
+    }
+
+    public static final int START_SECONDS_FIELD_NUMBER = 4;
+    private double startSeconds_ = 0D;
+    /**
+     * <pre>
+     * When the step started, in seconds since the request started.
+     * </pre>
+     *
+     * <code>double start_seconds = 4;</code>
+     * @return The startSeconds.
+     */
+    @java.lang.Override
+    public double getStartSeconds() {
+      return startSeconds_;
+    }
+
+    public static final int DURATION_MS_FIELD_NUMBER = 5;
+    private double durationMs_ = 0D;
+    /**
+     * <pre>
+     * How long the step took, in milliseconds (wall clock, including waiting for a remote model).
+     * </pre>
+     *
+     * <code>double duration_ms = 5;</code>
+     * @return The durationMs.
+     */
+    @java.lang.Override
+    public double getDurationMs() {
+      return durationMs_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 6;
+    private double score_ = 0D;
+    /**
+     * <pre>
+     * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+     * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double score = 6;</code>
+     * @return Whether the score field is set.
+     */
+    @java.lang.Override
+    public boolean hasScore() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+     * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double score = 6;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public double getScore() {
+      return score_;
+    }
+
+    public static final int THRESHOLD_FIELD_NUMBER = 7;
+    private double threshold_ = 0D;
+    /**
+     * <pre>
+     * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double threshold = 7;</code>
+     * @return Whether the threshold field is set.
+     */
+    @java.lang.Override
+    public boolean hasThreshold() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+     * </pre>
+     *
+     * <code>optional double threshold = 7;</code>
+     * @return The threshold.
+     */
+    @java.lang.Override
+    public double getThreshold() {
+      return threshold_;
+    }
+
+    public static final int DECISION_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object decision_ = "";
+    /**
+     * <pre>
+     * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+     * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+     * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+     * (post-processing). Empty for a step that only measures.
+     * </pre>
+     *
+     * <code>string decision = 8;</code>
+     * @return The decision.
+     */
+    @java.lang.Override
+    public java.lang.String getDecision() {
+      java.lang.Object ref = decision_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        decision_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+     * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+     * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+     * (post-processing). Empty for a step that only measures.
+     * </pre>
+     *
+     * <code>string decision = 8;</code>
+     * @return The bytes for decision.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDecisionBytes() {
+      java.lang.Object ref = decision_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        decision_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DETAILS_FIELD_NUMBER = 9;
+    private static final class DetailsDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.String, java.lang.String> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.String, java.lang.String>newDefaultInstance(
+                  ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "",
+                  com.google.protobuf.WireFormat.FieldType.STRING,
+                  "");
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.String, java.lang.String> details_;
+    private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+    internalGetDetails() {
+      if (details_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            DetailsDefaultEntryHolder.defaultEntry);
+      }
+      return details_;
+    }
+    public int getDetailsCount() {
+      return internalGetDetails().getMap().size();
+    }
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    @java.lang.Override
+    public boolean containsDetails(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      return internalGetDetails().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getDetailsMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.String, java.lang.String> getDetails() {
+      return getDetailsMap();
+    }
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.String, java.lang.String> getDetailsMap() {
+      return internalGetDetails().getMap();
+    }
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+java.lang.String getDetailsOrDefault(
+        java.lang.String key,
+        /* nullable */
+java.lang.String defaultValue) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetDetails().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <pre>
+     * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+     * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+     * </pre>
+     *
+     * <code>map&lt;string, string&gt; details = 9;</code>
+     */
+    @java.lang.Override
+    public java.lang.String getDetailsOrThrow(
+        java.lang.String key) {
+      if (key == null) { throw new NullPointerException("map key"); }
+      java.util.Map<java.lang.String, java.lang.String> map =
+          internalGetDetails().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(component_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, component_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(step_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, step_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(streamTimeSeconds_) != 0) {
+        output.writeDouble(3, streamTimeSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(startSeconds_) != 0) {
+        output.writeDouble(4, startSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(durationMs_) != 0) {
+        output.writeDouble(5, durationMs_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeDouble(6, score_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeDouble(7, threshold_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(decision_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, decision_);
+      }
+      com.google.protobuf.GeneratedMessage
+        .serializeStringMapTo(
+          output,
+          internalGetDetails(),
+          DetailsDefaultEntryHolder.defaultEntry,
+          9);
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(component_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, component_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(step_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, step_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(streamTimeSeconds_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(3, streamTimeSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(startSeconds_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(4, startSeconds_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(durationMs_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(5, durationMs_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(6, score_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(7, threshold_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(decision_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, decision_);
+      }
+      for (java.util.Map.Entry<java.lang.String, java.lang.String> entry
+           : internalGetDetails().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+        details__ = DetailsDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(9, details__);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof ondewo.s2t.SpeechToText.ProcessingStep)) {
+        return super.equals(obj);
+      }
+      ondewo.s2t.SpeechToText.ProcessingStep other = (ondewo.s2t.SpeechToText.ProcessingStep) obj;
+
+      if (!getComponent()
+          .equals(other.getComponent())) return false;
+      if (!getStep()
+          .equals(other.getStep())) return false;
+      if (java.lang.Double.doubleToLongBits(getStreamTimeSeconds())
+          != java.lang.Double.doubleToLongBits(
+              other.getStreamTimeSeconds())) return false;
+      if (java.lang.Double.doubleToLongBits(getStartSeconds())
+          != java.lang.Double.doubleToLongBits(
+              other.getStartSeconds())) return false;
+      if (java.lang.Double.doubleToLongBits(getDurationMs())
+          != java.lang.Double.doubleToLongBits(
+              other.getDurationMs())) return false;
+      if (hasScore() != other.hasScore()) return false;
+      if (hasScore()) {
+        if (java.lang.Double.doubleToLongBits(getScore())
+            != java.lang.Double.doubleToLongBits(
+                other.getScore())) return false;
+      }
+      if (hasThreshold() != other.hasThreshold()) return false;
+      if (hasThreshold()) {
+        if (java.lang.Double.doubleToLongBits(getThreshold())
+            != java.lang.Double.doubleToLongBits(
+                other.getThreshold())) return false;
+      }
+      if (!getDecision()
+          .equals(other.getDecision())) return false;
+      if (!internalGetDetails().equals(
+          other.internalGetDetails())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + COMPONENT_FIELD_NUMBER;
+      hash = (53 * hash) + getComponent().hashCode();
+      hash = (37 * hash) + STEP_FIELD_NUMBER;
+      hash = (53 * hash) + getStep().hashCode();
+      hash = (37 * hash) + STREAM_TIME_SECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getStreamTimeSeconds()));
+      hash = (37 * hash) + START_SECONDS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getStartSeconds()));
+      hash = (37 * hash) + DURATION_MS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getDurationMs()));
+      if (hasScore()) {
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getScore()));
+      }
+      if (hasThreshold()) {
+        hash = (37 * hash) + THRESHOLD_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            java.lang.Double.doubleToLongBits(getThreshold()));
+      }
+      hash = (37 * hash) + DECISION_FIELD_NUMBER;
+      hash = (53 * hash) + getDecision().hashCode();
+      if (!internalGetDetails().getMap().isEmpty()) {
+        hash = (37 * hash) + DETAILS_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetDetails().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.ProcessingStep parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(ondewo.s2t.SpeechToText.ProcessingStep prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * ProcessingStep is one call of one processing component of the server: what it took, what it scored and what it decided. The component and step names and the decision values are listed in the ondewo-s2t documentation (&lt;code&gt;docs/PROCESSING_METRICS.md&lt;/code&gt;); a newer server may add names, so a client must accept unknown ones.
+     * </pre>
+     *
+     * Protobuf type {@code ondewo.s2t.ProcessingStep}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ondewo.s2t.ProcessingStep)
+        ondewo.s2t.SpeechToText.ProcessingStepOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_descriptor;
+      }
+
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
+          int number) {
+        switch (number) {
+          case 9:
+            return internalGetDetails();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @SuppressWarnings({"rawtypes"})
+      protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
+          int number) {
+        switch (number) {
+          case 9:
+            return internalGetMutableDetails();
+          default:
+            throw new RuntimeException(
+                "Invalid map field number: " + number);
+        }
+      }
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                ondewo.s2t.SpeechToText.ProcessingStep.class, ondewo.s2t.SpeechToText.ProcessingStep.Builder.class);
+      }
+
+      // Construct using ondewo.s2t.SpeechToText.ProcessingStep.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        component_ = "";
+        step_ = "";
+        streamTimeSeconds_ = 0D;
+        startSeconds_ = 0D;
+        durationMs_ = 0D;
+        score_ = 0D;
+        threshold_ = 0D;
+        decision_ = "";
+        internalGetMutableDetails().clear();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_ProcessingStep_descriptor;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingStep getDefaultInstanceForType() {
+        return ondewo.s2t.SpeechToText.ProcessingStep.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingStep build() {
+        ondewo.s2t.SpeechToText.ProcessingStep result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.ProcessingStep buildPartial() {
+        ondewo.s2t.SpeechToText.ProcessingStep result = new ondewo.s2t.SpeechToText.ProcessingStep(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(ondewo.s2t.SpeechToText.ProcessingStep result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.component_ = component_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.step_ = step_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.streamTimeSeconds_ = streamTimeSeconds_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.startSeconds_ = startSeconds_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.durationMs_ = durationMs_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.score_ = score_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.threshold_ = threshold_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.decision_ = decision_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.details_ = internalGetDetails();
+          result.details_.makeImmutable();
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof ondewo.s2t.SpeechToText.ProcessingStep) {
+          return mergeFrom((ondewo.s2t.SpeechToText.ProcessingStep)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(ondewo.s2t.SpeechToText.ProcessingStep other) {
+        if (other == ondewo.s2t.SpeechToText.ProcessingStep.getDefaultInstance()) return this;
+        if (!other.getComponent().isEmpty()) {
+          component_ = other.component_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getStep().isEmpty()) {
+          step_ = other.step_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getStreamTimeSeconds()) != 0) {
+          setStreamTimeSeconds(other.getStreamTimeSeconds());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getStartSeconds()) != 0) {
+          setStartSeconds(other.getStartSeconds());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getDurationMs()) != 0) {
+          setDurationMs(other.getDurationMs());
+        }
+        if (other.hasScore()) {
+          setScore(other.getScore());
+        }
+        if (other.hasThreshold()) {
+          setThreshold(other.getThreshold());
+        }
+        if (!other.getDecision().isEmpty()) {
+          decision_ = other.decision_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        internalGetMutableDetails().mergeFrom(
+            other.internalGetDetails());
+        bitField0_ |= 0x00000100;
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                component_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                step_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 25: {
+                streamTimeSeconds_ = input.readDouble();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 25
+              case 33: {
+                startSeconds_ = input.readDouble();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 33
+              case 41: {
+                durationMs_ = input.readDouble();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 41
+              case 49: {
+                score_ = input.readDouble();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 49
+              case 57: {
+                threshold_ = input.readDouble();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 57
+              case 66: {
+                decision_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                com.google.protobuf.MapEntry<java.lang.String, java.lang.String>
+                details__ = input.readMessage(
+                    DetailsDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableDetails().getMutableMap().put(
+                    details__.getKey(), details__.getValue());
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object component_ = "";
+      /**
+       * <pre>
+       * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+       * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+       * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string component = 1;</code>
+       * @return The component.
+       */
+      public java.lang.String getComponent() {
+        java.lang.Object ref = component_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          component_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+       * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+       * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string component = 1;</code>
+       * @return The bytes for component.
+       */
+      public com.google.protobuf.ByteString
+          getComponentBytes() {
+        java.lang.Object ref = component_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          component_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+       * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+       * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string component = 1;</code>
+       * @param value The component to set.
+       * @return This builder for chaining.
+       */
+      public Builder setComponent(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        component_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+       * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+       * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string component = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearComponent() {
+        component_ = getDefaultInstance().getComponent();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The component, e.g. &lt;code&gt;preprocessing&lt;/code&gt;, &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;acoustic_model&lt;/code&gt;,
+       * &lt;code&gt;word_timing&lt;/code&gt;, &lt;code&gt;turn_detection&lt;/code&gt;, &lt;code&gt;target_speaker_detection&lt;/code&gt;,
+       * &lt;code&gt;postprocessing&lt;/code&gt;, &lt;code&gt;utterance&lt;/code&gt;, &lt;code&gt;response&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string component = 1;</code>
+       * @param value The bytes for component to set.
+       * @return This builder for chaining.
+       */
+      public Builder setComponentBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        component_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object step_ = "";
+      /**
+       * <pre>
+       * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+       * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string step = 2;</code>
+       * @return The step.
+       */
+      public java.lang.String getStep() {
+        java.lang.Object ref = step_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          step_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+       * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string step = 2;</code>
+       * @return The bytes for step.
+       */
+      public com.google.protobuf.ByteString
+          getStepBytes() {
+        java.lang.Object ref = step_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          step_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+       * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string step = 2;</code>
+       * @param value The step to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStep(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        step_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+       * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string step = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStep() {
+        step_ = getDefaultInstance().getStep();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The step within the component, e.g. &lt;code&gt;end_search&lt;/code&gt; of &lt;code&gt;vad&lt;/code&gt;, &lt;code&gt;partial&lt;/code&gt; or
+       * &lt;code&gt;final&lt;/code&gt; of &lt;code&gt;acoustic_model&lt;/code&gt;, &lt;code&gt;verdict&lt;/code&gt; of &lt;code&gt;turn_detection&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>string step = 2;</code>
+       * @param value The bytes for step to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStepBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        step_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private double streamTimeSeconds_ ;
+      /**
+       * <pre>
+       * Seconds of audio of the stream the server had processed when the step ran (the end of the newest processed
+       * chunk; TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double stream_time_seconds = 3;</code>
+       * @return The streamTimeSeconds.
+       */
+      @java.lang.Override
+      public double getStreamTimeSeconds() {
+        return streamTimeSeconds_;
+      }
+      /**
+       * <pre>
+       * Seconds of audio of the stream the server had processed when the step ran (the end of the newest processed
+       * chunk; TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double stream_time_seconds = 3;</code>
+       * @param value The streamTimeSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStreamTimeSeconds(double value) {
+
+        streamTimeSeconds_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Seconds of audio of the stream the server had processed when the step ran (the end of the newest processed
+       * chunk; TranscribeFile: the file's duration).
+       * </pre>
+       *
+       * <code>double stream_time_seconds = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStreamTimeSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        streamTimeSeconds_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double startSeconds_ ;
+      /**
+       * <pre>
+       * When the step started, in seconds since the request started.
+       * </pre>
+       *
+       * <code>double start_seconds = 4;</code>
+       * @return The startSeconds.
+       */
+      @java.lang.Override
+      public double getStartSeconds() {
+        return startSeconds_;
+      }
+      /**
+       * <pre>
+       * When the step started, in seconds since the request started.
+       * </pre>
+       *
+       * <code>double start_seconds = 4;</code>
+       * @param value The startSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartSeconds(double value) {
+
+        startSeconds_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * When the step started, in seconds since the request started.
+       * </pre>
+       *
+       * <code>double start_seconds = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartSeconds() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        startSeconds_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double durationMs_ ;
+      /**
+       * <pre>
+       * How long the step took, in milliseconds (wall clock, including waiting for a remote model).
+       * </pre>
+       *
+       * <code>double duration_ms = 5;</code>
+       * @return The durationMs.
+       */
+      @java.lang.Override
+      public double getDurationMs() {
+        return durationMs_;
+      }
+      /**
+       * <pre>
+       * How long the step took, in milliseconds (wall clock, including waiting for a remote model).
+       * </pre>
+       *
+       * <code>double duration_ms = 5;</code>
+       * @param value The durationMs to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDurationMs(double value) {
+
+        durationMs_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * How long the step took, in milliseconds (wall clock, including waiting for a remote model).
+       * </pre>
+       *
+       * <code>double duration_ms = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDurationMs() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        durationMs_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double score_ ;
+      /**
+       * <pre>
+       * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+       * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double score = 6;</code>
+       * @return Whether the score field is set.
+       */
+      @java.lang.Override
+      public boolean hasScore() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+       * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double score = 6;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public double getScore() {
+        return score_;
+      }
+      /**
+       * <pre>
+       * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+       * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double score = 6;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(double value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The component's score where it has one: the end-of-turn probability of a turn detector, the speaker
+       * similarity of target speaker detection, the confidence of an acoustic model that returns one. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double score = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        score_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private double threshold_ ;
+      /**
+       * <pre>
+       * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double threshold = 7;</code>
+       * @return Whether the threshold field is set.
+       */
+      @java.lang.Override
+      public boolean hasThreshold() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double threshold = 7;</code>
+       * @return The threshold.
+       */
+      @java.lang.Override
+      public double getThreshold() {
+        return threshold_;
+      }
+      /**
+       * <pre>
+       * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double threshold = 7;</code>
+       * @param value The threshold to set.
+       * @return This builder for chaining.
+       */
+      public Builder setThreshold(double value) {
+
+        threshold_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * The threshold the score was compared with, where the decision is a threshold on the score. Unset otherwise.
+       * </pre>
+       *
+       * <code>optional double threshold = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearThreshold() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        threshold_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object decision_ = "";
+      /**
+       * <pre>
+       * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+       * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+       * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+       * (post-processing). Empty for a step that only measures.
+       * </pre>
+       *
+       * <code>string decision = 8;</code>
+       * @return The decision.
+       */
+      public java.lang.String getDecision() {
+        java.lang.Object ref = decision_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          decision_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+       * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+       * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+       * (post-processing). Empty for a step that only measures.
+       * </pre>
+       *
+       * <code>string decision = 8;</code>
+       * @return The bytes for decision.
+       */
+      public com.google.protobuf.ByteString
+          getDecisionBytes() {
+        java.lang.Object ref = decision_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          decision_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+       * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+       * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+       * (post-processing). Empty for a step that only measures.
+       * </pre>
+       *
+       * <code>string decision = 8;</code>
+       * @param value The decision to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDecision(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        decision_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+       * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+       * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+       * (post-processing). Empty for a step that only measures.
+       * </pre>
+       *
+       * <code>string decision = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDecision() {
+        decision_ = getDefaultInstance().getDecision();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * What the step decided, e.g. &lt;code&gt;found&lt;/code&gt; / &lt;code&gt;not_found&lt;/code&gt; (voice activity detection),
+       * &lt;code&gt;finished&lt;/code&gt; / &lt;code&gt;not_finished&lt;/code&gt; (turn detection), &lt;code&gt;accepted&lt;/code&gt; /
+       * &lt;code&gt;rejected&lt;/code&gt; (target speaker detection), &lt;code&gt;changed&lt;/code&gt; / &lt;code&gt;unchanged&lt;/code&gt;
+       * (post-processing). Empty for a step that only measures.
+       * </pre>
+       *
+       * <code>string decision = 8;</code>
+       * @param value The bytes for decision to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDecisionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        decision_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.String, java.lang.String> details_;
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetDetails() {
+        if (details_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              DetailsDefaultEntryHolder.defaultEntry);
+        }
+        return details_;
+      }
+      private com.google.protobuf.MapField<java.lang.String, java.lang.String>
+          internalGetMutableDetails() {
+        if (details_ == null) {
+          details_ = com.google.protobuf.MapField.newMapField(
+              DetailsDefaultEntryHolder.defaultEntry);
+        }
+        if (!details_.isMutable()) {
+          details_ = details_.copy();
+        }
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return details_;
+      }
+      public int getDetailsCount() {
+        return internalGetDetails().getMap().size();
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      @java.lang.Override
+      public boolean containsDetails(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        return internalGetDetails().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getDetailsMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String> getDetails() {
+        return getDetailsMap();
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.String, java.lang.String> getDetailsMap() {
+        return internalGetDetails().getMap();
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+java.lang.String getDetailsOrDefault(
+          java.lang.String key,
+          /* nullable */
+java.lang.String defaultValue) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetDetails().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      @java.lang.Override
+      public java.lang.String getDetailsOrThrow(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        java.util.Map<java.lang.String, java.lang.String> map =
+            internalGetDetails().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearDetails() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        internalGetMutableDetails().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      public Builder removeDetails(
+          java.lang.String key) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        internalGetMutableDetails().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.String, java.lang.String>
+          getMutableDetails() {
+        bitField0_ |= 0x00000100;
+        return internalGetMutableDetails().getMutableMap();
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      public Builder putDetails(
+          java.lang.String key,
+          java.lang.String value) {
+        if (key == null) { throw new NullPointerException("map key"); }
+        if (value == null) { throw new NullPointerException("map value"); }
+        internalGetMutableDetails().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000100;
+        return this;
+      }
+      /**
+       * <pre>
+       * Further measurements of the step as text, e.g. &lt;code&gt;audio_seconds&lt;/code&gt;, &lt;code&gt;model&lt;/code&gt;,
+       * &lt;code&gt;boundary_seconds&lt;/code&gt;. Never the transcription or any other content of the caller's speech.
+       * </pre>
+       *
+       * <code>map&lt;string, string&gt; details = 9;</code>
+       */
+      public Builder putAllDetails(
+          java.util.Map<java.lang.String, java.lang.String> values) {
+        internalGetMutableDetails().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000100;
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:ondewo.s2t.ProcessingStep)
+    }
+
+    // @@protoc_insertion_point(class_scope:ondewo.s2t.ProcessingStep)
+    private static final ondewo.s2t.SpeechToText.ProcessingStep DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new ondewo.s2t.SpeechToText.ProcessingStep();
+    }
+
+    public static ondewo.s2t.SpeechToText.ProcessingStep getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ProcessingStep>
+        PARSER = new com.google.protobuf.AbstractParser<ProcessingStep>() {
+      @java.lang.Override
+      public ProcessingStep parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ProcessingStep> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ProcessingStep> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.ProcessingStep getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -37331,6 +42118,36 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      * <code>.ondewo.s2t.Parakeet parakeet = 10;</code>
      */
     ondewo.s2t.SpeechToText.ParakeetOrBuilder getParakeetOrBuilder();
+
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     * @return Whether the nemotronStreaming field is set.
+     */
+    boolean hasNemotronStreaming();
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     * @return The nemotronStreaming.
+     */
+    ondewo.s2t.SpeechToText.NemotronStreaming getNemotronStreaming();
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     */
+    ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder getNemotronStreamingOrBuilder();
   }
   /**
    * <pre>
@@ -37769,6 +42586,47 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       return parakeet_ == null ? ondewo.s2t.SpeechToText.Parakeet.getDefaultInstance() : parakeet_;
     }
 
+    public static final int NEMOTRON_STREAMING_FIELD_NUMBER = 11;
+    private ondewo.s2t.SpeechToText.NemotronStreaming nemotronStreaming_;
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     * @return Whether the nemotronStreaming field is set.
+     */
+    @java.lang.Override
+    public boolean hasNemotronStreaming() {
+      return ((bitField0_ & 0x00000200) != 0);
+    }
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     * @return The nemotronStreaming.
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.NemotronStreaming getNemotronStreaming() {
+      return nemotronStreaming_ == null ? ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance() : nemotronStreaming_;
+    }
+    /**
+     * <pre>
+     * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+     * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+     * </pre>
+     *
+     * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+     */
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder getNemotronStreamingOrBuilder() {
+      return nemotronStreaming_ == null ? ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance() : nemotronStreaming_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -37813,6 +42671,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000100) != 0)) {
         output.writeMessage(10, getParakeet());
       }
+      if (((bitField0_ & 0x00000200) != 0)) {
+        output.writeMessage(11, getNemotronStreaming());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -37855,6 +42716,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000100) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(10, getParakeet());
+      }
+      if (((bitField0_ & 0x00000200) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getNemotronStreaming());
       }
       return size;
     }
@@ -37927,6 +42792,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (!getParakeet()
             .equals(other.getParakeet())) return false;
       }
+      if (hasNemotronStreaming() != other.hasNemotronStreaming()) return false;
+      if (hasNemotronStreaming()) {
+        if (!getNemotronStreaming()
+            .equals(other.getNemotronStreaming())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -37975,6 +42845,10 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
       if (hasParakeet()) {
         hash = (37 * hash) + PARAKEET_FIELD_NUMBER;
         hash = (53 * hash) + getParakeet().hashCode();
+      }
+      if (hasNemotronStreaming()) {
+        hash = (37 * hash) + NEMOTRON_STREAMING_FIELD_NUMBER;
+        hash = (53 * hash) + getNemotronStreaming().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -38119,6 +42993,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           internalGetS2TCloudServiceGoogleFieldBuilder();
           internalGetS2TCloudServiceMicrosoftFieldBuilder();
           internalGetParakeetFieldBuilder();
+          internalGetNemotronStreamingFieldBuilder();
         }
       }
       @java.lang.Override
@@ -38170,6 +43045,11 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         if (parakeetBuilder_ != null) {
           parakeetBuilder_.dispose();
           parakeetBuilder_ = null;
+        }
+        nemotronStreaming_ = null;
+        if (nemotronStreamingBuilder_ != null) {
+          nemotronStreamingBuilder_.dispose();
+          nemotronStreamingBuilder_ = null;
         }
         return this;
       }
@@ -38262,6 +43142,12 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
               : parakeetBuilder_.build();
           to_bitField0_ |= 0x00000100;
         }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.nemotronStreaming_ = nemotronStreamingBuilder_ == null
+              ? nemotronStreaming_
+              : nemotronStreamingBuilder_.build();
+          to_bitField0_ |= 0x00000200;
+        }
         result.bitField0_ |= to_bitField0_;
       }
 
@@ -38308,6 +43194,9 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
         }
         if (other.hasParakeet()) {
           mergeParakeet(other.getParakeet());
+        }
+        if (other.hasNemotronStreaming()) {
+          mergeNemotronStreaming(other.getNemotronStreaming());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -38403,6 +43292,13 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                input.readMessage(
+                    internalGetNemotronStreamingFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -39923,6 +44819,172 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
           parakeet_ = null;
         }
         return parakeetBuilder_;
+      }
+
+      private ondewo.s2t.SpeechToText.NemotronStreaming nemotronStreaming_;
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.NemotronStreaming, ondewo.s2t.SpeechToText.NemotronStreaming.Builder, ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder> nemotronStreamingBuilder_;
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       * @return Whether the nemotronStreaming field is set.
+       */
+      public boolean hasNemotronStreaming() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       * @return The nemotronStreaming.
+       */
+      public ondewo.s2t.SpeechToText.NemotronStreaming getNemotronStreaming() {
+        if (nemotronStreamingBuilder_ == null) {
+          return nemotronStreaming_ == null ? ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance() : nemotronStreaming_;
+        } else {
+          return nemotronStreamingBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public Builder setNemotronStreaming(ondewo.s2t.SpeechToText.NemotronStreaming value) {
+        if (nemotronStreamingBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          nemotronStreaming_ = value;
+        } else {
+          nemotronStreamingBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public Builder setNemotronStreaming(
+          ondewo.s2t.SpeechToText.NemotronStreaming.Builder builderForValue) {
+        if (nemotronStreamingBuilder_ == null) {
+          nemotronStreaming_ = builderForValue.build();
+        } else {
+          nemotronStreamingBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public Builder mergeNemotronStreaming(ondewo.s2t.SpeechToText.NemotronStreaming value) {
+        if (nemotronStreamingBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0) &&
+            nemotronStreaming_ != null &&
+            nemotronStreaming_ != ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance()) {
+            getNemotronStreamingBuilder().mergeFrom(value);
+          } else {
+            nemotronStreaming_ = value;
+          }
+        } else {
+          nemotronStreamingBuilder_.mergeFrom(value);
+        }
+        if (nemotronStreaming_ != null) {
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public Builder clearNemotronStreaming() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        nemotronStreaming_ = null;
+        if (nemotronStreamingBuilder_ != null) {
+          nemotronStreamingBuilder_.dispose();
+          nemotronStreamingBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public ondewo.s2t.SpeechToText.NemotronStreaming.Builder getNemotronStreamingBuilder() {
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return internalGetNemotronStreamingFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      public ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder getNemotronStreamingOrBuilder() {
+        if (nemotronStreamingBuilder_ != null) {
+          return nemotronStreamingBuilder_.getMessageOrBuilder();
+        } else {
+          return nemotronStreaming_ == null ?
+              ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance() : nemotronStreaming_;
+        }
+      }
+      /**
+       * <pre>
+       * Configuration for native cache-aware streaming of nemotron-3.5-asr-streaming (acoustic model type
+       * &lt;code&gt;nemotron_streaming&lt;/code&gt;). Set only on a pipeline of that type; unset on every other pipeline.
+       * </pre>
+       *
+       * <code>.ondewo.s2t.NemotronStreaming nemotron_streaming = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          ondewo.s2t.SpeechToText.NemotronStreaming, ondewo.s2t.SpeechToText.NemotronStreaming.Builder, ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder> 
+          internalGetNemotronStreamingFieldBuilder() {
+        if (nemotronStreamingBuilder_ == null) {
+          nemotronStreamingBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              ondewo.s2t.SpeechToText.NemotronStreaming, ondewo.s2t.SpeechToText.NemotronStreaming.Builder, ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder>(
+                  getNemotronStreaming(),
+                  getParentForChildren(),
+                  isClean());
+          nemotronStreaming_ = null;
+        }
+        return nemotronStreamingBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:ondewo.s2t.AcousticModels)
@@ -50400,6 +55462,2643 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
 
   }
 
+  public interface NemotronStreamingOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:ondewo.s2t.NemotronStreaming)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+     * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+     * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>string triton_model_name = 1;</code>
+     * @return The tritonModelName.
+     */
+    java.lang.String getTritonModelName();
+    /**
+     * <pre>
+     * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+     * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+     * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>string triton_model_name = 1;</code>
+     * @return The bytes for tritonModelName.
+     */
+    com.google.protobuf.ByteString
+        getTritonModelNameBytes();
+
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return Whether the tritonModelVersion field is set.
+     */
+    boolean hasTritonModelVersion();
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return The tritonModelVersion.
+     */
+    java.lang.String getTritonModelVersion();
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return The bytes for tritonModelVersion.
+     */
+    com.google.protobuf.ByteString
+        getTritonModelVersionBytes();
+
+    /**
+     * <pre>
+     * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+     * </pre>
+     *
+     * <code>string offline_triton_model_name = 3;</code>
+     * @return The offlineTritonModelName.
+     */
+    java.lang.String getOfflineTritonModelName();
+    /**
+     * <pre>
+     * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+     * </pre>
+     *
+     * <code>string offline_triton_model_name = 3;</code>
+     * @return The bytes for offlineTritonModelName.
+     */
+    com.google.protobuf.ByteString
+        getOfflineTritonModelNameBytes();
+
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return Whether the offlineTritonModelVersion field is set.
+     */
+    boolean hasOfflineTritonModelVersion();
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return The offlineTritonModelVersion.
+     */
+    java.lang.String getOfflineTritonModelVersion();
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return The bytes for offlineTritonModelVersion.
+     */
+    com.google.protobuf.ByteString
+        getOfflineTritonModelVersionBytes();
+
+    /**
+     * <pre>
+     * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+     * </pre>
+     *
+     * <code>optional int64 check_status_timeout = 5;</code>
+     * @return Whether the checkStatusTimeout field is set.
+     */
+    boolean hasCheckStatusTimeout();
+    /**
+     * <pre>
+     * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+     * </pre>
+     *
+     * <code>optional int64 check_status_timeout = 5;</code>
+     * @return The checkStatusTimeout.
+     */
+    long getCheckStatusTimeout();
+
+    /**
+     * <pre>
+     * Host name of the triton inference server that serves both models
+     * </pre>
+     *
+     * <code>string triton_server_host = 6;</code>
+     * @return The tritonServerHost.
+     */
+    java.lang.String getTritonServerHost();
+    /**
+     * <pre>
+     * Host name of the triton inference server that serves both models
+     * </pre>
+     *
+     * <code>string triton_server_host = 6;</code>
+     * @return The bytes for tritonServerHost.
+     */
+    com.google.protobuf.ByteString
+        getTritonServerHostBytes();
+
+    /**
+     * <pre>
+     * Port number of the triton inference server that serves both models. Unset: 8001.
+     * </pre>
+     *
+     * <code>optional int64 triton_server_port = 7;</code>
+     * @return Whether the tritonServerPort field is set.
+     */
+    boolean hasTritonServerPort();
+    /**
+     * <pre>
+     * Port number of the triton inference server that serves both models. Unset: 8001.
+     * </pre>
+     *
+     * <code>optional int64 triton_server_port = 7;</code>
+     * @return The tritonServerPort.
+     */
+    long getTritonServerPort();
+
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return Whether the language field is set.
+     */
+    boolean hasLanguage();
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return The language.
+     */
+    java.lang.String getLanguage();
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return The bytes for language.
+     */
+    com.google.protobuf.ByteString
+        getLanguageBytes();
+
+    /**
+     * <pre>
+     * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+     * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional int64 lookahead = 9;</code>
+     * @return Whether the lookahead field is set.
+     */
+    boolean hasLookahead();
+    /**
+     * <pre>
+     * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+     * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional int64 lookahead = 9;</code>
+     * @return The lookahead.
+     */
+    long getLookahead();
+
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return Whether the wordTiming field is set.
+     */
+    boolean hasWordTiming();
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return The wordTiming.
+     */
+    java.lang.String getWordTiming();
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return The bytes for wordTiming.
+     */
+    com.google.protobuf.ByteString
+        getWordTimingBytes();
+
+    /**
+     * <pre>
+     * Take the text of every final from the offline transcription too (one offline call per final, whether or not
+     * word timings are asked for). Defaults to false: the final is the text of the streaming model.
+     * </pre>
+     *
+     * <code>bool final_from_offline = 11;</code>
+     * @return The finalFromOffline.
+     */
+    boolean getFinalFromOffline();
+
+    /**
+     * <pre>
+     * Emit a non-final transcription at most once per &lt;code&gt;transcribe_not_final_period_seconds&lt;/code&gt; of audio.
+     * Defaults to false: a non-final transcription after every processed audio chunk whose text changed.
+     * </pre>
+     *
+     * <code>bool apply_transcribe_not_final_period = 12;</code>
+     * @return The applyTranscribeNotFinalPeriod.
+     */
+    boolean getApplyTranscribeNotFinalPeriod();
+
+    /**
+     * <pre>
+     * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+     * sequence (fallback to the offline model). Must be positive. Unset: 10.
+     * </pre>
+     *
+     * <code>optional float request_timeout_seconds = 13;</code>
+     * @return Whether the requestTimeoutSeconds field is set.
+     */
+    boolean hasRequestTimeoutSeconds();
+    /**
+     * <pre>
+     * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+     * sequence (fallback to the offline model). Must be positive. Unset: 10.
+     * </pre>
+     *
+     * <code>optional float request_timeout_seconds = 13;</code>
+     * @return The requestTimeoutSeconds.
+     */
+    float getRequestTimeoutSeconds();
+  }
+  /**
+   * <pre>
+   * NemotronStreaming contains the configuration of native cache-aware streaming of nemotron-3.5-asr-streaming on Triton (acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;): a stream keeps one Triton sequence per utterance open on the streaming model and sends every audio chunk to it once, instead of re-transcribing the growing utterance. The offline model serves everything else: the fallback when a sequence fails, the word timings of a final, and the non-streaming endpoints. Both models must be served by the same Triton inference server.
+   * </pre>
+   *
+   * Protobuf type {@code ondewo.s2t.NemotronStreaming}
+   */
+  public static final class NemotronStreaming extends
+      com.google.protobuf.GeneratedMessage implements
+      // @@protoc_insertion_point(message_implements:ondewo.s2t.NemotronStreaming)
+      NemotronStreamingOrBuilder {
+  private static final long serialVersionUID = 0L;
+    static {
+      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+        /* major= */ 4,
+        /* minor= */ 35,
+        /* patch= */ 1,
+        /* suffix= */ "",
+        "NemotronStreaming");
+    }
+    // Use NemotronStreaming.newBuilder() to construct.
+    private NemotronStreaming(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      super(builder);
+    }
+    private NemotronStreaming() {
+      tritonModelName_ = "";
+      tritonModelVersion_ = "";
+      offlineTritonModelName_ = "";
+      offlineTritonModelVersion_ = "";
+      tritonServerHost_ = "";
+      language_ = "";
+      wordTiming_ = "";
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_descriptor;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              ondewo.s2t.SpeechToText.NemotronStreaming.class, ondewo.s2t.SpeechToText.NemotronStreaming.Builder.class);
+    }
+
+    private int bitField0_;
+    public static final int TRITON_MODEL_NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tritonModelName_ = "";
+    /**
+     * <pre>
+     * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+     * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+     * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>string triton_model_name = 1;</code>
+     * @return The tritonModelName.
+     */
+    @java.lang.Override
+    public java.lang.String getTritonModelName() {
+      java.lang.Object ref = tritonModelName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tritonModelName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+     * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+     * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+     * </pre>
+     *
+     * <code>string triton_model_name = 1;</code>
+     * @return The bytes for tritonModelName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTritonModelNameBytes() {
+      java.lang.Object ref = tritonModelName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tritonModelName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TRITON_MODEL_VERSION_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tritonModelVersion_ = "";
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return Whether the tritonModelVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasTritonModelVersion() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return The tritonModelVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getTritonModelVersion() {
+      java.lang.Object ref = tritonModelVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tritonModelVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string triton_model_version = 2;</code>
+     * @return The bytes for tritonModelVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTritonModelVersionBytes() {
+      java.lang.Object ref = tritonModelVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tritonModelVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OFFLINE_TRITON_MODEL_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object offlineTritonModelName_ = "";
+    /**
+     * <pre>
+     * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+     * </pre>
+     *
+     * <code>string offline_triton_model_name = 3;</code>
+     * @return The offlineTritonModelName.
+     */
+    @java.lang.Override
+    public java.lang.String getOfflineTritonModelName() {
+      java.lang.Object ref = offlineTritonModelName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        offlineTritonModelName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+     * </pre>
+     *
+     * <code>string offline_triton_model_name = 3;</code>
+     * @return The bytes for offlineTritonModelName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOfflineTritonModelNameBytes() {
+      java.lang.Object ref = offlineTritonModelName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        offlineTritonModelName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OFFLINE_TRITON_MODEL_VERSION_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object offlineTritonModelVersion_ = "";
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return Whether the offlineTritonModelVersion field is set.
+     */
+    @java.lang.Override
+    public boolean hasOfflineTritonModelVersion() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return The offlineTritonModelVersion.
+     */
+    @java.lang.Override
+    public java.lang.String getOfflineTritonModelVersion() {
+      java.lang.Object ref = offlineTritonModelVersion_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        offlineTritonModelVersion_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+     * </pre>
+     *
+     * <code>optional string offline_triton_model_version = 4;</code>
+     * @return The bytes for offlineTritonModelVersion.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOfflineTritonModelVersionBytes() {
+      java.lang.Object ref = offlineTritonModelVersion_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        offlineTritonModelVersion_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHECK_STATUS_TIMEOUT_FIELD_NUMBER = 5;
+    private long checkStatusTimeout_ = 0L;
+    /**
+     * <pre>
+     * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+     * </pre>
+     *
+     * <code>optional int64 check_status_timeout = 5;</code>
+     * @return Whether the checkStatusTimeout field is set.
+     */
+    @java.lang.Override
+    public boolean hasCheckStatusTimeout() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+     * </pre>
+     *
+     * <code>optional int64 check_status_timeout = 5;</code>
+     * @return The checkStatusTimeout.
+     */
+    @java.lang.Override
+    public long getCheckStatusTimeout() {
+      return checkStatusTimeout_;
+    }
+
+    public static final int TRITON_SERVER_HOST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tritonServerHost_ = "";
+    /**
+     * <pre>
+     * Host name of the triton inference server that serves both models
+     * </pre>
+     *
+     * <code>string triton_server_host = 6;</code>
+     * @return The tritonServerHost.
+     */
+    @java.lang.Override
+    public java.lang.String getTritonServerHost() {
+      java.lang.Object ref = tritonServerHost_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tritonServerHost_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Host name of the triton inference server that serves both models
+     * </pre>
+     *
+     * <code>string triton_server_host = 6;</code>
+     * @return The bytes for tritonServerHost.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTritonServerHostBytes() {
+      java.lang.Object ref = tritonServerHost_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tritonServerHost_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TRITON_SERVER_PORT_FIELD_NUMBER = 7;
+    private long tritonServerPort_ = 0L;
+    /**
+     * <pre>
+     * Port number of the triton inference server that serves both models. Unset: 8001.
+     * </pre>
+     *
+     * <code>optional int64 triton_server_port = 7;</code>
+     * @return Whether the tritonServerPort field is set.
+     */
+    @java.lang.Override
+    public boolean hasTritonServerPort() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * Port number of the triton inference server that serves both models. Unset: 8001.
+     * </pre>
+     *
+     * <code>optional int64 triton_server_port = 7;</code>
+     * @return The tritonServerPort.
+     */
+    @java.lang.Override
+    public long getTritonServerPort() {
+      return tritonServerPort_;
+    }
+
+    public static final int LANGUAGE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object language_ = "";
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return Whether the language field is set.
+     */
+    @java.lang.Override
+    public boolean hasLanguage() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return The language.
+     */
+    @java.lang.Override
+    public java.lang.String getLanguage() {
+      java.lang.Object ref = language_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        language_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+     * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional string language = 8;</code>
+     * @return The bytes for language.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getLanguageBytes() {
+      java.lang.Object ref = language_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        language_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int LOOKAHEAD_FIELD_NUMBER = 9;
+    private long lookahead_ = 0L;
+    /**
+     * <pre>
+     * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+     * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional int64 lookahead = 9;</code>
+     * @return Whether the lookahead field is set.
+     */
+    @java.lang.Override
+    public boolean hasLookahead() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+     * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+     * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+     * </pre>
+     *
+     * <code>optional int64 lookahead = 9;</code>
+     * @return The lookahead.
+     */
+    @java.lang.Override
+    public long getLookahead() {
+      return lookahead_;
+    }
+
+    public static final int WORD_TIMING_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object wordTiming_ = "";
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return Whether the wordTiming field is set.
+     */
+    @java.lang.Override
+    public boolean hasWordTiming() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return The wordTiming.
+     */
+    @java.lang.Override
+    public java.lang.String getWordTiming() {
+      java.lang.Object ref = wordTiming_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        wordTiming_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+     * run concurrently with the end of the sequence, only when the client asks for word timings) or
+     * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+     * </pre>
+     *
+     * <code>optional string word_timing = 10;</code>
+     * @return The bytes for wordTiming.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getWordTimingBytes() {
+      java.lang.Object ref = wordTiming_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        wordTiming_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FINAL_FROM_OFFLINE_FIELD_NUMBER = 11;
+    private boolean finalFromOffline_ = false;
+    /**
+     * <pre>
+     * Take the text of every final from the offline transcription too (one offline call per final, whether or not
+     * word timings are asked for). Defaults to false: the final is the text of the streaming model.
+     * </pre>
+     *
+     * <code>bool final_from_offline = 11;</code>
+     * @return The finalFromOffline.
+     */
+    @java.lang.Override
+    public boolean getFinalFromOffline() {
+      return finalFromOffline_;
+    }
+
+    public static final int APPLY_TRANSCRIBE_NOT_FINAL_PERIOD_FIELD_NUMBER = 12;
+    private boolean applyTranscribeNotFinalPeriod_ = false;
+    /**
+     * <pre>
+     * Emit a non-final transcription at most once per &lt;code&gt;transcribe_not_final_period_seconds&lt;/code&gt; of audio.
+     * Defaults to false: a non-final transcription after every processed audio chunk whose text changed.
+     * </pre>
+     *
+     * <code>bool apply_transcribe_not_final_period = 12;</code>
+     * @return The applyTranscribeNotFinalPeriod.
+     */
+    @java.lang.Override
+    public boolean getApplyTranscribeNotFinalPeriod() {
+      return applyTranscribeNotFinalPeriod_;
+    }
+
+    public static final int REQUEST_TIMEOUT_SECONDS_FIELD_NUMBER = 13;
+    private float requestTimeoutSeconds_ = 0F;
+    /**
+     * <pre>
+     * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+     * sequence (fallback to the offline model). Must be positive. Unset: 10.
+     * </pre>
+     *
+     * <code>optional float request_timeout_seconds = 13;</code>
+     * @return Whether the requestTimeoutSeconds field is set.
+     */
+    @java.lang.Override
+    public boolean hasRequestTimeoutSeconds() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+     * sequence (fallback to the offline model). Must be positive. Unset: 10.
+     * </pre>
+     *
+     * <code>optional float request_timeout_seconds = 13;</code>
+     * @return The requestTimeoutSeconds.
+     */
+    @java.lang.Override
+    public float getRequestTimeoutSeconds() {
+      return requestTimeoutSeconds_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tritonModelName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, tritonModelName_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, tritonModelVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(offlineTritonModelName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, offlineTritonModelName_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, offlineTritonModelVersion_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeInt64(5, checkStatusTimeout_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tritonServerHost_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, tritonServerHost_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeInt64(7, tritonServerPort_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, language_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeInt64(9, lookahead_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 10, wordTiming_);
+      }
+      if (finalFromOffline_ != false) {
+        output.writeBool(11, finalFromOffline_);
+      }
+      if (applyTranscribeNotFinalPeriod_ != false) {
+        output.writeBool(12, applyTranscribeNotFinalPeriod_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        output.writeFloat(13, requestTimeoutSeconds_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+    private int computeSerializedSize_0() {
+      int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tritonModelName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, tritonModelName_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, tritonModelVersion_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(offlineTritonModelName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, offlineTritonModelName_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, offlineTritonModelVersion_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, checkStatusTimeout_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(tritonServerHost_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, tritonServerHost_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, tritonServerPort_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, language_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(9, lookahead_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, wordTiming_);
+      }
+      if (finalFromOffline_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, finalFromOffline_);
+      }
+      if (applyTranscribeNotFinalPeriod_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, applyTranscribeNotFinalPeriod_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(13, requestTimeoutSeconds_);
+      }
+      return size;
+    }
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      size += computeSerializedSize_0();
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof ondewo.s2t.SpeechToText.NemotronStreaming)) {
+        return super.equals(obj);
+      }
+      ondewo.s2t.SpeechToText.NemotronStreaming other = (ondewo.s2t.SpeechToText.NemotronStreaming) obj;
+
+      if (!getTritonModelName()
+          .equals(other.getTritonModelName())) return false;
+      if (hasTritonModelVersion() != other.hasTritonModelVersion()) return false;
+      if (hasTritonModelVersion()) {
+        if (!getTritonModelVersion()
+            .equals(other.getTritonModelVersion())) return false;
+      }
+      if (!getOfflineTritonModelName()
+          .equals(other.getOfflineTritonModelName())) return false;
+      if (hasOfflineTritonModelVersion() != other.hasOfflineTritonModelVersion()) return false;
+      if (hasOfflineTritonModelVersion()) {
+        if (!getOfflineTritonModelVersion()
+            .equals(other.getOfflineTritonModelVersion())) return false;
+      }
+      if (hasCheckStatusTimeout() != other.hasCheckStatusTimeout()) return false;
+      if (hasCheckStatusTimeout()) {
+        if (getCheckStatusTimeout()
+            != other.getCheckStatusTimeout()) return false;
+      }
+      if (!getTritonServerHost()
+          .equals(other.getTritonServerHost())) return false;
+      if (hasTritonServerPort() != other.hasTritonServerPort()) return false;
+      if (hasTritonServerPort()) {
+        if (getTritonServerPort()
+            != other.getTritonServerPort()) return false;
+      }
+      if (hasLanguage() != other.hasLanguage()) return false;
+      if (hasLanguage()) {
+        if (!getLanguage()
+            .equals(other.getLanguage())) return false;
+      }
+      if (hasLookahead() != other.hasLookahead()) return false;
+      if (hasLookahead()) {
+        if (getLookahead()
+            != other.getLookahead()) return false;
+      }
+      if (hasWordTiming() != other.hasWordTiming()) return false;
+      if (hasWordTiming()) {
+        if (!getWordTiming()
+            .equals(other.getWordTiming())) return false;
+      }
+      if (getFinalFromOffline()
+          != other.getFinalFromOffline()) return false;
+      if (getApplyTranscribeNotFinalPeriod()
+          != other.getApplyTranscribeNotFinalPeriod()) return false;
+      if (hasRequestTimeoutSeconds() != other.hasRequestTimeoutSeconds()) return false;
+      if (hasRequestTimeoutSeconds()) {
+        if (java.lang.Float.floatToIntBits(getRequestTimeoutSeconds())
+            != java.lang.Float.floatToIntBits(
+                other.getRequestTimeoutSeconds())) return false;
+      }
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TRITON_MODEL_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getTritonModelName().hashCode();
+      if (hasTritonModelVersion()) {
+        hash = (37 * hash) + TRITON_MODEL_VERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getTritonModelVersion().hashCode();
+      }
+      hash = (37 * hash) + OFFLINE_TRITON_MODEL_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getOfflineTritonModelName().hashCode();
+      if (hasOfflineTritonModelVersion()) {
+        hash = (37 * hash) + OFFLINE_TRITON_MODEL_VERSION_FIELD_NUMBER;
+        hash = (53 * hash) + getOfflineTritonModelVersion().hashCode();
+      }
+      if (hasCheckStatusTimeout()) {
+        hash = (37 * hash) + CHECK_STATUS_TIMEOUT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getCheckStatusTimeout());
+      }
+      hash = (37 * hash) + TRITON_SERVER_HOST_FIELD_NUMBER;
+      hash = (53 * hash) + getTritonServerHost().hashCode();
+      if (hasTritonServerPort()) {
+        hash = (37 * hash) + TRITON_SERVER_PORT_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getTritonServerPort());
+      }
+      if (hasLanguage()) {
+        hash = (37 * hash) + LANGUAGE_FIELD_NUMBER;
+        hash = (53 * hash) + getLanguage().hashCode();
+      }
+      if (hasLookahead()) {
+        hash = (37 * hash) + LOOKAHEAD_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+            getLookahead());
+      }
+      if (hasWordTiming()) {
+        hash = (37 * hash) + WORD_TIMING_FIELD_NUMBER;
+        hash = (53 * hash) + getWordTiming().hashCode();
+      }
+      hash = (37 * hash) + FINAL_FROM_OFFLINE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFinalFromOffline());
+      hash = (37 * hash) + APPLY_TRANSCRIBE_NOT_FINAL_PERIOD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getApplyTranscribeNotFinalPeriod());
+      if (hasRequestTimeoutSeconds()) {
+        hash = (37 * hash) + REQUEST_TIMEOUT_SECONDS_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getRequestTimeoutSeconds());
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input);
+    }
+    public static ondewo.s2t.SpeechToText.NemotronStreaming parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessage
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(ondewo.s2t.SpeechToText.NemotronStreaming prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     * NemotronStreaming contains the configuration of native cache-aware streaming of nemotron-3.5-asr-streaming on Triton (acoustic model type &lt;code&gt;nemotron_streaming&lt;/code&gt;): a stream keeps one Triton sequence per utterance open on the streaming model and sends every audio chunk to it once, instead of re-transcribing the growing utterance. The offline model serves everything else: the fallback when a sequence fails, the word timings of a final, and the non-streaming endpoints. Both models must be served by the same Triton inference server.
+     * </pre>
+     *
+     * Protobuf type {@code ondewo.s2t.NemotronStreaming}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:ondewo.s2t.NemotronStreaming)
+        ondewo.s2t.SpeechToText.NemotronStreamingOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                ondewo.s2t.SpeechToText.NemotronStreaming.class, ondewo.s2t.SpeechToText.NemotronStreaming.Builder.class);
+      }
+
+      // Construct using ondewo.s2t.SpeechToText.NemotronStreaming.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        tritonModelName_ = "";
+        tritonModelVersion_ = "";
+        offlineTritonModelName_ = "";
+        offlineTritonModelVersion_ = "";
+        checkStatusTimeout_ = 0L;
+        tritonServerHost_ = "";
+        tritonServerPort_ = 0L;
+        language_ = "";
+        lookahead_ = 0L;
+        wordTiming_ = "";
+        finalFromOffline_ = false;
+        applyTranscribeNotFinalPeriod_ = false;
+        requestTimeoutSeconds_ = 0F;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return ondewo.s2t.SpeechToText.internal_static_ondewo_s2t_NemotronStreaming_descriptor;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.NemotronStreaming getDefaultInstanceForType() {
+        return ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.NemotronStreaming build() {
+        ondewo.s2t.SpeechToText.NemotronStreaming result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public ondewo.s2t.SpeechToText.NemotronStreaming buildPartial() {
+        ondewo.s2t.SpeechToText.NemotronStreaming result = new ondewo.s2t.SpeechToText.NemotronStreaming(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(ondewo.s2t.SpeechToText.NemotronStreaming result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.tritonModelName_ = tritonModelName_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.tritonModelVersion_ = tritonModelVersion_;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.offlineTritonModelName_ = offlineTritonModelName_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.offlineTritonModelVersion_ = offlineTritonModelVersion_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.checkStatusTimeout_ = checkStatusTimeout_;
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.tritonServerHost_ = tritonServerHost_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.tritonServerPort_ = tritonServerPort_;
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.language_ = language_;
+          to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.lookahead_ = lookahead_;
+          to_bitField0_ |= 0x00000020;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.wordTiming_ = wordTiming_;
+          to_bitField0_ |= 0x00000040;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.finalFromOffline_ = finalFromOffline_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.applyTranscribeNotFinalPeriod_ = applyTranscribeNotFinalPeriod_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.requestTimeoutSeconds_ = requestTimeoutSeconds_;
+          to_bitField0_ |= 0x00000080;
+        }
+        result.bitField0_ |= to_bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof ondewo.s2t.SpeechToText.NemotronStreaming) {
+          return mergeFrom((ondewo.s2t.SpeechToText.NemotronStreaming)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(ondewo.s2t.SpeechToText.NemotronStreaming other) {
+        if (other == ondewo.s2t.SpeechToText.NemotronStreaming.getDefaultInstance()) return this;
+        if (!other.getTritonModelName().isEmpty()) {
+          tritonModelName_ = other.tritonModelName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.hasTritonModelVersion()) {
+          tritonModelVersion_ = other.tritonModelVersion_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getOfflineTritonModelName().isEmpty()) {
+          offlineTritonModelName_ = other.offlineTritonModelName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.hasOfflineTritonModelVersion()) {
+          offlineTritonModelVersion_ = other.offlineTritonModelVersion_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.hasCheckStatusTimeout()) {
+          setCheckStatusTimeout(other.getCheckStatusTimeout());
+        }
+        if (!other.getTritonServerHost().isEmpty()) {
+          tritonServerHost_ = other.tritonServerHost_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.hasTritonServerPort()) {
+          setTritonServerPort(other.getTritonServerPort());
+        }
+        if (other.hasLanguage()) {
+          language_ = other.language_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (other.hasLookahead()) {
+          setLookahead(other.getLookahead());
+        }
+        if (other.hasWordTiming()) {
+          wordTiming_ = other.wordTiming_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.getFinalFromOffline() != false) {
+          setFinalFromOffline(other.getFinalFromOffline());
+        }
+        if (other.getApplyTranscribeNotFinalPeriod() != false) {
+          setApplyTranscribeNotFinalPeriod(other.getApplyTranscribeNotFinalPeriod());
+        }
+        if (other.hasRequestTimeoutSeconds()) {
+          setRequestTimeoutSeconds(other.getRequestTimeoutSeconds());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                tritonModelName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                tritonModelVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                offlineTritonModelName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                offlineTritonModelVersion_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                checkStatusTimeout_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                tritonServerHost_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 56: {
+                tritonServerPort_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                language_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 72: {
+                lookahead_ = input.readInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 82: {
+                wordTiming_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 88: {
+                finalFromOffline_ = input.readBool();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 96: {
+                applyTranscribeNotFinalPeriod_ = input.readBool();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 109: {
+                requestTimeoutSeconds_ = input.readFloat();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 109
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object tritonModelName_ = "";
+      /**
+       * <pre>
+       * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+       * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+       * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>string triton_model_name = 1;</code>
+       * @return The tritonModelName.
+       */
+      public java.lang.String getTritonModelName() {
+        java.lang.Object ref = tritonModelName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tritonModelName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+       * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+       * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>string triton_model_name = 1;</code>
+       * @return The bytes for tritonModelName.
+       */
+      public com.google.protobuf.ByteString
+          getTritonModelNameBytes() {
+        java.lang.Object ref = tritonModelName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tritonModelName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+       * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+       * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>string triton_model_name = 1;</code>
+       * @param value The tritonModelName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonModelName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tritonModelName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+       * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+       * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>string triton_model_name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTritonModelName() {
+        tritonModelName_ = getDefaultInstance().getTritonModelName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Name of the Triton streaming model (sequence batcher; inputs &lt;code&gt;audio_chunk&lt;/code&gt;, &lt;code&gt;language&lt;/code&gt;,
+       * &lt;code&gt;lookahead&lt;/code&gt;, output &lt;code&gt;transcription&lt;/code&gt;: the whole text of the sequence so far, and
+       * optionally &lt;code&gt;detected_language&lt;/code&gt;).
+       * </pre>
+       *
+       * <code>string triton_model_name = 1;</code>
+       * @param value The bytes for tritonModelName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonModelNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tritonModelName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tritonModelVersion_ = "";
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @return Whether the tritonModelVersion field is set.
+       */
+      public boolean hasTritonModelVersion() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @return The tritonModelVersion.
+       */
+      public java.lang.String getTritonModelVersion() {
+        java.lang.Object ref = tritonModelVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tritonModelVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @return The bytes for tritonModelVersion.
+       */
+      public com.google.protobuf.ByteString
+          getTritonModelVersionBytes() {
+        java.lang.Object ref = tritonModelVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tritonModelVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @param value The tritonModelVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonModelVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tritonModelVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTritonModelVersion() {
+        tritonModelVersion_ = getDefaultInstance().getTritonModelVersion();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Version of the Triton streaming model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string triton_model_version = 2;</code>
+       * @param value The bytes for tritonModelVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonModelVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tritonModelVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object offlineTritonModelName_ = "";
+      /**
+       * <pre>
+       * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+       * </pre>
+       *
+       * <code>string offline_triton_model_name = 3;</code>
+       * @return The offlineTritonModelName.
+       */
+      public java.lang.String getOfflineTritonModelName() {
+        java.lang.Object ref = offlineTritonModelName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          offlineTritonModelName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+       * </pre>
+       *
+       * <code>string offline_triton_model_name = 3;</code>
+       * @return The bytes for offlineTritonModelName.
+       */
+      public com.google.protobuf.ByteString
+          getOfflineTritonModelNameBytes() {
+        java.lang.Object ref = offlineTritonModelName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          offlineTritonModelName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+       * </pre>
+       *
+       * <code>string offline_triton_model_name = 3;</code>
+       * @param value The offlineTritonModelName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfflineTritonModelName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        offlineTritonModelName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+       * </pre>
+       *
+       * <code>string offline_triton_model_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOfflineTritonModelName() {
+        offlineTritonModelName_ = getDefaultInstance().getOfflineTritonModelName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Name of the Triton offline model, with the input and output contract of the Parakeet model.
+       * </pre>
+       *
+       * <code>string offline_triton_model_name = 3;</code>
+       * @param value The bytes for offlineTritonModelName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfflineTritonModelNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        offlineTritonModelName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object offlineTritonModelVersion_ = "";
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @return Whether the offlineTritonModelVersion field is set.
+       */
+      public boolean hasOfflineTritonModelVersion() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @return The offlineTritonModelVersion.
+       */
+      public java.lang.String getOfflineTritonModelVersion() {
+        java.lang.Object ref = offlineTritonModelVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          offlineTritonModelVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @return The bytes for offlineTritonModelVersion.
+       */
+      public com.google.protobuf.ByteString
+          getOfflineTritonModelVersionBytes() {
+        java.lang.Object ref = offlineTritonModelVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          offlineTritonModelVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @param value The offlineTritonModelVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfflineTritonModelVersion(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        offlineTritonModelVersion_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOfflineTritonModelVersion() {
+        offlineTritonModelVersion_ = getDefaultInstance().getOfflineTritonModelVersion();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Version of the Triton offline model. Unset: &amp;quot;1&amp;quot;.
+       * </pre>
+       *
+       * <code>optional string offline_triton_model_version = 4;</code>
+       * @param value The bytes for offlineTritonModelVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfflineTritonModelVersionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        offlineTritonModelVersion_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long checkStatusTimeout_ ;
+      /**
+       * <pre>
+       * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+       * </pre>
+       *
+       * <code>optional int64 check_status_timeout = 5;</code>
+       * @return Whether the checkStatusTimeout field is set.
+       */
+      @java.lang.Override
+      public boolean hasCheckStatusTimeout() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+       * </pre>
+       *
+       * <code>optional int64 check_status_timeout = 5;</code>
+       * @return The checkStatusTimeout.
+       */
+      @java.lang.Override
+      public long getCheckStatusTimeout() {
+        return checkStatusTimeout_;
+      }
+      /**
+       * <pre>
+       * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+       * </pre>
+       *
+       * <code>optional int64 check_status_timeout = 5;</code>
+       * @param value The checkStatusTimeout to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckStatusTimeout(long value) {
+
+        checkStatusTimeout_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Timeout in seconds for checking the status of both models at start-up. Unset: 2.
+       * </pre>
+       *
+       * <code>optional int64 check_status_timeout = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckStatusTimeout() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        checkStatusTimeout_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tritonServerHost_ = "";
+      /**
+       * <pre>
+       * Host name of the triton inference server that serves both models
+       * </pre>
+       *
+       * <code>string triton_server_host = 6;</code>
+       * @return The tritonServerHost.
+       */
+      public java.lang.String getTritonServerHost() {
+        java.lang.Object ref = tritonServerHost_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tritonServerHost_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Host name of the triton inference server that serves both models
+       * </pre>
+       *
+       * <code>string triton_server_host = 6;</code>
+       * @return The bytes for tritonServerHost.
+       */
+      public com.google.protobuf.ByteString
+          getTritonServerHostBytes() {
+        java.lang.Object ref = tritonServerHost_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tritonServerHost_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Host name of the triton inference server that serves both models
+       * </pre>
+       *
+       * <code>string triton_server_host = 6;</code>
+       * @param value The tritonServerHost to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonServerHost(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tritonServerHost_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Host name of the triton inference server that serves both models
+       * </pre>
+       *
+       * <code>string triton_server_host = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTritonServerHost() {
+        tritonServerHost_ = getDefaultInstance().getTritonServerHost();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Host name of the triton inference server that serves both models
+       * </pre>
+       *
+       * <code>string triton_server_host = 6;</code>
+       * @param value The bytes for tritonServerHost to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonServerHostBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tritonServerHost_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long tritonServerPort_ ;
+      /**
+       * <pre>
+       * Port number of the triton inference server that serves both models. Unset: 8001.
+       * </pre>
+       *
+       * <code>optional int64 triton_server_port = 7;</code>
+       * @return Whether the tritonServerPort field is set.
+       */
+      @java.lang.Override
+      public boolean hasTritonServerPort() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * Port number of the triton inference server that serves both models. Unset: 8001.
+       * </pre>
+       *
+       * <code>optional int64 triton_server_port = 7;</code>
+       * @return The tritonServerPort.
+       */
+      @java.lang.Override
+      public long getTritonServerPort() {
+        return tritonServerPort_;
+      }
+      /**
+       * <pre>
+       * Port number of the triton inference server that serves both models. Unset: 8001.
+       * </pre>
+       *
+       * <code>optional int64 triton_server_port = 7;</code>
+       * @param value The tritonServerPort to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTritonServerPort(long value) {
+
+        tritonServerPort_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Port number of the triton inference server that serves both models. Unset: 8001.
+       * </pre>
+       *
+       * <code>optional int64 triton_server_port = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTritonServerPort() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        tritonServerPort_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object language_ = "";
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @return Whether the language field is set.
+       */
+      public boolean hasLanguage() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @return The language.
+       */
+      public java.lang.String getLanguage() {
+        java.lang.Object ref = language_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          language_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @return The bytes for language.
+       */
+      public com.google.protobuf.ByteString
+          getLanguageBytes() {
+        java.lang.Object ref = language_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          language_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @param value The language to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLanguage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        language_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLanguage() {
+        language_ = getDefaultInstance().getLanguage();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Language prompt sent at the start of each sequence: a locale of the model (BCP-47, e.g. &amp;apos;de-DE&amp;apos;)
+       * or &amp;apos;auto&amp;apos;. Unset: &amp;apos;de-DE&amp;apos;. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.language&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional string language = 8;</code>
+       * @param value The bytes for language to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLanguageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        language_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private long lookahead_ ;
+      /**
+       * <pre>
+       * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+       * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional int64 lookahead = 9;</code>
+       * @return Whether the lookahead field is set.
+       */
+      @java.lang.Override
+      public boolean hasLookahead() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+       * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional int64 lookahead = 9;</code>
+       * @return The lookahead.
+       */
+      @java.lang.Override
+      public long getLookahead() {
+        return lookahead_;
+      }
+      /**
+       * <pre>
+       * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+       * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional int64 lookahead = 9;</code>
+       * @param value The lookahead to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLookahead(long value) {
+
+        lookahead_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Right context of the streaming model in 80 ms frames (0, 1, 3, 6 or 13; chunks of 80, 160, 320, 560 or
+       * 1120 ms), sent at the start of each sequence. Unset: the default of the model. A request overrides it with
+       * &lt;code&gt;TranscribeRequestConfig.acoustic_model_lookahead&lt;/code&gt;.
+       * </pre>
+       *
+       * <code>optional int64 lookahead = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLookahead() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        lookahead_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object wordTiming_ = "";
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @return Whether the wordTiming field is set.
+       */
+      public boolean hasWordTiming() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @return The wordTiming.
+       */
+      public java.lang.String getWordTiming() {
+        java.lang.Object ref = wordTiming_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          wordTiming_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @return The bytes for wordTiming.
+       */
+      public com.google.protobuf.ByteString
+          getWordTimingBytes() {
+        java.lang.Object ref = wordTiming_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          wordTiming_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @param value The wordTiming to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWordTiming(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        wordTiming_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWordTiming() {
+        wordTiming_ = getDefaultInstance().getWordTiming();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Where the word timings of a final come from: &amp;apos;offline&amp;apos; (one offline transcription of the utterance,
+       * run concurrently with the end of the sequence, only when the client asks for word timings) or
+       * &amp;apos;none&amp;apos; (no word timings). Unset: &amp;apos;offline&amp;apos;.
+       * </pre>
+       *
+       * <code>optional string word_timing = 10;</code>
+       * @param value The bytes for wordTiming to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWordTimingBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        wordTiming_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private boolean finalFromOffline_ ;
+      /**
+       * <pre>
+       * Take the text of every final from the offline transcription too (one offline call per final, whether or not
+       * word timings are asked for). Defaults to false: the final is the text of the streaming model.
+       * </pre>
+       *
+       * <code>bool final_from_offline = 11;</code>
+       * @return The finalFromOffline.
+       */
+      @java.lang.Override
+      public boolean getFinalFromOffline() {
+        return finalFromOffline_;
+      }
+      /**
+       * <pre>
+       * Take the text of every final from the offline transcription too (one offline call per final, whether or not
+       * word timings are asked for). Defaults to false: the final is the text of the streaming model.
+       * </pre>
+       *
+       * <code>bool final_from_offline = 11;</code>
+       * @param value The finalFromOffline to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinalFromOffline(boolean value) {
+
+        finalFromOffline_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Take the text of every final from the offline transcription too (one offline call per final, whether or not
+       * word timings are asked for). Defaults to false: the final is the text of the streaming model.
+       * </pre>
+       *
+       * <code>bool final_from_offline = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinalFromOffline() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        finalFromOffline_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean applyTranscribeNotFinalPeriod_ ;
+      /**
+       * <pre>
+       * Emit a non-final transcription at most once per &lt;code&gt;transcribe_not_final_period_seconds&lt;/code&gt; of audio.
+       * Defaults to false: a non-final transcription after every processed audio chunk whose text changed.
+       * </pre>
+       *
+       * <code>bool apply_transcribe_not_final_period = 12;</code>
+       * @return The applyTranscribeNotFinalPeriod.
+       */
+      @java.lang.Override
+      public boolean getApplyTranscribeNotFinalPeriod() {
+        return applyTranscribeNotFinalPeriod_;
+      }
+      /**
+       * <pre>
+       * Emit a non-final transcription at most once per &lt;code&gt;transcribe_not_final_period_seconds&lt;/code&gt; of audio.
+       * Defaults to false: a non-final transcription after every processed audio chunk whose text changed.
+       * </pre>
+       *
+       * <code>bool apply_transcribe_not_final_period = 12;</code>
+       * @param value The applyTranscribeNotFinalPeriod to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyTranscribeNotFinalPeriod(boolean value) {
+
+        applyTranscribeNotFinalPeriod_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Emit a non-final transcription at most once per &lt;code&gt;transcribe_not_final_period_seconds&lt;/code&gt; of audio.
+       * Defaults to false: a non-final transcription after every processed audio chunk whose text changed.
+       * </pre>
+       *
+       * <code>bool apply_transcribe_not_final_period = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyTranscribeNotFinalPeriod() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        applyTranscribeNotFinalPeriod_ = false;
+        onChanged();
+        return this;
+      }
+
+      private float requestTimeoutSeconds_ ;
+      /**
+       * <pre>
+       * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+       * sequence (fallback to the offline model). Must be positive. Unset: 10.
+       * </pre>
+       *
+       * <code>optional float request_timeout_seconds = 13;</code>
+       * @return Whether the requestTimeoutSeconds field is set.
+       */
+      @java.lang.Override
+      public boolean hasRequestTimeoutSeconds() {
+        return ((bitField0_ & 0x00001000) != 0);
+      }
+      /**
+       * <pre>
+       * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+       * sequence (fallback to the offline model). Must be positive. Unset: 10.
+       * </pre>
+       *
+       * <code>optional float request_timeout_seconds = 13;</code>
+       * @return The requestTimeoutSeconds.
+       */
+      @java.lang.Override
+      public float getRequestTimeoutSeconds() {
+        return requestTimeoutSeconds_;
+      }
+      /**
+       * <pre>
+       * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+       * sequence (fallback to the offline model). Must be positive. Unset: 10.
+       * </pre>
+       *
+       * <code>optional float request_timeout_seconds = 13;</code>
+       * @param value The requestTimeoutSeconds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRequestTimeoutSeconds(float value) {
+
+        requestTimeoutSeconds_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * Client timeout in seconds of one request to the streaming model; a timeout counts as a failure of the
+       * sequence (fallback to the offline model). Must be positive. Unset: 10.
+       * </pre>
+       *
+       * <code>optional float request_timeout_seconds = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRequestTimeoutSeconds() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        requestTimeoutSeconds_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      // @@protoc_insertion_point(builder_scope:ondewo.s2t.NemotronStreaming)
+    }
+
+    // @@protoc_insertion_point(class_scope:ondewo.s2t.NemotronStreaming)
+    private static final ondewo.s2t.SpeechToText.NemotronStreaming DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new ondewo.s2t.SpeechToText.NemotronStreaming();
+    }
+
+    public static ondewo.s2t.SpeechToText.NemotronStreaming getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<NemotronStreaming>
+        PARSER = new com.google.protobuf.AbstractParser<NemotronStreaming>() {
+      @java.lang.Override
+      public NemotronStreaming parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<NemotronStreaming> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<NemotronStreaming> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public ondewo.s2t.SpeechToText.NemotronStreaming getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface PtFilesOrBuilder extends
       // @@protoc_insertion_point(interface_extends:ondewo.s2t.PtFiles)
       com.google.protobuf.MessageOrBuilder {
@@ -55341,7 +63040,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return Whether the turnDetectionSystemPrompt field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionSystemPrompt();
@@ -55354,7 +63053,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return The turnDetectionSystemPrompt.
      */
     @java.lang.Deprecated java.lang.String getTurnDetectionSystemPrompt();
@@ -55367,7 +63066,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return The bytes for turnDetectionSystemPrompt.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -55381,7 +63080,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return Whether the turnDetectionUserPrompt field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionUserPrompt();
@@ -55393,7 +63092,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return The turnDetectionUserPrompt.
      */
     @java.lang.Deprecated java.lang.String getTurnDetectionUserPrompt();
@@ -55405,7 +63104,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return The bytes for turnDetectionUserPrompt.
      */
     @java.lang.Deprecated com.google.protobuf.ByteString
@@ -55425,7 +63124,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1243
+     *     See ondewo/s2t/speech-to-text.proto;l=1427
      * @return Whether the turnDetectionLlmOpenaiOptions field is set.
      */
     @java.lang.Deprecated boolean hasTurnDetectionLlmOpenaiOptions();
@@ -55443,7 +63142,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1243
+     *     See ondewo/s2t/speech-to-text.proto;l=1427
      * @return The turnDetectionLlmOpenaiOptions.
      */
     @java.lang.Deprecated ondewo.s2t.SpeechToText.OpenaiLlmOptions getTurnDetectionLlmOpenaiOptions();
@@ -55854,7 +63553,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return Whether the turnDetectionSystemPrompt field is set.
      */
     @java.lang.Override
@@ -55870,7 +63569,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return The turnDetectionSystemPrompt.
      */
     @java.lang.Override
@@ -55895,7 +63594,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1229
+     *     See ondewo/s2t/speech-to-text.proto;l=1413
      * @return The bytes for turnDetectionSystemPrompt.
      */
     @java.lang.Override
@@ -55924,7 +63623,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return Whether the turnDetectionUserPrompt field is set.
      */
     @java.lang.Override
@@ -55939,7 +63638,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return The turnDetectionUserPrompt.
      */
     @java.lang.Override
@@ -55963,7 +63662,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1233
+     *     See ondewo/s2t/speech-to-text.proto;l=1417
      * @return The bytes for turnDetectionUserPrompt.
      */
     @java.lang.Override
@@ -55997,7 +63696,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1243
+     *     See ondewo/s2t/speech-to-text.proto;l=1427
      * @return Whether the turnDetectionLlmOpenaiOptions field is set.
      */
     @java.lang.Override
@@ -56018,7 +63717,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
      *
      * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
      * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-     *     See ondewo/s2t/speech-to-text.proto;l=1243
+     *     See ondewo/s2t/speech-to-text.proto;l=1427
      * @return The turnDetectionLlmOpenaiOptions.
      */
     @java.lang.Override
@@ -57209,7 +64908,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @return Whether the turnDetectionSystemPrompt field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionSystemPrompt() {
@@ -57224,7 +64923,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @return The turnDetectionSystemPrompt.
        */
       @java.lang.Deprecated public java.lang.String getTurnDetectionSystemPrompt() {
@@ -57248,7 +64947,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @return The bytes for turnDetectionSystemPrompt.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -57273,7 +64972,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @param value The turnDetectionSystemPrompt to set.
        * @return This builder for chaining.
        */
@@ -57294,7 +64993,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearTurnDetectionSystemPrompt() {
@@ -57312,7 +65011,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_system_prompt = 3 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_system_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1229
+       *     See ondewo/s2t/speech-to-text.proto;l=1413
        * @param value The bytes for turnDetectionSystemPrompt to set.
        * @return This builder for chaining.
        */
@@ -57335,7 +65034,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @return Whether the turnDetectionUserPrompt field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionUserPrompt() {
@@ -57349,7 +65048,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @return The turnDetectionUserPrompt.
        */
       @java.lang.Deprecated public java.lang.String getTurnDetectionUserPrompt() {
@@ -57372,7 +65071,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @return The bytes for turnDetectionUserPrompt.
        */
       @java.lang.Deprecated public com.google.protobuf.ByteString
@@ -57396,7 +65095,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @param value The turnDetectionUserPrompt to set.
        * @return This builder for chaining.
        */
@@ -57416,7 +65115,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @return This builder for chaining.
        */
       @java.lang.Deprecated public Builder clearTurnDetectionUserPrompt() {
@@ -57433,7 +65132,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional string turn_detection_user_prompt = 4 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_user_prompt is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1233
+       *     See ondewo/s2t/speech-to-text.proto;l=1417
        * @param value The bytes for turnDetectionUserPrompt to set.
        * @return This builder for chaining.
        */
@@ -57464,7 +65163,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1243
+       *     See ondewo/s2t/speech-to-text.proto;l=1427
        * @return Whether the turnDetectionLlmOpenaiOptions field is set.
        */
       @java.lang.Deprecated public boolean hasTurnDetectionLlmOpenaiOptions() {
@@ -57484,7 +65183,7 @@ public final class SpeechToText extends com.google.protobuf.GeneratedFile {
        *
        * <code>optional .ondewo.s2t.OpenaiLlmOptions turn_detection_llm_openai_options = 5 [deprecated = true];</code>
        * @deprecated ondewo.s2t.TurnDetectionOptions.turn_detection_llm_openai_options is deprecated.
-       *     See ondewo/s2t/speech-to-text.proto;l=1243
+       *     See ondewo/s2t/speech-to-text.proto;l=1427
        * @return The turnDetectionLlmOpenaiOptions.
        */
       @java.lang.Deprecated public ondewo.s2t.SpeechToText.OpenaiLlmOptions getTurnDetectionLlmOpenaiOptions() {
@@ -102242,6 +109941,21 @@ java.lang.String defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ondewo_s2t_TranscribeFileResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ondewo_s2t_ProcessingMetrics_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ondewo_s2t_ProcessingMetrics_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ondewo_s2t_ProcessingStep_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ondewo_s2t_ProcessingStep_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_ondewo_s2t_S2tPipelineId_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -102346,6 +110060,11 @@ java.lang.String defaultValue) {
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ondewo_s2t_Parakeet_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ondewo_s2t_NemotronStreaming_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ondewo_s2t_NemotronStreaming_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_ondewo_s2t_PtFiles_descriptor;
   private static final 
@@ -102567,7 +110286,7 @@ java.lang.String defaultValue) {
     java.lang.String[] descriptorData = {
       "\n\037ondewo/s2t/speech-to-text.proto\022\nondew" +
       "o.s2t\032\033google/protobuf/empty.proto\032\034goog" +
-      "le/protobuf/struct.proto\"\353\005\n\027TranscribeR" +
+      "le/protobuf/struct.proto\"\325\006\n\027TranscribeR" +
       "equestConfig\022\027\n\017s2t_pipeline_id\030\001 \001(\t\022&\n" +
       "\010decoding\030\002 \001(\0162\024.ondewo.s2t.Decoding\022\035\n" +
       "\023language_model_name\030\003 \001(\tH\000\022<\n\017post_pro" +
@@ -102575,549 +110294,585 @@ java.lang.String defaultValue) {
       "gOptionsH\001\022D\n\023utterance_detection\030\005 \001(\0132" +
       "%.ondewo.s2t.UtteranceDetectionOptionsH\002" +
       "\022(\n\010pyannote\030\006 \001(\0132\024.ondewo.s2t.Pyannote" +
-      "H\003\022@\n\016return_options\030\010 \001(\0132&.ondewo.s2t." +
-      "TranscriptionReturnOptionsH\004\022\025\n\010language" +
-      "\030\t \001(\tH\005\210\001\001\022\021\n\004task\030\n \001(\tH\006\210\001\001\0228\n\022s2t_se" +
-      "rvice_config\030\013 \001(\0132\027.google.protobuf.Str" +
-      "uctH\007\210\001\001\022J\n\031s2t_cloud_provider_config\030\014 " +
-      "\001(\0132\".ondewo.s2t.S2tCloudProviderConfigH" +
-      "\010\210\001\001B\033\n\031oneof_language_model_nameB\027\n\025one" +
-      "of_post_processingB\033\n\031oneof_utterance_de" +
-      "tectionB\032\n\030voice_activity_detectionB\026\n\024o" +
-      "neof_return_optionsB\013\n\t_languageB\007\n\005_tas" +
-      "kB\025\n\023_s2t_service_configB\034\n\032_s2t_cloud_p" +
-      "rovider_config\"\237\004\n\026S2tCloudProviderConfi" +
-      "g\022W\n s2t_cloud_provider_config_amazon\030\001 " +
-      "\001(\0132(.ondewo.s2t.S2tCloudProviderConfigA" +
-      "mazonH\000\210\001\001\022[\n\"s2t_cloud_provider_config_" +
-      "deepgram\030\002 \001(\0132*.ondewo.s2t.S2tCloudProv" +
-      "iderConfigDeepgramH\001\210\001\001\022W\n s2t_cloud_pro" +
-      "vider_config_google\030\003 \001(\0132(.ondewo.s2t.S" +
-      "2tCloudProviderConfigGoogleH\002\210\001\001\022]\n#s2t_" +
-      "cloud_provider_config_microsoft\030\004 \001(\0132+." +
-      "ondewo.s2t.S2tCloudProviderConfigMicroso" +
-      "ftH\003\210\001\001B#\n!_s2t_cloud_provider_config_am" +
-      "azonB%\n#_s2t_cloud_provider_config_deepg" +
-      "ramB#\n!_s2t_cloud_provider_config_google" +
-      "B&\n$_s2t_cloud_provider_config_microsoft" +
-      "\"\254\002\n\034S2tCloudProviderConfigAmazon\0221\n$ena" +
-      "ble_partial_results_stabilization\030\001 \001(\010H" +
-      "\000\210\001\001\022&\n\031partial_results_stability\030\002 \001(\tH" +
-      "\001\210\001\001\022 \n\023language_model_name\030\003 \001(\tH\002\210\001\001\022\034" +
-      "\n\017vocabulary_name\030\004 \001(\tH\003\210\001\001B\'\n%_enable_" +
-      "partial_results_stabilizationB\034\n\032_partia" +
-      "l_results_stabilityB\026\n\024_language_model_n" +
-      "ameB\022\n\020_vocabulary_name\"\350\001\n\036S2tCloudProv" +
-      "iderConfigDeepgram\022\026\n\tpunctuate\030\001 \001(\010H\000\210" +
-      "\001\001\022\031\n\014smart_format\030\002 \001(\010H\001\210\001\001\022\025\n\010numeral" +
-      "s\030\003 \001(\010H\002\210\001\001\022\031\n\014measurements\030\004 \001(\010H\003\210\001\001\022" +
-      "\026\n\tdictation\030\005 \001(\010H\004\210\001\001B\014\n\n_punctuateB\017\n" +
-      "\r_smart_formatB\013\n\t_numeralsB\017\n\r_measurem" +
-      "entsB\014\n\n_dictation\"\346\002\n\034S2tCloudProviderC" +
-      "onfigGoogle\022)\n\034enable_automatic_punctuat" +
-      "ion\030\001 \001(\010H\000\210\001\001\022%\n\030enable_word_time_offse" +
-      "ts\030\002 \001(\010H\001\210\001\001\022#\n\026enable_word_confidence\030" +
-      "\003 \001(\010H\002\210\001\001\022%\n\030transcript_normalization\030\004" +
-      " \001(\010H\003\210\001\001\022\035\n\020max_alternatives\030\005 \001(\005H\004\210\001\001" +
-      "B\037\n\035_enable_automatic_punctuationB\033\n\031_en" +
-      "able_word_time_offsetsB\031\n\027_enable_word_c" +
-      "onfidenceB\033\n\031_transcript_normalizationB\023" +
-      "\n\021_max_alternatives\"\261\001\n\037S2tCloudProvider" +
-      "ConfigMicrosoft\022\'\n\032use_fast_transcriptio" +
-      "n_api\030\001 \001(\010H\000\210\001\001\022\'\n\032use_detailed_output_" +
-      "format\030\002 \001(\010H\001\210\001\001B\035\n\033_use_fast_transcrip" +
-      "tion_apiB\035\n\033_use_detailed_output_format\"" +
-      "\366\002\n\032TranscriptionReturnOptions\022\036\n\026return" +
-      "_start_of_speech\030\001 \001(\010\022\024\n\014return_audio\030\002" +
-      " \001(\010\022\037\n\027return_confidence_score\030\003 \001(\010\022)\n" +
-      "!return_alternative_transcriptions\030\004 \001(\010" +
-      "\022,\n$return_alternative_transcriptions_nr" +
-      "\030\005 \001(\005\022 \n\030return_alternative_words\030\006 \001(\010" +
-      "\022#\n\033return_alternative_words_nr\030\007 \001(\005\022\032\n" +
-      "\022return_word_timing\030\010 \001(\010\022&\n\036return_end_" +
-      "of_speech_candidate\030\t \001(\010\022\035\n\025return_turn" +
-      "_decisions\030\n \001(\010\"\337\002\n\031UtteranceDetectionO" +
-      "ptions\022\036\n\024transcribe_not_final\030\001 \001(\010H\000\022\032" +
-      "\n\022next_chunk_timeout\030\002 \001(\002\022:\n\016turn_detec" +
-      "tion\030\003 \001(\0132 .ondewo.s2t.TurnDetectionOpt" +
-      "ionsH\001\022!\n\024min_audio_chunk_size\030\004 \001(\003H\002\210\001" +
-      "\001\0220\n#transcribe_not_final_period_seconds" +
-      "\030\005 \001(\002H\003\210\001\001B\034\n\032oneof_transcribe_not_fina" +
-      "lB\026\n\024oneof_turn_detectionB\027\n\025_min_audio_" +
-      "chunk_sizeB&\n$_transcribe_not_final_peri" +
-      "od_seconds\"\220\001\n\025PostProcessingOptions\022\033\n\023" +
-      "spelling_correction\030\001 \001(\010\022\021\n\tnormalize\030\002" +
-      " \001(\010\022*\n\006config\030\003 \001(\0132\032.ondewo.s2t.PostPr" +
-      "ocessing\022\033\n\023llm_post_processing\030\004 \001(\010\"\243\001" +
-      "\n\rTranscription\022\025\n\rtranscription\030\001 \001(\t\022\030" +
-      "\n\020confidence_score\030\002 \001(\002\022%\n\005words\030\003 \003(\0132" +
-      "\026.ondewo.s2t.WordDetail\022:\n\014alternatives\030" +
-      "\004 \003(\0132$.ondewo.s2t.TranscriptionAlternat" +
-      "ive\"i\n\030TranscriptionAlternative\022\022\n\ntrans" +
-      "cript\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\022%\n\005words" +
-      "\030\003 \003(\0132\026.ondewo.s2t.WordDetail\"\214\001\n\nWordD" +
-      "etail\022\022\n\nstart_time\030\001 \001(\002\022\020\n\010end_time\030\002 " +
-      "\001(\002\022\014\n\004word\030\003 \001(\t\022\022\n\nconfidence\030\004 \001(\002\0226\n" +
-      "\021word_alternatives\030\005 \003(\0132\033.ondewo.s2t.Wo" +
-      "rdAlternative\"3\n\017WordAlternative\022\014\n\004word" +
-      "\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\"\216\001\n\027Transcrib" +
-      "eStreamRequest\022\023\n\013audio_chunk\030\001 \001(\014\022\025\n\re" +
-      "nd_of_stream\030\002 \001(\010\0223\n\006config\030\003 \001(\0132#.ond" +
-      "ewo.s2t.TranscribeRequestConfig\022\022\n\nmute_" +
-      "audio\030\004 \001(\010\"\325\002\n\030TranscribeStreamResponse" +
-      "\0221\n\016transcriptions\030\001 \003(\0132\031.ondewo.s2t.Tr" +
-      "anscription\022\014\n\004time\030\002 \001(\002\022\r\n\005final\030\003 \001(\010" +
-      "\022\024\n\014return_audio\030\004 \001(\010\022\r\n\005audio\030\005 \001(\014\022\027\n" +
-      "\017utterance_start\030\006 \001(\010\022\022\n\naudio_uuid\030\007 \001" +
-      "(\t\022\037\n\027end_of_speech_candidate\030\t \001(\010\022/\n\rt" +
-      "urn_decision\030\n \001(\0132\030.ondewo.s2t.TurnDeci" +
-      "sion\0225\n\006config\030\010 \001(\0132#.ondewo.s2t.Transc" +
-      "ribeRequestConfigH\000B\016\n\014oneof_config\"\334\006\n\014" +
-      "TurnDecision\0221\n\007outcome\030\001 \001(\0162 .ondewo.s" +
-      "2t.TurnDecision.Outcome\022<\n\rturn_detector" +
-      "\030\002 \001(\0162%.ondewo.s2t.TurnDecision.TurnDet" +
-      "ector\022$\n\027end_of_turn_probability\030\003 \001(\002H\000" +
-      "\210\001\001\022.\n!end_of_turn_probability_threshold" +
-      "\030\004 \001(\002H\001\210\001\001\022\027\n\017silence_seconds\030\005 \001(\002\"\316\002\n" +
-      "\007Outcome\022\027\n\023OUTCOME_UNSPECIFIED\020\000\022\030\n\024OUT" +
-      "COME_NOT_FINISHED\020\001\022\026\n\022OUTCOME_NO_VERDIC" +
-      "T\020\002\022\033\n\027OUTCOME_DICTATION_GUARD\020\003\022\032\n\026OUTC" +
-      "OME_HOLD_UNCERTAIN\020\004\022\032\n\026OUTCOME_HOLD_MIN" +
-      "_DELAY\020\005\022\024\n\020OUTCOME_FINISHED\020\006\022\030\n\024OUTCOM" +
-      "E_HOLD_ELAPSED\020\007\022\031\n\025OUTCOME_SILENCE_LIMI" +
-      "T\020\010\022\031\n\025OUTCOME_END_OF_SPEECH\020\t\022\"\n\036OUTCOM" +
-      "E_MAX_UTTERANCE_DURATION\020\n\022\031\n\025OUTCOME_EN" +
-      "D_OF_STREAM\020\013\"\330\001\n\014TurnDetector\022\035\n\031TURN_D" +
-      "ETECTOR_UNSPECIFIED\020\000\022\032\n\026TURN_DETECTOR_C" +
-      "HAT_LLM\020\001\022&\n\"TURN_DETECTOR_END_OF_UTTERA" +
-      "NCE_LLM\020\002\022\033\n\027TURN_DETECTOR_ONDEWO_DE\020\003\022\"" +
-      "\n\036TURN_DETECTOR_ONDEWO_DE_FUSION\020\004\022$\n TU" +
-      "RN_DETECTOR_PIPECAT_SMART_TURN\020\005B\032\n\030_end" +
-      "_of_turn_probabilityB$\n\"_end_of_turn_pro" +
-      "bability_threshold\"`\n\025TranscribeFileRequ" +
-      "est\022\022\n\naudio_file\030\001 \001(\014\0223\n\006config\030\002 \001(\0132" +
-      "#.ondewo.s2t.TranscribeRequestConfig\"m\n\026" +
-      "TranscribeFileResponse\0221\n\016transcriptions" +
-      "\030\001 \003(\0132\031.ondewo.s2t.Transcription\022\014\n\004tim" +
-      "e\030\002 \001(\002\022\022\n\naudio_uuid\030\003 \001(\t\"\033\n\rS2tPipeli" +
-      "neId\022\n\n\002id\030\001 \001(\t\"o\n\027ListS2tPipelinesRequ" +
-      "est\022\021\n\tlanguages\030\001 \003(\t\022\027\n\017pipeline_owner" +
-      "s\030\002 \003(\t\022\017\n\007domains\030\003 \003(\t\022\027\n\017registered_o" +
-      "nly\030\004 \001(\010\"S\n\030ListS2tPipelinesResponse\0227\n" +
-      "\020pipeline_configs\030\001 \003(\0132\035.ondewo.s2t.Spe" +
-      "ech2TextConfig\"C\n\027ListS2tLanguagesReques" +
-      "t\022\017\n\007domains\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 " +
-      "\003(\t\"-\n\030ListS2tLanguagesResponse\022\021\n\tlangu" +
-      "ages\030\001 \003(\t\"C\n\025ListS2tDomainsRequest\022\021\n\tl" +
-      "anguages\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 \003(\t\"" +
-      ")\n\026ListS2tDomainsResponse\022\017\n\007domains\030\001 \003" +
-      "(\t\",\n\031S2tGetServiceInfoResponse\022\017\n\007versi" +
-      "on\030\001 \001(\t\"\345\002\n\021Speech2TextConfig\022\n\n\002id\030\001 \001" +
-      "(\t\022/\n\013description\030\002 \001(\0132\032.ondewo.s2t.S2t" +
-      "Description\022\016\n\006active\030\003 \001(\010\022+\n\tinference" +
-      "\030\004 \001(\0132\030.ondewo.s2t.S2tInference\0225\n\020stre" +
-      "aming_server\030\005 \001(\0132\033.ondewo.s2t.Streamin" +
-      "gServer\022D\n\030voice_activity_detection\030\006 \001(" +
-      "\0132\".ondewo.s2t.VoiceActivityDetection\0223\n" +
-      "\017post_processing\030\007 \001(\0132\032.ondewo.s2t.Post" +
-      "Processing\022$\n\007logging\030\010 \001(\0132\023.ondewo.s2t" +
-      ".Logging\"\\\n\016S2tDescription\022\020\n\010language\030\001" +
-      " \001(\t\022\026\n\016pipeline_owner\030\002 \001(\t\022\016\n\006domain\030\003" +
-      " \001(\t\022\020\n\010comments\030\004 \001(\t\"\261\001\n\014S2tInference\022" +
-      "3\n\017acoustic_models\030\001 \001(\0132\032.ondewo.s2t.Ac" +
-      "ousticModels\0223\n\017language_models\030\002 \001(\0132\032." +
-      "ondewo.s2t.LanguageModels\0227\n\021inference_b" +
-      "ackend\030\003 \001(\0162\034.ondewo.s2t.InferenceBacke" +
-      "nd\"\226\004\n\016AcousticModels\022\014\n\004type\030\001 \001(\t\022$\n\007w" +
-      "av2vec\030\002 \001(\0132\023.ondewo.s2t.Wav2Vec\0221\n\016wav" +
-      "2vec_triton\030\003 \001(\0132\031.ondewo.s2t.Wav2VecTr" +
-      "iton\022$\n\007whisper\030\004 \001(\0132\023.ondewo.s2t.Whisp" +
-      "er\0221\n\016whisper_triton\030\005 \001(\0132\031.ondewo.s2t." +
-      "WhisperTriton\022C\n\030s2t_cloud_service_amazo" +
-      "n\030\006 \001(\0132!.ondewo.s2t.S2tCloudServiceAmaz" +
-      "on\022G\n\032s2t_cloud_service_deepgram\030\007 \001(\0132#" +
-      ".ondewo.s2t.S2tCloudServiceDeepgram\022C\n\030s" +
-      "2t_cloud_service_google\030\010 \001(\0132!.ondewo.s" +
-      "2t.S2tCloudServiceGoogle\022I\n\033s2t_cloud_se" +
-      "rvice_microsoft\030\t \001(\0132$.ondewo.s2t.S2tCl" +
-      "oudServiceMicrosoft\022&\n\010parakeet\030\n \001(\0132\024." +
-      "ondewo.s2t.Parakeet\"\315\001\n\025S2tCloudServiceA" +
-      "mazon\022\020\n\010language\030\001 \001(\t\022\033\n\023streaming_ava" +
-      "ilable\030\002 \001(\010\022,\n$enable_partial_results_s" +
-      "tabilization\030\003 \001(\010\022!\n\031partial_results_st" +
-      "ability\030\004 \001(\t\022\033\n\023language_model_name\030\005 \001" +
-      "(\t\022\027\n\017vocabulary_name\030\006 \001(\t\"\243\001\n\027S2tCloud" +
-      "ServiceDeepgram\022\022\n\nmodel_name\030\001 \001(\t\022\020\n\010l" +
-      "anguage\030\002 \001(\t\022\021\n\tpunctuate\030\003 \001(\010\022\024\n\014smar" +
-      "t_format\030\004 \001(\010\022\020\n\010numerals\030\005 \001(\010\022\024\n\014meas" +
-      "urements\030\006 \001(\010\022\021\n\tdictation\030\007 \001(\010\"\341\001\n\025S2" +
-      "tCloudServiceGoogle\022\022\n\nmodel_name\030\001 \001(\t\022" +
-      "\020\n\010language\030\002 \001(\t\022$\n\034enable_automatic_pu" +
-      "nctuation\030\003 \001(\010\022 \n\030enable_word_time_offs" +
-      "ets\030\004 \001(\010\022\036\n\026enable_word_confidence\030\005 \001(" +
-      "\010\022 \n\030transcript_normalization\030\006 \001(\010\022\030\n\020m" +
-      "ax_alternatives\030\007 \001(\005\"t\n\030S2tCloudService" +
-      "Microsoft\022\020\n\010language\030\001 \001(\t\022\"\n\032use_fast_" +
-      "transcription_api\030\002 \001(\010\022\"\n\032use_detailed_" +
-      "output_format\030\003 \001(\010\"N\n\007Whisper\022\022\n\nmodel_" +
-      "path\030\001 \001(\t\022\017\n\007use_gpu\030\002 \001(\010\022\020\n\010language\030" +
-      "\003 \001(\t\022\014\n\004task\030\004 \001(\t\"\326\001\n\rWhisperTriton\022\026\n" +
-      "\016processor_path\030\001 \001(\t\022\031\n\021triton_model_na" +
-      "me\030\002 \001(\t\022\034\n\024triton_model_version\030\003 \001(\t\022\034" +
-      "\n\024check_status_timeout\030\004 \001(\003\022\020\n\010language" +
-      "\030\005 \001(\t\022\014\n\004task\030\006 \001(\t\022\032\n\022triton_server_ho" +
-      "st\030\007 \001(\t\022\032\n\022triton_server_port\030\010 \001(\003\".\n\007" +
-      "Wav2Vec\022\022\n\nmodel_path\030\001 \001(\t\022\017\n\007use_gpu\030\002" +
-      " \001(\010\"\266\001\n\rWav2VecTriton\022\026\n\016processor_path" +
-      "\030\001 \001(\t\022\031\n\021triton_model_name\030\002 \001(\t\022\034\n\024tri" +
-      "ton_model_version\030\003 \001(\t\022\034\n\024check_status_" +
-      "timeout\030\004 \001(\003\022\032\n\022triton_server_host\030\005 \001(" +
-      "\t\022\032\n\022triton_server_port\030\006 \001(\003\"\231\001\n\010Parake" +
-      "et\022\031\n\021triton_model_name\030\001 \001(\t\022\034\n\024triton_" +
-      "model_version\030\002 \001(\t\022\034\n\024check_status_time" +
-      "out\030\003 \001(\003\022\032\n\022triton_server_host\030\004 \001(\t\022\032\n" +
-      "\022triton_server_port\030\005 \001(\003\"%\n\007PtFiles\022\014\n\004" +
-      "path\030\001 \001(\t\022\014\n\004step\030\002 \001(\t\"\030\n\010CkptFile\022\014\n\004" +
-      "path\030\001 \001(\t\"\210\001\n\016LanguageModels\022\014\n\004path\030\001 " +
-      "\001(\t\022\021\n\tbeam_size\030\002 \001(\003\022\022\n\ndefault_lm\030\003 \001" +
-      "(\t\022 \n\030beam_search_scorer_alpha\030\004 \001(\002\022\037\n\027" +
-      "beam_search_scorer_beta\030\005 \001(\002\"\221\001\n\017Stream" +
-      "ingServer\022\014\n\004host\030\001 \001(\t\022\014\n\004port\030\002 \001(\003\022\024\n" +
-      "\014output_style\030\003 \001(\t\022L\n\034streaming_speech_" +
-      "recognition\030\004 \001(\0132&.ondewo.s2t.Streaming" +
-      "SpeechRecognition\"\326\002\n\032StreamingSpeechRec" +
-      "ognition\022!\n\024transcribe_not_final\030\001 \001(\010H\000" +
-      "\210\001\001\022\027\n\017decoding_method\030\002 \001(\t\022\025\n\rsampling" +
-      "_rate\030\003 \001(\003\022\034\n\024min_audio_chunk_size\030\004 \001(" +
-      "\003\022\032\n\022next_chunk_timeout\030\005 \001(\002\0228\n\016turn_de" +
-      "tection\030\006 \001(\0132 .ondewo.s2t.TurnDetection" +
-      "Options\0220\n#transcribe_not_final_period_s" +
-      "econds\030\007 \001(\002H\001\210\001\001B\027\n\025_transcribe_not_fin" +
-      "alB&\n$_transcribe_not_final_period_secon" +
-      "ds\"\335\010\n\024TurnDetectionOptions\022\023\n\006active\030\001 " +
-      "\001(\010H\001\210\001\001\022&\n\031full_utterance_deployment\030\002 " +
-      "\001(\010H\002\210\001\001\022-\n\034turn_detection_system_prompt" +
-      "\030\003 \001(\tB\002\030\001H\003\210\001\001\022+\n\032turn_detection_user_p" +
-      "rompt\030\004 \001(\tB\002\030\001H\004\210\001\001\022P\n!turn_detection_l" +
-      "lm_openai_options\030\005 \001(\0132\034.ondewo.s2t.Ope" +
-      "naiLlmOptionsB\002\030\001H\005\210\001\001\022+\n\036incomplete_max" +
-      "_silence_seconds\030\006 \001(\002H\006\210\001\001\022^\n#turn_dete" +
-      "ction_conversation_context\030\007 \001(\0132,.ondew" +
-      "o.s2t.TurnDetectionConversationContextH\007" +
-      "\210\001\001\022R\n\037turn_detection_chat_llm_options\030\010" +
-      " \001(\0132\'.ondewo.s2t.TurnDetectionChatLlmOp" +
-      "tionsH\000\022h\n+turn_detection_end_of_utteran" +
-      "ce_llm_options\030\t \001(\01321.ondewo.s2t.TurnDe" +
-      "tectionEndOfUtteranceLlmOptionsH\000\022T\n tur" +
-      "n_detection_ondewo_de_options\030\n \001(\0132(.on" +
-      "dewo.s2t.TurnDetectionOndewoDeOptionsH\000\022" +
-      "a\n\'turn_detection_ondewo_de_fusion_optio" +
-      "ns\030\013 \001(\0132..ondewo.s2t.TurnDetectionOndew" +
-      "oDeFusionOptionsH\000\022e\n)turn_detection_pip" +
-      "ecat_smart_turn_options\030\014 \001(\01320.ondewo.s" +
-      "2t.TurnDetectionPipecatSmartTurnOptionsH" +
-      "\000B\025\n\023oneof_turn_detectorB\t\n\007_activeB\034\n\032_" +
-      "full_utterance_deploymentB\037\n\035_turn_detec" +
-      "tion_system_promptB\035\n\033_turn_detection_us" +
-      "er_promptB$\n\"_turn_detection_llm_openai_" +
-      "optionsB!\n\037_incomplete_max_silence_secon" +
-      "dsB&\n$_turn_detection_conversation_conte" +
-      "xt\"\313\001\n\033TurnDetectionChatLlmOptions\022=\n\022op" +
-      "enai_llm_options\030\001 \001(\0132\034.ondewo.s2t.Open" +
-      "aiLlmOptionsH\000\210\001\001\022\032\n\rsystem_prompt\030\002 \001(\t" +
-      "H\001\210\001\001\022\030\n\013user_prompt\030\003 \001(\tH\002\210\001\001B\025\n\023_open" +
-      "ai_llm_optionsB\020\n\016_system_promptB\016\n\014_use" +
-      "r_prompt\"\255\003\n%TurnDetectionEndOfUtterance" +
-      "LlmOptions\022=\n\022openai_llm_options\030\001 \001(\0132\034" +
-      ".ondewo.s2t.OpenaiLlmOptionsH\000\210\001\001\022.\n!end" +
-      "_of_turn_probability_threshold\030\002 \001(\002H\001\210\001" +
-      "\001\022J\n\031turn_detection_hold_bands\030\003 \001(\0132\".o" +
-      "ndewo.s2t.TurnDetectionHoldBandsH\002\210\001\001\022 \n" +
-      "\023uncertain_min_words\030\004 \001(\rH\003\210\001\001\022\036\n\021exact" +
-      "_probability\030\005 \001(\010H\004\210\001\001B\025\n\023_openai_llm_o" +
-      "ptionsB$\n\"_end_of_turn_probability_thres" +
-      "holdB\034\n\032_turn_detection_hold_bandsB\026\n\024_u" +
-      "ncertain_min_wordsB\024\n\022_exact_probability" +
-      "\"\312\001\n\034TurnDetectionOndewoDeOptions\022=\n\022ope" +
-      "nai_llm_options\030\001 \001(\0132\034.ondewo.s2t.Opena" +
-      "iLlmOptionsH\000\210\001\001\022.\n!end_of_turn_probabil" +
-      "ity_threshold\030\002 \001(\002H\001\210\001\001B\025\n\023_openai_llm_" +
-      "optionsB$\n\"_end_of_turn_probability_thre" +
-      "shold\"\320\001\n\"TurnDetectionOndewoDeFusionOpt" +
-      "ions\022=\n\022openai_llm_options\030\001 \001(\0132\034.ondew" +
-      "o.s2t.OpenaiLlmOptionsH\000\210\001\001\022.\n!end_of_tu" +
-      "rn_probability_threshold\030\002 \001(\002H\001\210\001\001B\025\n\023_" +
-      "openai_llm_optionsB$\n\"_end_of_turn_proba" +
-      "bility_threshold\"\374\002\n$TurnDetectionPipeca" +
-      "tSmartTurnOptions\022\027\n\nmodel_name\030\001 \001(\tH\000\210" +
-      "\001\001\022\037\n\022triton_server_host\030\002 \001(\tH\001\210\001\001\022\037\n\022t" +
-      "riton_server_port\030\003 \001(\003H\002\210\001\001\022\036\n\021max_audi" +
-      "o_seconds\030\004 \001(\002H\003\210\001\001\022\034\n\017timeout_seconds\030" +
-      "\005 \001(\002H\004\210\001\001\022.\n!end_of_turn_probability_th" +
-      "reshold\030\006 \001(\002H\005\210\001\001B\r\n\013_model_nameB\025\n\023_tr" +
-      "iton_server_hostB\025\n\023_triton_server_portB" +
-      "\024\n\022_max_audio_secondsB\022\n\020_timeout_second" +
-      "sB$\n\"_end_of_turn_probability_threshold\"" +
-      "n\n TurnDetectionConversationContext\022J\n\034t" +
-      "urn_detection_context_turns\030\001 \003(\0132$.onde" +
-      "wo.s2t.TurnDetectionContextTurn\"\242\001\n\030Turn" +
-      "DetectionContextTurn\0227\n\004role\030\001 \001(\0162).ond" +
-      "ewo.s2t.TurnDetectionContextTurn.Role\022\014\n" +
-      "\004text\030\002 \001(\t\"?\n\004Role\022\024\n\020ROLE_UNSPECIFIED\020" +
-      "\000\022\r\n\tROLE_USER\020\001\022\022\n\016ROLE_ASSISTANT\020\002\"^\n\026" +
-      "TurnDetectionHoldBands\022D\n\031turn_detection" +
-      "_hold_bands\030\001 \003(\0132!.ondewo.s2t.TurnDetec" +
-      "tionHoldBand\"O\n\025TurnDetectionHoldBand\022\031\n" +
-      "\021upper_probability\030\001 \001(\002\022\033\n\023max_silence_" +
-      "seconds\030\002 \001(\002\"\336\r\n\020OpenaiLlmOptions\022\024\n\007ap" +
-      "i_key\030\001 \001(\tH\000\210\001\001\022\031\n\014organization\030\002 \001(\tH\001" +
-      "\210\001\001\022\024\n\007project\030\003 \001(\tH\002\210\001\001\022\033\n\016webhook_sec" +
-      "ret\030\004 \001(\tH\003\210\001\001\022\025\n\010base_url\030\005 \001(\tH\004\210\001\001\022\037\n" +
-      "\022websocket_base_url\030\006 \001(\tH\005\210\001\001\022\024\n\007timeou" +
-      "t\030\007 \001(\002H\006\210\001\001\022\030\n\013max_retries\030\010 \001(\005H\007\210\001\001\022I" +
-      "\n\017default_headers\030\t \003(\01320.ondewo.s2t.Ope" +
-      "naiLlmOptions.DefaultHeadersEntry\0223\n\rdef" +
-      "ault_query\030\n \001(\0132\027.google.protobuf.Struc" +
-      "tH\010\210\001\001\022\'\n\032strict_response_validation\030\013 \001" +
-      "(\010H\t\210\001\001\022\r\n\005model\030\014 \001(\t\022\036\n\021frequency_pena" +
-      "lty\030\r \001(\002H\n\210\001\001\022?\n\nlogit_bias\030\016 \003(\0132+.ond" +
-      "ewo.s2t.OpenaiLlmOptions.LogitBiasEntry\022" +
-      "\025\n\010logprobs\030\017 \001(\010H\013\210\001\001\022\"\n\025max_completion" +
-      "_tokens\030\020 \001(\005H\014\210\001\001\022\027\n\nmax_tokens\030\021 \001(\005H\r" +
-      "\210\001\001\022.\n\010metadata\030\022 \001(\0132\027.google.protobuf." +
-      "StructH\016\210\001\001\022\016\n\001n\030\023 \001(\005H\017\210\001\001\022\035\n\020presence_" +
-      "penalty\030\024 \001(\002H\020\210\001\001\022\035\n\020prompt_cache_key\030\025" +
-      " \001(\tH\021\210\001\001\022:\n\020reasoning_effort\030\026 \001(\0162\033.on" +
-      "dewo.s2t.ReasoningEffortH\022\210\001\001\022\021\n\004seed\030\027 " +
-      "\001(\003H\023\210\001\001\0222\n\014service_tier\030\030 \001(\0162\027.ondewo." +
-      "s2t.ServiceTierH\024\210\001\001\022\014\n\004stop\030\031 \003(\t\022\022\n\005st" +
-      "ore\030\032 \001(\010H\025\210\001\001\022\030\n\013temperature\030\033 \001(\002H\026\210\001\001" +
-      "\022\031\n\014top_logprobs\030\034 \001(\005H\027\210\001\001\022\022\n\005top_p\030\035 \001" +
-      "(\002H\030\210\001\001\022\021\n\004user\030\036 \001(\tH\031\210\001\001\022-\n\tverbosity\030" +
-      "\037 \001(\0162\025.ondewo.s2t.VerbosityH\032\210\001\001\0223\n\rext" +
-      "ra_headers\030  \001(\0132\027.google.protobuf.Struc" +
-      "tH\033\210\001\001\0221\n\013extra_query\030! \001(\0132\027.google.pro" +
-      "tobuf.StructH\034\210\001\001\0220\n\nextra_body\030\" \001(\0132\027." +
-      "google.protobuf.StructH\035\210\001\001\0325\n\023DefaultHe" +
-      "adersEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\002" +
-      "8\001\0320\n\016LogitBiasEntry\022\013\n\003key\030\001 \001(\t\022\r\n\005val" +
-      "ue\030\002 \001(\005:\0028\001B\n\n\010_api_keyB\017\n\r_organizatio" +
-      "nB\n\n\010_projectB\021\n\017_webhook_secretB\013\n\t_bas" +
-      "e_urlB\025\n\023_websocket_base_urlB\n\n\010_timeout" +
-      "B\016\n\014_max_retriesB\020\n\016_default_queryB\035\n\033_s" +
-      "trict_response_validationB\024\n\022_frequency_" +
-      "penaltyB\013\n\t_logprobsB\030\n\026_max_completion_" +
-      "tokensB\r\n\013_max_tokensB\013\n\t_metadataB\004\n\002_n" +
-      "B\023\n\021_presence_penaltyB\023\n\021_prompt_cache_k" +
-      "eyB\023\n\021_reasoning_effortB\007\n\005_seedB\017\n\r_ser" +
-      "vice_tierB\010\n\006_storeB\016\n\014_temperatureB\017\n\r_" +
-      "top_logprobsB\010\n\006_top_pB\007\n\005_userB\014\n\n_verb" +
-      "osityB\020\n\016_extra_headersB\016\n\014_extra_queryB" +
-      "\r\n\013_extra_body\"\222\002\n\026VoiceActivityDetectio" +
-      "n\022\016\n\006active\030\001 \001(\t\022\025\n\rsampling_rate\030\002 \001(\003" +
-      "\022&\n\010pyannote\030\003 \001(\0132\024.ondewo.s2t.Pyannote" +
-      "\022\"\n\006silero\030\004 \001(\0132\022.ondewo.s2t.Silero\022/\n\r" +
-      "wespeaker_tsd\030\005 \001(\0132\030.ondewo.s2t.Wespeak" +
-      "erTsd\022)\n\nvad_method\030\006 \001(\0162\025.ondewo.s2t.V" +
-      "adMethod\022)\n\ntsd_method\030\007 \001(\0162\025.ondewo.s2" +
-      "t.TsdMethod\"\241\001\n\010Pyannote\022\022\n\nmodel_name\030\001" +
-      " \001(\t\022\026\n\016min_audio_size\030\002 \001(\003\022\030\n\020min_dura" +
-      "tion_off\030\003 \001(\002\022\027\n\017min_duration_on\030\004 \001(\002\022" +
-      "\032\n\022triton_server_host\030\005 \001(\t\022\032\n\022triton_se" +
-      "rver_port\030\006 \001(\003\"\302\002\n\006Silero\022\022\n\nmodel_name" +
-      "\030\001 \001(\t\022\026\n\016min_audio_size\030\002 \001(\003\022\026\n\tthresh" +
-      "old\030\003 \001(\002H\000\210\001\001\022#\n\026min_speech_duration_ms" +
-      "\030\004 \001(\002H\001\210\001\001\022$\n\027min_silence_duration_ms\030\005" +
-      " \001(\002H\002\210\001\001\022\032\n\rspeech_pad_ms\030\006 \001(\002H\003\210\001\001\022\032\n" +
-      "\022triton_server_host\030\007 \001(\t\022\032\n\022triton_serv" +
-      "er_port\030\010 \001(\003B\014\n\n_thresholdB\031\n\027_min_spee" +
-      "ch_duration_msB\032\n\030_min_silence_duration_" +
-      "msB\020\n\016_speech_pad_ms\"\370\001\n\014WespeakerTsd\022\016\n" +
-      "\006active\030\001 \001(\010\022\022\n\nmodel_name\030\002 \001(\t\022\032\n\022tri" +
-      "ton_server_host\030\003 \001(\t\022\032\n\022triton_server_p" +
-      "ort\030\004 \001(\003\022!\n\024similarity_threshold\030\005 \001(\002H" +
-      "\000\210\001\001\022\035\n\020min_audio_length\030\006 \001(\002H\001\210\001\001\022\034\n\024r" +
-      "eference_max_length\030\007 \001(\002B\027\n\025_similarity" +
-      "_thresholdB\023\n\021_min_audio_length\"W\n\016PostP" +
-      "rocessing\022\020\n\010pipeline\030\001 \003(\t\0223\n\017post_proc" +
-      "essors\030\002 \001(\0132\032.ondewo.s2t.PostProcessors" +
-      "\"\255\001\n\016PostProcessors\022\'\n\tsym_spell\030\001 \001(\0132\024" +
-      ".ondewo.s2t.SymSpell\0223\n\rnormalization\030\002 " +
-      "\001(\0132\034.ondewo.s2t.S2tNormalization\022=\n\023llm" +
-      "_post_processing\030\003 \001(\0132 .ondewo.s2t.S2tL" +
-      "lmPostProcessing\"Z\n\010SymSpell\022\021\n\tdict_pat" +
-      "h\030\001 \001(\t\022$\n\034max_dictionary_edit_distance\030" +
-      "\002 \001(\003\022\025\n\rprefix_length\030\003 \001(\003\"6\n\020S2tNorma" +
-      "lization\022\020\n\010language\030\001 \001(\t\022\020\n\010pipeline\030\002" +
-      " \003(\t\"\211\016\n\024S2tLlmPostProcessing\022Q\n&s2t_llm" +
-      "_post_processing_openai_options\030\001 \001(\0132\034." +
-      "ondewo.s2t.OpenaiLlmOptionsH\000\210\001\001\0222\n%s2t_" +
-      "llm_post_processing_system_prompt\030\002 \001(\tH" +
-      "\001\210\001\001\0222\n%s2t_llm_post_processing_ending_p" +
-      "rompt\030\003 \001(\tH\002\210\001\001\022c\n&s2t_llm_post_process" +
-      "ing_casing_options\030\004 \001(\0132..ondewo.s2t.S2" +
-      "tLlmPostProcessingSubTaskOptionsH\003\210\001\001\022h\n" +
-      "+s2t_llm_post_processing_punctuation_opt" +
-      "ions\030\005 \001(\0132..ondewo.s2t.S2tLlmPostProces" +
-      "singSubTaskOptionsH\004\210\001\001\022p\n3s2t_llm_post_" +
-      "processing_spelling_correction_options\030\006" +
-      " \001(\0132..ondewo.s2t.S2tLlmPostProcessingSu" +
-      "bTaskOptionsH\005\210\001\001\022p\n3s2t_llm_post_proces" +
-      "sing_semantic_correction_options\030\007 \001(\0132." +
-      ".ondewo.s2t.S2tLlmPostProcessingSubTaskO",
-      "ptionsH\006\210\001\001\022l\n+s2t_llm_post_processing_t" +
-      "ranslation_options\030\010 \001(\01322.ondewo.s2t.S2" +
-      "tLlmPostProcessingTranslationOptionsH\007\210\001" +
-      "\001\022\177\n5s2t_llm_post_processing_inverse_nor" +
-      "malization_options\030\t \001(\0132;.ondewo.s2t.S2" +
-      "tLlmPostProcessingInverseNormalizationOp" +
-      "tionsH\010\210\001\001\022p\n-s2t_llm_post_processing_no" +
-      "rmalization_options\030\n \001(\01324.ondewo.s2t.S" +
-      "2tLlmPostProcessingNormalizationOptionsH" +
-      "\t\210\001\001\022p\n-s2t_llm_post_processing_summariz" +
-      "ation_options\030\013 \001(\01324.ondewo.s2t.S2tLlmP" +
-      "ostProcessingSummarizationOptionsH\n\210\001\001\022h" +
-      "\n+s2t_llm_post_processing_user_prompt_op" +
-      "tions\030\014 \001(\0132..ondewo.s2t.S2tLlmPostProce" +
-      "ssingSubTaskOptionsH\013\210\001\001B)\n\'_s2t_llm_pos" +
-      "t_processing_openai_optionsB(\n&_s2t_llm_" +
-      "post_processing_system_promptB(\n&_s2t_ll" +
-      "m_post_processing_ending_promptB)\n\'_s2t_" +
-      "llm_post_processing_casing_optionsB.\n,_s" +
-      "2t_llm_post_processing_punctuation_optio" +
-      "nsB6\n4_s2t_llm_post_processing_spelling_" +
-      "correction_optionsB6\n4_s2t_llm_post_proc" +
-      "essing_semantic_correction_optionsB.\n,_s" +
-      "2t_llm_post_processing_translation_optio" +
-      "nsB8\n6_s2t_llm_post_processing_inverse_n" +
-      "ormalization_optionsB0\n._s2t_llm_post_pr" +
-      "ocessing_normalization_optionsB0\n._s2t_l" +
-      "lm_post_processing_summarization_options" +
-      "B.\n,_s2t_llm_post_processing_user_prompt" +
-      "_options\"\214\001\n&S2tLlmPostProcessingTransla" +
-      "tionOptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\025\n\010lang" +
-      "uage\030\002 \001(\tH\001\210\001\001\022\023\n\006prompt\030\003 \001(\tH\002\210\001\001B\t\n\007" +
-      "_activeB\013\n\t_languageB\t\n\007_prompt\"\207\005\n/S2tL" +
-      "lmPostProcessingInverseNormalizationOpti" +
-      "ons\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022B\n\005email\030\002 \001(\0132" +
-      "..ondewo.s2t.S2tLlmPostProcessingSubTask" +
-      "OptionsH\001\210\001\001\022I\n\014phone_number\030\003 \001(\0132..ond" +
-      "ewo.s2t.S2tLlmPostProcessingSubTaskOptio" +
-      "nsH\002\210\001\001\022J\n\rdate_and_time\030\004 \001(\0132..ondewo." +
-      "s2t.S2tLlmPostProcessingSubTaskOptionsH\003" +
-      "\210\001\001\022O\n\022credit_card_number\030\005 \001(\0132..ondewo" +
-      ".s2t.S2tLlmPostProcessingSubTaskOptionsH" +
-      "\004\210\001\001\022S\n\026social_security_number\030\006 \001(\0132..o" +
+      "H\003\022$\n\006silero\030\r \001(\0132\022.ondewo.s2t.SileroH\003" +
+      "\022@\n\016return_options\030\010 \001(\0132&.ondewo.s2t.Tr" +
+      "anscriptionReturnOptionsH\004\022\025\n\010language\030\t" +
+      " \001(\tH\005\210\001\001\022\021\n\004task\030\n \001(\tH\006\210\001\001\0228\n\022s2t_serv" +
+      "ice_config\030\013 \001(\0132\027.google.protobuf.Struc" +
+      "tH\007\210\001\001\022J\n\031s2t_cloud_provider_config\030\014 \001(" +
+      "\0132\".ondewo.s2t.S2tCloudProviderConfigH\010\210" +
+      "\001\001\022%\n\030acoustic_model_lookahead\030\024 \001(\003H\t\210\001" +
+      "\001B\033\n\031oneof_language_model_nameB\027\n\025oneof_" +
+      "post_processingB\033\n\031oneof_utterance_detec" +
+      "tionB\032\n\030voice_activity_detectionB\026\n\024oneo" +
+      "f_return_optionsB\013\n\t_languageB\007\n\005_taskB\025" +
+      "\n\023_s2t_service_configB\034\n\032_s2t_cloud_prov" +
+      "ider_configB\033\n\031_acoustic_model_lookahead" +
+      "\"\237\004\n\026S2tCloudProviderConfig\022W\n s2t_cloud" +
+      "_provider_config_amazon\030\001 \001(\0132(.ondewo.s" +
+      "2t.S2tCloudProviderConfigAmazonH\000\210\001\001\022[\n\"" +
+      "s2t_cloud_provider_config_deepgram\030\002 \001(\013" +
+      "2*.ondewo.s2t.S2tCloudProviderConfigDeep" +
+      "gramH\001\210\001\001\022W\n s2t_cloud_provider_config_g" +
+      "oogle\030\003 \001(\0132(.ondewo.s2t.S2tCloudProvide" +
+      "rConfigGoogleH\002\210\001\001\022]\n#s2t_cloud_provider" +
+      "_config_microsoft\030\004 \001(\0132+.ondewo.s2t.S2t" +
+      "CloudProviderConfigMicrosoftH\003\210\001\001B#\n!_s2" +
+      "t_cloud_provider_config_amazonB%\n#_s2t_c" +
+      "loud_provider_config_deepgramB#\n!_s2t_cl" +
+      "oud_provider_config_googleB&\n$_s2t_cloud" +
+      "_provider_config_microsoft\"\254\002\n\034S2tCloudP" +
+      "roviderConfigAmazon\0221\n$enable_partial_re" +
+      "sults_stabilization\030\001 \001(\010H\000\210\001\001\022&\n\031partia" +
+      "l_results_stability\030\002 \001(\tH\001\210\001\001\022 \n\023langua" +
+      "ge_model_name\030\003 \001(\tH\002\210\001\001\022\034\n\017vocabulary_n" +
+      "ame\030\004 \001(\tH\003\210\001\001B\'\n%_enable_partial_result" +
+      "s_stabilizationB\034\n\032_partial_results_stab" +
+      "ilityB\026\n\024_language_model_nameB\022\n\020_vocabu" +
+      "lary_name\"\350\001\n\036S2tCloudProviderConfigDeep" +
+      "gram\022\026\n\tpunctuate\030\001 \001(\010H\000\210\001\001\022\031\n\014smart_fo" +
+      "rmat\030\002 \001(\010H\001\210\001\001\022\025\n\010numerals\030\003 \001(\010H\002\210\001\001\022\031" +
+      "\n\014measurements\030\004 \001(\010H\003\210\001\001\022\026\n\tdictation\030\005" +
+      " \001(\010H\004\210\001\001B\014\n\n_punctuateB\017\n\r_smart_format" +
+      "B\013\n\t_numeralsB\017\n\r_measurementsB\014\n\n_dicta" +
+      "tion\"\346\002\n\034S2tCloudProviderConfigGoogle\022)\n" +
+      "\034enable_automatic_punctuation\030\001 \001(\010H\000\210\001\001" +
+      "\022%\n\030enable_word_time_offsets\030\002 \001(\010H\001\210\001\001\022" +
+      "#\n\026enable_word_confidence\030\003 \001(\010H\002\210\001\001\022%\n\030" +
+      "transcript_normalization\030\004 \001(\010H\003\210\001\001\022\035\n\020m" +
+      "ax_alternatives\030\005 \001(\005H\004\210\001\001B\037\n\035_enable_au" +
+      "tomatic_punctuationB\033\n\031_enable_word_time" +
+      "_offsetsB\031\n\027_enable_word_confidenceB\033\n\031_" +
+      "transcript_normalizationB\023\n\021_max_alterna" +
+      "tives\"\261\001\n\037S2tCloudProviderConfigMicrosof" +
+      "t\022\'\n\032use_fast_transcription_api\030\001 \001(\010H\000\210" +
+      "\001\001\022\'\n\032use_detailed_output_format\030\002 \001(\010H\001" +
+      "\210\001\001B\035\n\033_use_fast_transcription_apiB\035\n\033_u" +
+      "se_detailed_output_format\"\231\003\n\032Transcript" +
+      "ionReturnOptions\022\036\n\026return_start_of_spee" +
+      "ch\030\001 \001(\010\022\024\n\014return_audio\030\002 \001(\010\022\037\n\027return" +
+      "_confidence_score\030\003 \001(\010\022)\n!return_altern" +
+      "ative_transcriptions\030\004 \001(\010\022,\n$return_alt" +
+      "ernative_transcriptions_nr\030\005 \001(\005\022 \n\030retu" +
+      "rn_alternative_words\030\006 \001(\010\022#\n\033return_alt" +
+      "ernative_words_nr\030\007 \001(\005\022\032\n\022return_word_t" +
+      "iming\030\010 \001(\010\022&\n\036return_end_of_speech_cand" +
+      "idate\030\t \001(\010\022\035\n\025return_turn_decisions\030\n \001" +
+      "(\010\022!\n\031return_processing_metrics\030\013 \001(\010\"\337\002" +
+      "\n\031UtteranceDetectionOptions\022\036\n\024transcrib" +
+      "e_not_final\030\001 \001(\010H\000\022\032\n\022next_chunk_timeou" +
+      "t\030\002 \001(\002\022:\n\016turn_detection\030\003 \001(\0132 .ondewo" +
+      ".s2t.TurnDetectionOptionsH\001\022!\n\024min_audio" +
+      "_chunk_size\030\004 \001(\003H\002\210\001\001\0220\n#transcribe_not" +
+      "_final_period_seconds\030\005 \001(\002H\003\210\001\001B\034\n\032oneo" +
+      "f_transcribe_not_finalB\026\n\024oneof_turn_det" +
+      "ectionB\027\n\025_min_audio_chunk_sizeB&\n$_tran" +
+      "scribe_not_final_period_seconds\"\220\001\n\025Post" +
+      "ProcessingOptions\022\033\n\023spelling_correction" +
+      "\030\001 \001(\010\022\021\n\tnormalize\030\002 \001(\010\022*\n\006config\030\003 \001(" +
+      "\0132\032.ondewo.s2t.PostProcessing\022\033\n\023llm_pos" +
+      "t_processing\030\004 \001(\010\"\276\001\n\rTranscription\022\025\n\r" +
+      "transcription\030\001 \001(\t\022\030\n\020confidence_score\030" +
+      "\002 \001(\002\022%\n\005words\030\003 \003(\0132\026.ondewo.s2t.WordDe" +
+      "tail\022:\n\014alternatives\030\004 \003(\0132$.ondewo.s2t." +
+      "TranscriptionAlternative\022\031\n\021detected_lan" +
+      "guage\030\024 \001(\t\"i\n\030TranscriptionAlternative\022" +
+      "\022\n\ntranscript\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\022" +
+      "%\n\005words\030\003 \003(\0132\026.ondewo.s2t.WordDetail\"\214" +
+      "\001\n\nWordDetail\022\022\n\nstart_time\030\001 \001(\002\022\020\n\010end" +
+      "_time\030\002 \001(\002\022\014\n\004word\030\003 \001(\t\022\022\n\nconfidence\030" +
+      "\004 \001(\002\0226\n\021word_alternatives\030\005 \003(\0132\033.ondew" +
+      "o.s2t.WordAlternative\"3\n\017WordAlternative" +
+      "\022\014\n\004word\030\001 \001(\t\022\022\n\nconfidence\030\002 \001(\002\"\216\001\n\027T" +
+      "ranscribeStreamRequest\022\023\n\013audio_chunk\030\001 " +
+      "\001(\014\022\025\n\rend_of_stream\030\002 \001(\010\0223\n\006config\030\003 \001" +
+      "(\0132#.ondewo.s2t.TranscribeRequestConfig\022" +
+      "\022\n\nmute_audio\030\004 \001(\010\"\220\003\n\030TranscribeStream" +
+      "Response\0221\n\016transcriptions\030\001 \003(\0132\031.ondew" +
+      "o.s2t.Transcription\022\014\n\004time\030\002 \001(\002\022\r\n\005fin" +
+      "al\030\003 \001(\010\022\024\n\014return_audio\030\004 \001(\010\022\r\n\005audio\030" +
+      "\005 \001(\014\022\027\n\017utterance_start\030\006 \001(\010\022\022\n\naudio_" +
+      "uuid\030\007 \001(\t\022\037\n\027end_of_speech_candidate\030\t " +
+      "\001(\010\022/\n\rturn_decision\030\n \001(\0132\030.ondewo.s2t." +
+      "TurnDecision\0229\n\022processing_metrics\030\013 \001(\013" +
+      "2\035.ondewo.s2t.ProcessingMetrics\0225\n\006confi" +
+      "g\030\010 \001(\0132#.ondewo.s2t.TranscribeRequestCo" +
+      "nfigH\000B\016\n\014oneof_config\"\334\006\n\014TurnDecision\022" +
+      "1\n\007outcome\030\001 \001(\0162 .ondewo.s2t.TurnDecisi" +
+      "on.Outcome\022<\n\rturn_detector\030\002 \001(\0162%.onde" +
+      "wo.s2t.TurnDecision.TurnDetector\022$\n\027end_" +
+      "of_turn_probability\030\003 \001(\002H\000\210\001\001\022.\n!end_of" +
+      "_turn_probability_threshold\030\004 \001(\002H\001\210\001\001\022\027" +
+      "\n\017silence_seconds\030\005 \001(\002\"\316\002\n\007Outcome\022\027\n\023O" +
+      "UTCOME_UNSPECIFIED\020\000\022\030\n\024OUTCOME_NOT_FINI" +
+      "SHED\020\001\022\026\n\022OUTCOME_NO_VERDICT\020\002\022\033\n\027OUTCOM" +
+      "E_DICTATION_GUARD\020\003\022\032\n\026OUTCOME_HOLD_UNCE" +
+      "RTAIN\020\004\022\032\n\026OUTCOME_HOLD_MIN_DELAY\020\005\022\024\n\020O" +
+      "UTCOME_FINISHED\020\006\022\030\n\024OUTCOME_HOLD_ELAPSE" +
+      "D\020\007\022\031\n\025OUTCOME_SILENCE_LIMIT\020\010\022\031\n\025OUTCOM" +
+      "E_END_OF_SPEECH\020\t\022\"\n\036OUTCOME_MAX_UTTERAN" +
+      "CE_DURATION\020\n\022\031\n\025OUTCOME_END_OF_STREAM\020\013" +
+      "\"\330\001\n\014TurnDetector\022\035\n\031TURN_DETECTOR_UNSPE" +
+      "CIFIED\020\000\022\032\n\026TURN_DETECTOR_CHAT_LLM\020\001\022&\n\"" +
+      "TURN_DETECTOR_END_OF_UTTERANCE_LLM\020\002\022\033\n\027" +
+      "TURN_DETECTOR_ONDEWO_DE\020\003\022\"\n\036TURN_DETECT" +
+      "OR_ONDEWO_DE_FUSION\020\004\022$\n TURN_DETECTOR_P" +
+      "IPECAT_SMART_TURN\020\005B\032\n\030_end_of_turn_prob" +
+      "abilityB$\n\"_end_of_turn_probability_thre" +
+      "shold\"`\n\025TranscribeFileRequest\022\022\n\naudio_" +
+      "file\030\001 \001(\014\0223\n\006config\030\002 \001(\0132#.ondewo.s2t." +
+      "TranscribeRequestConfig\"\250\001\n\026TranscribeFi" +
+      "leResponse\0221\n\016transcriptions\030\001 \003(\0132\031.ond" +
+      "ewo.s2t.Transcription\022\014\n\004time\030\002 \001(\002\022\022\n\na" +
+      "udio_uuid\030\003 \001(\t\0229\n\022processing_metrics\030\004 " +
+      "\001(\0132\035.ondewo.s2t.ProcessingMetrics\"\216\001\n\021P" +
+      "rocessingMetrics\022)\n\005steps\030\001 \003(\0132\032.ondewo" +
+      ".s2t.ProcessingStep\022\025\n\rdropped_steps\030\002 \001" +
+      "(\005\022\036\n\026audio_received_seconds\030\003 \001(\001\022\027\n\017el" +
+      "apsed_seconds\030\004 \001(\001\"\272\002\n\016ProcessingStep\022\021" +
+      "\n\tcomponent\030\001 \001(\t\022\014\n\004step\030\002 \001(\t\022\033\n\023strea" +
+      "m_time_seconds\030\003 \001(\001\022\025\n\rstart_seconds\030\004 " +
+      "\001(\001\022\023\n\013duration_ms\030\005 \001(\001\022\022\n\005score\030\006 \001(\001H" +
+      "\000\210\001\001\022\026\n\tthreshold\030\007 \001(\001H\001\210\001\001\022\020\n\010decision" +
+      "\030\010 \001(\t\0228\n\007details\030\t \003(\0132\'.ondewo.s2t.Pro" +
+      "cessingStep.DetailsEntry\032.\n\014DetailsEntry" +
+      "\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001B\010\n\006_sco" +
+      "reB\014\n\n_threshold\"\033\n\rS2tPipelineId\022\n\n\002id\030" +
+      "\001 \001(\t\"o\n\027ListS2tPipelinesRequest\022\021\n\tlang" +
+      "uages\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 \003(\t\022\017\n\007" +
+      "domains\030\003 \003(\t\022\027\n\017registered_only\030\004 \001(\010\"S" +
+      "\n\030ListS2tPipelinesResponse\0227\n\020pipeline_c" +
+      "onfigs\030\001 \003(\0132\035.ondewo.s2t.Speech2TextCon" +
+      "fig\"C\n\027ListS2tLanguagesRequest\022\017\n\007domain" +
+      "s\030\001 \003(\t\022\027\n\017pipeline_owners\030\002 \003(\t\"-\n\030List" +
+      "S2tLanguagesResponse\022\021\n\tlanguages\030\001 \003(\t\"" +
+      "C\n\025ListS2tDomainsRequest\022\021\n\tlanguages\030\001 " +
+      "\003(\t\022\027\n\017pipeline_owners\030\002 \003(\t\")\n\026ListS2tD" +
+      "omainsResponse\022\017\n\007domains\030\001 \003(\t\",\n\031S2tGe" +
+      "tServiceInfoResponse\022\017\n\007version\030\001 \001(\t\"\345\002" +
+      "\n\021Speech2TextConfig\022\n\n\002id\030\001 \001(\t\022/\n\013descr" +
+      "iption\030\002 \001(\0132\032.ondewo.s2t.S2tDescription" +
+      "\022\016\n\006active\030\003 \001(\010\022+\n\tinference\030\004 \001(\0132\030.on" +
+      "dewo.s2t.S2tInference\0225\n\020streaming_serve" +
+      "r\030\005 \001(\0132\033.ondewo.s2t.StreamingServer\022D\n\030" +
+      "voice_activity_detection\030\006 \001(\0132\".ondewo." +
+      "s2t.VoiceActivityDetection\0223\n\017post_proce" +
+      "ssing\030\007 \001(\0132\032.ondewo.s2t.PostProcessing\022" +
+      "$\n\007logging\030\010 \001(\0132\023.ondewo.s2t.Logging\"\\\n" +
+      "\016S2tDescription\022\020\n\010language\030\001 \001(\t\022\026\n\016pip" +
+      "eline_owner\030\002 \001(\t\022\016\n\006domain\030\003 \001(\t\022\020\n\010com" +
+      "ments\030\004 \001(\t\"\261\001\n\014S2tInference\0223\n\017acoustic" +
+      "_models\030\001 \001(\0132\032.ondewo.s2t.AcousticModel" +
+      "s\0223\n\017language_models\030\002 \001(\0132\032.ondewo.s2t." +
+      "LanguageModels\0227\n\021inference_backend\030\003 \001(" +
+      "\0162\034.ondewo.s2t.InferenceBackend\"\321\004\n\016Acou" +
+      "sticModels\022\014\n\004type\030\001 \001(\t\022$\n\007wav2vec\030\002 \001(" +
+      "\0132\023.ondewo.s2t.Wav2Vec\0221\n\016wav2vec_triton" +
+      "\030\003 \001(\0132\031.ondewo.s2t.Wav2VecTriton\022$\n\007whi" +
+      "sper\030\004 \001(\0132\023.ondewo.s2t.Whisper\0221\n\016whisp" +
+      "er_triton\030\005 \001(\0132\031.ondewo.s2t.WhisperTrit" +
+      "on\022C\n\030s2t_cloud_service_amazon\030\006 \001(\0132!.o" +
+      "ndewo.s2t.S2tCloudServiceAmazon\022G\n\032s2t_c" +
+      "loud_service_deepgram\030\007 \001(\0132#.ondewo.s2t" +
+      ".S2tCloudServiceDeepgram\022C\n\030s2t_cloud_se" +
+      "rvice_google\030\010 \001(\0132!.ondewo.s2t.S2tCloud" +
+      "ServiceGoogle\022I\n\033s2t_cloud_service_micro" +
+      "soft\030\t \001(\0132$.ondewo.s2t.S2tCloudServiceM" +
+      "icrosoft\022&\n\010parakeet\030\n \001(\0132\024.ondewo.s2t." +
+      "Parakeet\0229\n\022nemotron_streaming\030\013 \001(\0132\035.o" +
+      "ndewo.s2t.NemotronStreaming\"\315\001\n\025S2tCloud" +
+      "ServiceAmazon\022\020\n\010language\030\001 \001(\t\022\033\n\023strea" +
+      "ming_available\030\002 \001(\010\022,\n$enable_partial_r" +
+      "esults_stabilization\030\003 \001(\010\022!\n\031partial_re" +
+      "sults_stability\030\004 \001(\t\022\033\n\023language_model_" +
+      "name\030\005 \001(\t\022\027\n\017vocabulary_name\030\006 \001(\t\"\243\001\n\027" +
+      "S2tCloudServiceDeepgram\022\022\n\nmodel_name\030\001 " +
+      "\001(\t\022\020\n\010language\030\002 \001(\t\022\021\n\tpunctuate\030\003 \001(\010" +
+      "\022\024\n\014smart_format\030\004 \001(\010\022\020\n\010numerals\030\005 \001(\010" +
+      "\022\024\n\014measurements\030\006 \001(\010\022\021\n\tdictation\030\007 \001(" +
+      "\010\"\341\001\n\025S2tCloudServiceGoogle\022\022\n\nmodel_nam" +
+      "e\030\001 \001(\t\022\020\n\010language\030\002 \001(\t\022$\n\034enable_auto" +
+      "matic_punctuation\030\003 \001(\010\022 \n\030enable_word_t" +
+      "ime_offsets\030\004 \001(\010\022\036\n\026enable_word_confide" +
+      "nce\030\005 \001(\010\022 \n\030transcript_normalization\030\006 " +
+      "\001(\010\022\030\n\020max_alternatives\030\007 \001(\005\"t\n\030S2tClou" +
+      "dServiceMicrosoft\022\020\n\010language\030\001 \001(\t\022\"\n\032u" +
+      "se_fast_transcription_api\030\002 \001(\010\022\"\n\032use_d" +
+      "etailed_output_format\030\003 \001(\010\"N\n\007Whisper\022\022" +
+      "\n\nmodel_path\030\001 \001(\t\022\017\n\007use_gpu\030\002 \001(\010\022\020\n\010l" +
+      "anguage\030\003 \001(\t\022\014\n\004task\030\004 \001(\t\"\326\001\n\rWhisperT" +
+      "riton\022\026\n\016processor_path\030\001 \001(\t\022\031\n\021triton_" +
+      "model_name\030\002 \001(\t\022\034\n\024triton_model_version" +
+      "\030\003 \001(\t\022\034\n\024check_status_timeout\030\004 \001(\003\022\020\n\010" +
+      "language\030\005 \001(\t\022\014\n\004task\030\006 \001(\t\022\032\n\022triton_s" +
+      "erver_host\030\007 \001(\t\022\032\n\022triton_server_port\030\010" +
+      " \001(\003\".\n\007Wav2Vec\022\022\n\nmodel_path\030\001 \001(\t\022\017\n\007u" +
+      "se_gpu\030\002 \001(\010\"\266\001\n\rWav2VecTriton\022\026\n\016proces" +
+      "sor_path\030\001 \001(\t\022\031\n\021triton_model_name\030\002 \001(" +
+      "\t\022\034\n\024triton_model_version\030\003 \001(\t\022\034\n\024check" +
+      "_status_timeout\030\004 \001(\003\022\032\n\022triton_server_h" +
+      "ost\030\005 \001(\t\022\032\n\022triton_server_port\030\006 \001(\003\"\231\001" +
+      "\n\010Parakeet\022\031\n\021triton_model_name\030\001 \001(\t\022\034\n" +
+      "\024triton_model_version\030\002 \001(\t\022\034\n\024check_sta" +
+      "tus_timeout\030\003 \001(\003\022\032\n\022triton_server_host\030" +
+      "\004 \001(\t\022\032\n\022triton_server_port\030\005 \001(\003\"\346\004\n\021Ne" +
+      "motronStreaming\022\031\n\021triton_model_name\030\001 \001" +
+      "(\t\022!\n\024triton_model_version\030\002 \001(\tH\000\210\001\001\022!\n" +
+      "\031offline_triton_model_name\030\003 \001(\t\022)\n\034offl" +
+      "ine_triton_model_version\030\004 \001(\tH\001\210\001\001\022!\n\024c" +
+      "heck_status_timeout\030\005 \001(\003H\002\210\001\001\022\032\n\022triton" +
+      "_server_host\030\006 \001(\t\022\037\n\022triton_server_port" +
+      "\030\007 \001(\003H\003\210\001\001\022\025\n\010language\030\010 \001(\tH\004\210\001\001\022\026\n\tlo" +
+      "okahead\030\t \001(\003H\005\210\001\001\022\030\n\013word_timing\030\n \001(\tH" +
+      "\006\210\001\001\022\032\n\022final_from_offline\030\013 \001(\010\022)\n!appl" +
+      "y_transcribe_not_final_period\030\014 \001(\010\022$\n\027r" +
+      "equest_timeout_seconds\030\r \001(\002H\007\210\001\001B\027\n\025_tr" +
+      "iton_model_versionB\037\n\035_offline_triton_mo" +
+      "del_versionB\027\n\025_check_status_timeoutB\025\n\023" +
+      "_triton_server_portB\013\n\t_languageB\014\n\n_loo" +
+      "kaheadB\016\n\014_word_timingB\032\n\030_request_timeo" +
+      "ut_seconds\"%\n\007PtFiles\022\014\n\004path\030\001 \001(\t\022\014\n\004s" +
+      "tep\030\002 \001(\t\"\030\n\010CkptFile\022\014\n\004path\030\001 \001(\t\"\210\001\n\016" +
+      "LanguageModels\022\014\n\004path\030\001 \001(\t\022\021\n\tbeam_siz" +
+      "e\030\002 \001(\003\022\022\n\ndefault_lm\030\003 \001(\t\022 \n\030beam_sear" +
+      "ch_scorer_alpha\030\004 \001(\002\022\037\n\027beam_search_sco" +
+      "rer_beta\030\005 \001(\002\"\221\001\n\017StreamingServer\022\014\n\004ho" +
+      "st\030\001 \001(\t\022\014\n\004port\030\002 \001(\003\022\024\n\014output_style\030\003" +
+      " \001(\t\022L\n\034streaming_speech_recognition\030\004 \001" +
+      "(\0132&.ondewo.s2t.StreamingSpeechRecogniti" +
+      "on\"\326\002\n\032StreamingSpeechRecognition\022!\n\024tra" +
+      "nscribe_not_final\030\001 \001(\010H\000\210\001\001\022\027\n\017decoding" +
+      "_method\030\002 \001(\t\022\025\n\rsampling_rate\030\003 \001(\003\022\034\n\024" +
+      "min_audio_chunk_size\030\004 \001(\003\022\032\n\022next_chunk" +
+      "_timeout\030\005 \001(\002\0228\n\016turn_detection\030\006 \001(\0132 " +
+      ".ondewo.s2t.TurnDetectionOptions\0220\n#tran" +
+      "scribe_not_final_period_seconds\030\007 \001(\002H\001\210" +
+      "\001\001B\027\n\025_transcribe_not_finalB&\n$_transcri" +
+      "be_not_final_period_seconds\"\335\010\n\024TurnDete" +
+      "ctionOptions\022\023\n\006active\030\001 \001(\010H\001\210\001\001\022&\n\031ful" +
+      "l_utterance_deployment\030\002 \001(\010H\002\210\001\001\022-\n\034tur" +
+      "n_detection_system_prompt\030\003 \001(\tB\002\030\001H\003\210\001\001" +
+      "\022+\n\032turn_detection_user_prompt\030\004 \001(\tB\002\030\001" +
+      "H\004\210\001\001\022P\n!turn_detection_llm_openai_optio" +
+      "ns\030\005 \001(\0132\034.ondewo.s2t.OpenaiLlmOptionsB\002" +
+      "\030\001H\005\210\001\001\022+\n\036incomplete_max_silence_second" +
+      "s\030\006 \001(\002H\006\210\001\001\022^\n#turn_detection_conversat" +
+      "ion_context\030\007 \001(\0132,.ondewo.s2t.TurnDetec" +
+      "tionConversationContextH\007\210\001\001\022R\n\037turn_det" +
+      "ection_chat_llm_options\030\010 \001(\0132\'.ondewo.s" +
+      "2t.TurnDetectionChatLlmOptionsH\000\022h\n+turn" +
+      "_detection_end_of_utterance_llm_options\030" +
+      "\t \001(\01321.ondewo.s2t.TurnDetectionEndOfUtt" +
+      "eranceLlmOptionsH\000\022T\n turn_detection_ond" +
+      "ewo_de_options\030\n \001(\0132(.ondewo.s2t.TurnDe" +
+      "tectionOndewoDeOptionsH\000\022a\n\'turn_detecti" +
+      "on_ondewo_de_fusion_options\030\013 \001(\0132..onde" +
+      "wo.s2t.TurnDetectionOndewoDeFusionOption" +
+      "sH\000\022e\n)turn_detection_pipecat_smart_turn" +
+      "_options\030\014 \001(\01320.ondewo.s2t.TurnDetectio" +
+      "nPipecatSmartTurnOptionsH\000B\025\n\023oneof_turn" +
+      "_detectorB\t\n\007_activeB\034\n\032_full_utterance_" +
+      "deploymentB\037\n\035_turn_detection_system_pro" +
+      "mptB\035\n\033_turn_detection_user_promptB$\n\"_t" +
+      "urn_detection_llm_openai_optionsB!\n\037_inc" +
+      "omplete_max_silence_secondsB&\n$_turn_det" +
+      "ection_conversation_context\"\313\001\n\033TurnDete" +
+      "ctionChatLlmOptions\022=\n\022openai_llm_option" +
+      "s\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlmOptionsH\000\210" +
+      "\001\001\022\032\n\rsystem_prompt\030\002 \001(\tH\001\210\001\001\022\030\n\013user_p" +
+      "rompt\030\003 \001(\tH\002\210\001\001B\025\n\023_openai_llm_optionsB" +
+      "\020\n\016_system_promptB\016\n\014_user_prompt\"\255\003\n%Tu" +
+      "rnDetectionEndOfUtteranceLlmOptions\022=\n\022o" +
+      "penai_llm_options\030\001 \001(\0132\034.ondewo.s2t.Ope" +
+      "naiLlmOptionsH\000\210\001\001\022.\n!end_of_turn_probab" +
+      "ility_threshold\030\002 \001(\002H\001\210\001\001\022J\n\031turn_detec" +
+      "tion_hold_bands\030\003 \001(\0132\".ondewo.s2t.TurnD" +
+      "etectionHoldBandsH\002\210\001\001\022 \n\023uncertain_min_" +
+      "words\030\004 \001(\rH\003\210\001\001\022\036\n\021exact_probability\030\005 " +
+      "\001(\010H\004\210\001\001B\025\n\023_openai_llm_optionsB$\n\"_end_" +
+      "of_turn_probability_thresholdB\034\n\032_turn_d" +
+      "etection_hold_bandsB\026\n\024_uncertain_min_wo" +
+      "rdsB\024\n\022_exact_probability\"\312\001\n\034TurnDetect" +
+      "ionOndewoDeOptions\022=\n\022openai_llm_options" +
+      "\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlmOptionsH\000\210\001" +
+      "\001\022.\n!end_of_turn_probability_threshold\030\002" +
+      " \001(\002H\001\210\001\001B\025\n\023_openai_llm_optionsB$\n\"_end" +
+      "_of_turn_probability_threshold\"\320\001\n\"TurnD" +
+      "etectionOndewoDeFusionOptions\022=\n\022openai_" +
+      "llm_options\030\001 \001(\0132\034.ondewo.s2t.OpenaiLlm" +
+      "OptionsH\000\210\001\001\022.\n!end_of_turn_probability_" +
+      "threshold\030\002 \001(\002H\001\210\001\001B\025\n\023_openai_llm_opti" +
+      "onsB$\n\"_end_of_turn_probability_threshol" +
+      "d\"\374\002\n$TurnDetectionPipecatSmartTurnOptio" +
+      "ns\022\027\n\nmodel_name\030\001 \001(\tH\000\210\001\001\022\037\n\022triton_se" +
+      "rver_host\030\002 \001(\tH\001\210\001\001\022\037\n\022triton_server_po" +
+      "rt\030\003 \001(\003H\002\210\001\001\022\036\n\021max_audio_seconds\030\004 \001(\002" +
+      "H\003\210\001\001\022\034\n\017timeout_seconds\030\005 \001(\002H\004\210\001\001\022.\n!e" +
+      "nd_of_turn_probability_threshold\030\006 \001(\002H\005" +
+      "\210\001\001B\r\n\013_model_nameB\025\n\023_triton_server_hos" +
+      "tB\025\n\023_triton_server_portB\024\n\022_max_audio_s" +
+      "econdsB\022\n\020_timeout_secondsB$\n\"_end_of_tu" +
+      "rn_probability_threshold\"n\n TurnDetectio" +
+      "nConversationContext\022J\n\034turn_detection_c" +
+      "ontext_turns\030\001 \003(\0132$.ondewo.s2t.TurnDete" +
+      "ctionContextTurn\"\242\001\n\030TurnDetectionContex" +
+      "tTurn\0227\n\004role\030\001 \001(\0162).ondewo.s2t.TurnDet" +
+      "ectionContextTurn.Role\022\014\n\004text\030\002 \001(\t\"?\n\004" +
+      "Role\022\024\n\020ROLE_UNSPECIFIED\020\000\022\r\n\tROLE_USER\020" +
+      "\001\022\022\n\016ROLE_ASSISTANT\020\002\"^\n\026TurnDetectionHo" +
+      "ldBands\022D\n\031turn_detection_hold_bands\030\001 \003" +
+      "(\0132!.ondewo.s2t.TurnDetectionHoldBand\"O\n" +
+      "\025TurnDetectionHoldBand\022\031\n\021upper_probabil" +
+      "ity\030\001 \001(\002\022\033\n\023max_silence_seconds\030\002 \001(\002\"\336" +
+      "\r\n\020OpenaiLlmOptions\022\024\n\007api_key\030\001 \001(\tH\000\210\001" +
+      "\001\022\031\n\014organization\030\002 \001(\tH\001\210\001\001\022\024\n\007project\030" +
+      "\003 \001(\tH\002\210\001\001\022\033\n\016webhook_secret\030\004 \001(\tH\003\210\001\001\022" +
+      "\025\n\010base_url\030\005 \001(\tH\004\210\001\001\022\037\n\022websocket_base" +
+      "_url\030\006 \001(\tH\005\210\001\001\022\024\n\007timeout\030\007 \001(\002H\006\210\001\001\022\030\n" +
+      "\013max_retries\030\010 \001(\005H\007\210\001\001\022I\n\017default_heade" +
+      "rs\030\t \003(\01320.ondewo.s2t.OpenaiLlmOptions.D" +
+      "efaultHeadersEntry\0223\n\rdefault_query\030\n \001(" +
+      "\0132\027.google.protobuf.StructH\010\210\001\001\022\'\n\032stric" +
+      "t_response_validation\030\013 \001(\010H\t\210\001\001\022\r\n\005mode" +
+      "l\030\014 \001(\t\022\036\n\021frequency_penalty\030\r \001(\002H\n\210\001\001\022" +
+      "?\n\nlogit_bias\030\016 \003(\0132+.ondewo.s2t.OpenaiL" +
+      "lmOptions.LogitBiasEntry\022\025\n\010logprobs\030\017 \001" +
+      "(\010H\013\210\001\001\022\"\n\025max_completion_tokens\030\020 \001(\005H\014" +
+      "\210\001\001\022\027\n\nmax_tokens\030\021 \001(\005H\r\210\001\001\022.\n\010metadata" +
+      "\030\022 \001(\0132\027.google.protobuf.StructH\016\210\001\001\022\016\n\001" +
+      "n\030\023 \001(\005H\017\210\001\001\022\035\n\020presence_penalty\030\024 \001(\002H\020" +
+      "\210\001\001\022\035\n\020prompt_cache_key\030\025 \001(\tH\021\210\001\001\022:\n\020re" +
+      "asoning_effort\030\026 \001(\0162\033.ondewo.s2t.Reason" +
+      "ingEffortH\022\210\001\001\022\021\n\004seed\030\027 \001(\003H\023\210\001\001\0222\n\014ser" +
+      "vice_tier\030\030 \001(\0162\027.ondewo.s2t.ServiceTier" +
+      "H\024\210\001\001\022\014\n\004stop\030\031 \003(\t\022\022\n\005store\030\032 \001(\010H\025\210\001\001\022" +
+      "\030\n\013temperature\030\033 \001(\002H\026\210\001\001\022\031\n\014top_logprob" +
+      "s\030\034 \001(\005H\027\210\001\001\022\022\n\005top_p\030\035 \001(\002H\030\210\001\001\022\021\n\004user" +
+      "\030\036 \001(\tH\031\210\001\001\022-\n\tverbosity\030\037 \001(\0162\025.ondewo." +
+      "s2t.VerbosityH\032\210\001\001\0223\n\rextra_headers\030  \001(" +
+      "\0132\027.google.protobuf.StructH\033\210\001\001\0221\n\013extra" +
+      "_query\030! \001(\0132\027.google.protobuf.StructH\034\210" +
+      "\001\001\0220\n\nextra_body\030\" \001(\0132\027.google.protobuf" +
+      ".StructH\035\210\001\001\0325\n\023DefaultHeadersEntry\022\013\n\003k" +
+      "ey\030\001 \001(\t\022\r\n\005value\030\002 \001(\t:\0028\001\0320\n\016LogitBias" +
+      "Entry\022\013\n\003key\030\001 \001(\t\022\r\n\005value\030\002 \001(\005:\0028\001B\n\n" +
+      "\010_api_keyB\017\n\r_organizationB\n\n\010_projectB\021" +
+      "\n\017_webhook_secretB\013\n\t_base_urlB\025\n\023_webso" +
+      "cket_base_urlB\n\n\010_timeoutB\016\n\014_max_retrie" +
+      "sB\020\n\016_default_queryB\035\n\033_strict_response_" +
+      "validationB\024\n\022_frequency_penaltyB\013\n\t_log" +
+      "probsB\030\n\026_max_completion_tokensB\r\n\013_max_" +
+      "tokensB\013\n\t_metadataB\004\n\002_nB\023\n\021_presence_p" +
+      "enaltyB\023\n\021_prompt_cache_keyB\023\n\021_reasonin" +
+      "g_effortB\007\n\005_seedB\017\n\r_service_tierB\010\n\006_s" +
+      "toreB\016\n\014_temperatureB\017\n\r_top_logprobsB\010\n" +
+      "\006_top_pB\007\n\005_userB\014\n\n_verbosityB\020\n\016_extra" +
+      "_headersB\016\n\014_extra_queryB\r\n\013_extra_body\"" +
+      "\222\002\n\026VoiceActivityDetection\022\016\n\006active\030\001 \001" +
+      "(\t\022\025\n\rsampling_rate\030\002 \001(\003\022&\n\010pyannote\030\003 " +
+      "\001(\0132\024.ondewo.s2t.Pyannote\022\"\n\006silero\030\004 \001(" +
+      "\0132\022.ondewo.s2t.Silero\022/\n\rwespeaker_tsd\030\005" +
+      " \001(\0132\030.ondewo.s2t.WespeakerTsd\022)\n\nvad_me" +
+      "thod\030\006 \001(\0162\025.ondewo.s2t.VadMethod\022)\n\ntsd" +
+      "_method\030\007 \001(\0162\025.ondewo.s2t.TsdMethod\"\241\001\n" +
+      "\010Pyannote\022\022\n\nmodel_name\030\001 \001(\t\022\026\n\016min_aud" +
+      "io_size\030\002 \001(\003\022\030\n\020min_duration_off\030\003 \001(\002\022" +
+      "\027\n\017min_duration_on\030\004 \001(\002\022\032\n\022triton_serve" +
+      "r_host\030\005 \001(\t\022\032\n\022triton_server_port\030\006 \001(\003" +
+      "\"\302\002\n\006Silero\022\022\n\nmodel_name\030\001 \001(\t\022\026\n\016min_a" +
+      "udio_size\030\002 \001(\003\022\026\n\tthreshold\030\003 \001(\002H\000\210\001\001\022" +
+      "#\n\026min_speech_duration_ms\030\004 \001(\002H\001\210\001\001\022$\n\027" +
+      "min_silence_duration_ms\030\005 \001(\002H\002\210\001\001\022\032\n\rsp" +
+      "eech_pad_ms\030\006 \001(\002H\003\210\001\001\022\032\n\022triton_server_",
+      "host\030\007 \001(\t\022\032\n\022triton_server_port\030\010 \001(\003B\014" +
+      "\n\n_thresholdB\031\n\027_min_speech_duration_msB" +
+      "\032\n\030_min_silence_duration_msB\020\n\016_speech_p" +
+      "ad_ms\"\370\001\n\014WespeakerTsd\022\016\n\006active\030\001 \001(\010\022\022" +
+      "\n\nmodel_name\030\002 \001(\t\022\032\n\022triton_server_host" +
+      "\030\003 \001(\t\022\032\n\022triton_server_port\030\004 \001(\003\022!\n\024si" +
+      "milarity_threshold\030\005 \001(\002H\000\210\001\001\022\035\n\020min_aud" +
+      "io_length\030\006 \001(\002H\001\210\001\001\022\034\n\024reference_max_le" +
+      "ngth\030\007 \001(\002B\027\n\025_similarity_thresholdB\023\n\021_" +
+      "min_audio_length\"W\n\016PostProcessing\022\020\n\010pi" +
+      "peline\030\001 \003(\t\0223\n\017post_processors\030\002 \001(\0132\032." +
+      "ondewo.s2t.PostProcessors\"\255\001\n\016PostProces" +
+      "sors\022\'\n\tsym_spell\030\001 \001(\0132\024.ondewo.s2t.Sym" +
+      "Spell\0223\n\rnormalization\030\002 \001(\0132\034.ondewo.s2" +
+      "t.S2tNormalization\022=\n\023llm_post_processin" +
+      "g\030\003 \001(\0132 .ondewo.s2t.S2tLlmPostProcessin" +
+      "g\"Z\n\010SymSpell\022\021\n\tdict_path\030\001 \001(\t\022$\n\034max_" +
+      "dictionary_edit_distance\030\002 \001(\003\022\025\n\rprefix" +
+      "_length\030\003 \001(\003\"6\n\020S2tNormalization\022\020\n\010lan" +
+      "guage\030\001 \001(\t\022\020\n\010pipeline\030\002 \003(\t\"\211\016\n\024S2tLlm" +
+      "PostProcessing\022Q\n&s2t_llm_post_processin" +
+      "g_openai_options\030\001 \001(\0132\034.ondewo.s2t.Open" +
+      "aiLlmOptionsH\000\210\001\001\0222\n%s2t_llm_post_proces" +
+      "sing_system_prompt\030\002 \001(\tH\001\210\001\001\0222\n%s2t_llm" +
+      "_post_processing_ending_prompt\030\003 \001(\tH\002\210\001" +
+      "\001\022c\n&s2t_llm_post_processing_casing_opti" +
+      "ons\030\004 \001(\0132..ondewo.s2t.S2tLlmPostProcess" +
+      "ingSubTaskOptionsH\003\210\001\001\022h\n+s2t_llm_post_p" +
+      "rocessing_punctuation_options\030\005 \001(\0132..on" +
+      "dewo.s2t.S2tLlmPostProcessingSubTaskOpti" +
+      "onsH\004\210\001\001\022p\n3s2t_llm_post_processing_spel" +
+      "ling_correction_options\030\006 \001(\0132..ondewo.s" +
+      "2t.S2tLlmPostProcessingSubTaskOptionsH\005\210" +
+      "\001\001\022p\n3s2t_llm_post_processing_semantic_c" +
+      "orrection_options\030\007 \001(\0132..ondewo.s2t.S2t" +
+      "LlmPostProcessingSubTaskOptionsH\006\210\001\001\022l\n+" +
+      "s2t_llm_post_processing_translation_opti" +
+      "ons\030\010 \001(\01322.ondewo.s2t.S2tLlmPostProcess" +
+      "ingTranslationOptionsH\007\210\001\001\022\177\n5s2t_llm_po" +
+      "st_processing_inverse_normalization_opti" +
+      "ons\030\t \001(\0132;.ondewo.s2t.S2tLlmPostProcess" +
+      "ingInverseNormalizationOptionsH\010\210\001\001\022p\n-s" +
+      "2t_llm_post_processing_normalization_opt" +
+      "ions\030\n \001(\01324.ondewo.s2t.S2tLlmPostProces" +
+      "singNormalizationOptionsH\t\210\001\001\022p\n-s2t_llm" +
+      "_post_processing_summarization_options\030\013" +
+      " \001(\01324.ondewo.s2t.S2tLlmPostProcessingSu" +
+      "mmarizationOptionsH\n\210\001\001\022h\n+s2t_llm_post_" +
+      "processing_user_prompt_options\030\014 \001(\0132..o" +
       "ndewo.s2t.S2tLlmPostProcessingSubTaskOpt" +
-      "ionsH\005\210\001\001\022F\n\ttime_zone\030\007 \001(\0132..ondewo.s2" +
-      "t.S2tLlmPostProcessingSubTaskOptionsH\006\210\001" +
-      "\001B\t\n\007_activeB\010\n\006_emailB\017\n\r_phone_numberB" +
-      "\020\n\016_date_and_timeB\025\n\023_credit_card_number" +
-      "B\031\n\027_social_security_numberB\014\n\n_time_zon" +
-      "e\"\200\005\n(S2tLlmPostProcessingNormalizationO" +
-      "ptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022B\n\005email\030\002 \001" +
-      "(\0132..ondewo.s2t.S2tLlmPostProcessingSubT" +
-      "askOptionsH\001\210\001\001\022I\n\014phone_number\030\003 \001(\0132.." +
-      "ondewo.s2t.S2tLlmPostProcessingSubTaskOp" +
-      "tionsH\002\210\001\001\022J\n\rdate_and_time\030\004 \001(\0132..onde" +
-      "wo.s2t.S2tLlmPostProcessingSubTaskOption" +
-      "sH\003\210\001\001\022O\n\022credit_card_number\030\005 \001(\0132..ond" +
-      "ewo.s2t.S2tLlmPostProcessingSubTaskOptio" +
-      "nsH\004\210\001\001\022S\n\026social_security_number\030\006 \001(\0132" +
-      "..ondewo.s2t.S2tLlmPostProcessingSubTask" +
-      "OptionsH\005\210\001\001\022F\n\ttime_zone\030\007 \001(\0132..ondewo" +
-      ".s2t.S2tLlmPostProcessingSubTaskOptionsH" +
-      "\006\210\001\001B\t\n\007_activeB\010\n\006_emailB\017\n\r_phone_numb" +
-      "erB\020\n\016_date_and_timeB\025\n\023_credit_card_num" +
-      "berB\031\n\027_social_security_numberB\014\n\n_time_" +
-      "zone\"\266\001\n(S2tLlmPostProcessingSummarizati" +
-      "onOptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\023\n\006prompt" +
-      "\030\002 \001(\tH\001\210\001\001\022\026\n\tmin_chars\030\003 \001(\005H\002\210\001\001\022\026\n\tm" +
-      "ax_chars\030\004 \001(\005H\003\210\001\001B\t\n\007_activeB\t\n\007_promp" +
-      "tB\014\n\n_min_charsB\014\n\n_max_chars\"d\n\"S2tLlmP" +
-      "ostProcessingSubTaskOptions\022\023\n\006active\030\001 " +
-      "\001(\010H\000\210\001\001\022\023\n\006prompt\030\002 \001(\tH\001\210\001\001B\t\n\007_active" +
-      "B\t\n\007_prompt\"%\n\007Logging\022\014\n\004type\030\001 \001(\t\022\014\n\004" +
-      "path\030\002 \001(\t\"+\n\034ListS2tLanguageModelsReque" +
-      "st\022\013\n\003ids\030\001 \003(\t\"C\n\027LanguageModelPipeline" +
-      "Id\022\023\n\013pipeline_id\030\001 \001(\t\022\023\n\013model_names\030\002" +
-      " \003(\t\"]\n\035ListS2tLanguageModelsResponse\022<\n" +
-      "\017lm_pipeline_ids\030\001 \003(\0132#.ondewo.s2t.Lang" +
-      "uageModelPipelineId\"=\n\036CreateUserLanguag" +
-      "eModelRequest\022\033\n\023language_model_name\030\001 \001" +
-      "(\t\"=\n\036DeleteUserLanguageModelRequest\022\033\n\023" +
-      "language_model_name\030\001 \001(\t\"U\n!AddDataToUs" +
-      "erLanguageModelRequest\022\033\n\023language_model" +
-      "_name\030\001 \001(\t\022\023\n\013zipped_data\030\002 \001(\014\"K\n\035Trai" +
-      "nUserLanguageModelRequest\022\033\n\023language_mo" +
-      "del_name\030\001 \001(\t\022\r\n\005order\030\002 \001(\003\"8\n$ListS2t" +
-      "NormalizationPipelinesRequest\022\020\n\010languag" +
-      "e\030\001 \001(\t\"L\n%ListS2tNormalizationPipelines" +
-      "Response\022#\n\033s2t_normalization_pipelines\030" +
-      "\001 \003(\t*M\n\010Decoding\022\013\n\007DEFAULT\020\000\022\n\n\006GREEDY" +
-      "\020\001\022\027\n\023BEAM_SEARCH_WITH_LM\020\002\022\017\n\013BEAM_SEAR" +
-      "CH\020\003*\241\002\n\020InferenceBackend\022\035\n\031INFERENCE_B" +
-      "ACKEND_UNKNOWN\020\000\022\035\n\031INFERENCE_BACKEND_PY" +
-      "TORCH\020\001\022\032\n\026INFERENCE_BACKEND_FLAX\020\002\022*\n&I" +
-      "NFERENCE_BACKEND_CLOUD_SERVICE_AMAZON\020\003\022" +
-      ",\n(INFERENCE_BACKEND_CLOUD_SERVICE_DEEPG" +
-      "RAM\020\004\022*\n&INFERENCE_BACKEND_CLOUD_SERVICE" +
-      "_GOOGLE\020\005\022-\n)INFERENCE_BACKEND_CLOUD_SER" +
-      "VICE_MICROSOFT\020\006*\246\001\n\013ServiceTier\022\034\n\030SERV" +
-      "ICE_TIER_UNSPECIFIED\020\000\022\025\n\021SERVICE_TIER_A" +
-      "UTO\020\001\022\030\n\024SERVICE_TIER_DEFAULT\020\002\022\025\n\021SERVI" +
-      "CE_TIER_FLEX\020\003\022\026\n\022SERVICE_TIER_SCALE\020\004\022\031" +
-      "\n\025SERVICE_TIER_PRIORITY\020\005*c\n\tVerbosity\022\031" +
-      "\n\025VERBOSITY_UNSPECIFIED\020\000\022\021\n\rVERBOSITY_L" +
-      "OW\020\001\022\024\n\020VERBOSITY_MEDIUM\020\002\022\022\n\016VERBOSITY_" +
-      "HIGH\020\003*\243\001\n\017ReasoningEffort\022 \n\034REASONING_" +
-      "EFFORT_UNSPECIFIED\020\000\022\034\n\030REASONING_EFFORT" +
-      "_MINIMAL\020\001\022\030\n\024REASONING_EFFORT_LOW\020\002\022\033\n\027" +
-      "REASONING_EFFORT_MEDIUM\020\003\022\031\n\025REASONING_E" +
-      "FFORT_HIGH\020\004*W\n\tVadMethod\022\032\n\026VAD_METHOD_" +
-      "UNSPECIFIED\020\000\022\027\n\023VAD_METHOD_PYANNOTE\020\001\022\025" +
-      "\n\021VAD_METHOD_SILERO\020\002*o\n\tTsdMethod\022\032\n\026TS" +
-      "D_METHOD_UNSPECIFIED\020\000\022\023\n\017TSD_METHOD_NON" +
-      "E\020\001\022\027\n\023TSD_METHOD_PYANNOTE\020\002\022\030\n\024TSD_METH" +
-      "OD_WESPEAKER\020\0032\363\013\n\013Speech2Text\022Y\n\016Transc" +
-      "ribeFile\022!.ondewo.s2t.TranscribeFileRequ" +
-      "est\032\".ondewo.s2t.TranscribeFileResponse\"" +
-      "\000\022c\n\020TranscribeStream\022#.ondewo.s2t.Trans" +
-      "cribeStreamRequest\032$.ondewo.s2t.Transcri" +
-      "beStreamResponse\"\000(\0010\001\022L\n\016GetS2tPipeline" +
-      "\022\031.ondewo.s2t.S2tPipelineId\032\035.ondewo.s2t" +
-      ".Speech2TextConfig\"\000\022O\n\021CreateS2tPipelin" +
-      "e\022\035.ondewo.s2t.Speech2TextConfig\032\031.ondew" +
-      "o.s2t.S2tPipelineId\"\000\022H\n\021DeleteS2tPipeli" +
-      "ne\022\031.ondewo.s2t.S2tPipelineId\032\026.google.p" +
-      "rotobuf.Empty\"\000\022L\n\021UpdateS2tPipeline\022\035.o" +
-      "ndewo.s2t.Speech2TextConfig\032\026.google.pro" +
-      "tobuf.Empty\"\000\022_\n\020ListS2tPipelines\022#.onde" +
-      "wo.s2t.ListS2tPipelinesRequest\032$.ondewo." +
-      "s2t.ListS2tPipelinesResponse\"\000\022_\n\020ListS2" +
-      "tLanguages\022#.ondewo.s2t.ListS2tLanguages" +
-      "Request\032$.ondewo.s2t.ListS2tLanguagesRes" +
-      "ponse\"\000\022Y\n\016ListS2tDomains\022!.ondewo.s2t.L" +
-      "istS2tDomainsRequest\032\".ondewo.s2t.ListS2" +
-      "tDomainsResponse\"\000\022Q\n\016GetServiceInfo\022\026.g" +
-      "oogle.protobuf.Empty\032%.ondewo.s2t.S2tGet" +
-      "ServiceInfoResponse\"\000\022n\n\025ListS2tLanguage" +
-      "Models\022(.ondewo.s2t.ListS2tLanguageModel" +
-      "sRequest\032).ondewo.s2t.ListS2tLanguageMod" +
-      "elsResponse\"\000\022_\n\027CreateUserLanguageModel" +
-      "\022*.ondewo.s2t.CreateUserLanguageModelReq" +
-      "uest\032\026.google.protobuf.Empty\"\000\022_\n\027Delete" +
-      "UserLanguageModel\022*.ondewo.s2t.DeleteUse" +
-      "rLanguageModelRequest\032\026.google.protobuf." +
-      "Empty\"\000\022e\n\032AddDataToUserLanguageModel\022-." +
-      "ondewo.s2t.AddDataToUserLanguageModelReq" +
-      "uest\032\026.google.protobuf.Empty\"\000\022]\n\026TrainU" +
-      "serLanguageModel\022).ondewo.s2t.TrainUserL" +
-      "anguageModelRequest\032\026.google.protobuf.Em" +
-      "pty\"\000\022\204\001\n\035ListS2tNormalizationPipelines\022" +
-      "0.ondewo.s2t.ListS2tNormalizationPipelin" +
-      "esRequest\0321.ondewo.s2t.ListS2tNormalizat" +
-      "ionPipelinesResponseb\006proto3"
+      "ionsH\013\210\001\001B)\n\'_s2t_llm_post_processing_op" +
+      "enai_optionsB(\n&_s2t_llm_post_processing" +
+      "_system_promptB(\n&_s2t_llm_post_processi" +
+      "ng_ending_promptB)\n\'_s2t_llm_post_proces" +
+      "sing_casing_optionsB.\n,_s2t_llm_post_pro" +
+      "cessing_punctuation_optionsB6\n4_s2t_llm_" +
+      "post_processing_spelling_correction_opti" +
+      "onsB6\n4_s2t_llm_post_processing_semantic" +
+      "_correction_optionsB.\n,_s2t_llm_post_pro" +
+      "cessing_translation_optionsB8\n6_s2t_llm_" +
+      "post_processing_inverse_normalization_op" +
+      "tionsB0\n._s2t_llm_post_processing_normal" +
+      "ization_optionsB0\n._s2t_llm_post_process" +
+      "ing_summarization_optionsB.\n,_s2t_llm_po" +
+      "st_processing_user_prompt_options\"\214\001\n&S2" +
+      "tLlmPostProcessingTranslationOptions\022\023\n\006" +
+      "active\030\001 \001(\010H\000\210\001\001\022\025\n\010language\030\002 \001(\tH\001\210\001\001" +
+      "\022\023\n\006prompt\030\003 \001(\tH\002\210\001\001B\t\n\007_activeB\013\n\t_lan" +
+      "guageB\t\n\007_prompt\"\207\005\n/S2tLlmPostProcessin" +
+      "gInverseNormalizationOptions\022\023\n\006active\030\001" +
+      " \001(\010H\000\210\001\001\022B\n\005email\030\002 \001(\0132..ondewo.s2t.S2" +
+      "tLlmPostProcessingSubTaskOptionsH\001\210\001\001\022I\n" +
+      "\014phone_number\030\003 \001(\0132..ondewo.s2t.S2tLlmP" +
+      "ostProcessingSubTaskOptionsH\002\210\001\001\022J\n\rdate" +
+      "_and_time\030\004 \001(\0132..ondewo.s2t.S2tLlmPostP" +
+      "rocessingSubTaskOptionsH\003\210\001\001\022O\n\022credit_c" +
+      "ard_number\030\005 \001(\0132..ondewo.s2t.S2tLlmPost" +
+      "ProcessingSubTaskOptionsH\004\210\001\001\022S\n\026social_" +
+      "security_number\030\006 \001(\0132..ondewo.s2t.S2tLl" +
+      "mPostProcessingSubTaskOptionsH\005\210\001\001\022F\n\tti" +
+      "me_zone\030\007 \001(\0132..ondewo.s2t.S2tLlmPostPro" +
+      "cessingSubTaskOptionsH\006\210\001\001B\t\n\007_activeB\010\n" +
+      "\006_emailB\017\n\r_phone_numberB\020\n\016_date_and_ti" +
+      "meB\025\n\023_credit_card_numberB\031\n\027_social_sec" +
+      "urity_numberB\014\n\n_time_zone\"\200\005\n(S2tLlmPos" +
+      "tProcessingNormalizationOptions\022\023\n\006activ" +
+      "e\030\001 \001(\010H\000\210\001\001\022B\n\005email\030\002 \001(\0132..ondewo.s2t" +
+      ".S2tLlmPostProcessingSubTaskOptionsH\001\210\001\001" +
+      "\022I\n\014phone_number\030\003 \001(\0132..ondewo.s2t.S2tL" +
+      "lmPostProcessingSubTaskOptionsH\002\210\001\001\022J\n\rd" +
+      "ate_and_time\030\004 \001(\0132..ondewo.s2t.S2tLlmPo" +
+      "stProcessingSubTaskOptionsH\003\210\001\001\022O\n\022credi" +
+      "t_card_number\030\005 \001(\0132..ondewo.s2t.S2tLlmP" +
+      "ostProcessingSubTaskOptionsH\004\210\001\001\022S\n\026soci" +
+      "al_security_number\030\006 \001(\0132..ondewo.s2t.S2" +
+      "tLlmPostProcessingSubTaskOptionsH\005\210\001\001\022F\n" +
+      "\ttime_zone\030\007 \001(\0132..ondewo.s2t.S2tLlmPost" +
+      "ProcessingSubTaskOptionsH\006\210\001\001B\t\n\007_active" +
+      "B\010\n\006_emailB\017\n\r_phone_numberB\020\n\016_date_and" +
+      "_timeB\025\n\023_credit_card_numberB\031\n\027_social_" +
+      "security_numberB\014\n\n_time_zone\"\266\001\n(S2tLlm" +
+      "PostProcessingSummarizationOptions\022\023\n\006ac" +
+      "tive\030\001 \001(\010H\000\210\001\001\022\023\n\006prompt\030\002 \001(\tH\001\210\001\001\022\026\n\t" +
+      "min_chars\030\003 \001(\005H\002\210\001\001\022\026\n\tmax_chars\030\004 \001(\005H" +
+      "\003\210\001\001B\t\n\007_activeB\t\n\007_promptB\014\n\n_min_chars" +
+      "B\014\n\n_max_chars\"d\n\"S2tLlmPostProcessingSu" +
+      "bTaskOptions\022\023\n\006active\030\001 \001(\010H\000\210\001\001\022\023\n\006pro" +
+      "mpt\030\002 \001(\tH\001\210\001\001B\t\n\007_activeB\t\n\007_prompt\"%\n\007" +
+      "Logging\022\014\n\004type\030\001 \001(\t\022\014\n\004path\030\002 \001(\t\"+\n\034L" +
+      "istS2tLanguageModelsRequest\022\013\n\003ids\030\001 \003(\t" +
+      "\"C\n\027LanguageModelPipelineId\022\023\n\013pipeline_" +
+      "id\030\001 \001(\t\022\023\n\013model_names\030\002 \003(\t\"]\n\035ListS2t" +
+      "LanguageModelsResponse\022<\n\017lm_pipeline_id" +
+      "s\030\001 \003(\0132#.ondewo.s2t.LanguageModelPipeli" +
+      "neId\"=\n\036CreateUserLanguageModelRequest\022\033" +
+      "\n\023language_model_name\030\001 \001(\t\"=\n\036DeleteUse" +
+      "rLanguageModelRequest\022\033\n\023language_model_" +
+      "name\030\001 \001(\t\"U\n!AddDataToUserLanguageModel" +
+      "Request\022\033\n\023language_model_name\030\001 \001(\t\022\023\n\013" +
+      "zipped_data\030\002 \001(\014\"K\n\035TrainUserLanguageMo" +
+      "delRequest\022\033\n\023language_model_name\030\001 \001(\t\022" +
+      "\r\n\005order\030\002 \001(\003\"8\n$ListS2tNormalizationPi" +
+      "pelinesRequest\022\020\n\010language\030\001 \001(\t\"L\n%List" +
+      "S2tNormalizationPipelinesResponse\022#\n\033s2t" +
+      "_normalization_pipelines\030\001 \003(\t*M\n\010Decodi" +
+      "ng\022\013\n\007DEFAULT\020\000\022\n\n\006GREEDY\020\001\022\027\n\023BEAM_SEAR" +
+      "CH_WITH_LM\020\002\022\017\n\013BEAM_SEARCH\020\003*\241\002\n\020Infere" +
+      "nceBackend\022\035\n\031INFERENCE_BACKEND_UNKNOWN\020" +
+      "\000\022\035\n\031INFERENCE_BACKEND_PYTORCH\020\001\022\032\n\026INFE" +
+      "RENCE_BACKEND_FLAX\020\002\022*\n&INFERENCE_BACKEN" +
+      "D_CLOUD_SERVICE_AMAZON\020\003\022,\n(INFERENCE_BA" +
+      "CKEND_CLOUD_SERVICE_DEEPGRAM\020\004\022*\n&INFERE" +
+      "NCE_BACKEND_CLOUD_SERVICE_GOOGLE\020\005\022-\n)IN" +
+      "FERENCE_BACKEND_CLOUD_SERVICE_MICROSOFT\020" +
+      "\006*\246\001\n\013ServiceTier\022\034\n\030SERVICE_TIER_UNSPEC" +
+      "IFIED\020\000\022\025\n\021SERVICE_TIER_AUTO\020\001\022\030\n\024SERVIC" +
+      "E_TIER_DEFAULT\020\002\022\025\n\021SERVICE_TIER_FLEX\020\003\022" +
+      "\026\n\022SERVICE_TIER_SCALE\020\004\022\031\n\025SERVICE_TIER_" +
+      "PRIORITY\020\005*c\n\tVerbosity\022\031\n\025VERBOSITY_UNS" +
+      "PECIFIED\020\000\022\021\n\rVERBOSITY_LOW\020\001\022\024\n\020VERBOSI" +
+      "TY_MEDIUM\020\002\022\022\n\016VERBOSITY_HIGH\020\003*\243\001\n\017Reas" +
+      "oningEffort\022 \n\034REASONING_EFFORT_UNSPECIF" +
+      "IED\020\000\022\034\n\030REASONING_EFFORT_MINIMAL\020\001\022\030\n\024R" +
+      "EASONING_EFFORT_LOW\020\002\022\033\n\027REASONING_EFFOR" +
+      "T_MEDIUM\020\003\022\031\n\025REASONING_EFFORT_HIGH\020\004*W\n" +
+      "\tVadMethod\022\032\n\026VAD_METHOD_UNSPECIFIED\020\000\022\027" +
+      "\n\023VAD_METHOD_PYANNOTE\020\001\022\025\n\021VAD_METHOD_SI" +
+      "LERO\020\002*o\n\tTsdMethod\022\032\n\026TSD_METHOD_UNSPEC" +
+      "IFIED\020\000\022\023\n\017TSD_METHOD_NONE\020\001\022\027\n\023TSD_METH" +
+      "OD_PYANNOTE\020\002\022\030\n\024TSD_METHOD_WESPEAKER\020\0032" +
+      "\363\013\n\013Speech2Text\022Y\n\016TranscribeFile\022!.onde" +
+      "wo.s2t.TranscribeFileRequest\032\".ondewo.s2" +
+      "t.TranscribeFileResponse\"\000\022c\n\020Transcribe" +
+      "Stream\022#.ondewo.s2t.TranscribeStreamRequ" +
+      "est\032$.ondewo.s2t.TranscribeStreamRespons" +
+      "e\"\000(\0010\001\022L\n\016GetS2tPipeline\022\031.ondewo.s2t.S" +
+      "2tPipelineId\032\035.ondewo.s2t.Speech2TextCon" +
+      "fig\"\000\022O\n\021CreateS2tPipeline\022\035.ondewo.s2t." +
+      "Speech2TextConfig\032\031.ondewo.s2t.S2tPipeli" +
+      "neId\"\000\022H\n\021DeleteS2tPipeline\022\031.ondewo.s2t" +
+      ".S2tPipelineId\032\026.google.protobuf.Empty\"\000" +
+      "\022L\n\021UpdateS2tPipeline\022\035.ondewo.s2t.Speec" +
+      "h2TextConfig\032\026.google.protobuf.Empty\"\000\022_" +
+      "\n\020ListS2tPipelines\022#.ondewo.s2t.ListS2tP" +
+      "ipelinesRequest\032$.ondewo.s2t.ListS2tPipe" +
+      "linesResponse\"\000\022_\n\020ListS2tLanguages\022#.on" +
+      "dewo.s2t.ListS2tLanguagesRequest\032$.ondew" +
+      "o.s2t.ListS2tLanguagesResponse\"\000\022Y\n\016List" +
+      "S2tDomains\022!.ondewo.s2t.ListS2tDomainsRe" +
+      "quest\032\".ondewo.s2t.ListS2tDomainsRespons" +
+      "e\"\000\022Q\n\016GetServiceInfo\022\026.google.protobuf." +
+      "Empty\032%.ondewo.s2t.S2tGetServiceInfoResp" +
+      "onse\"\000\022n\n\025ListS2tLanguageModels\022(.ondewo" +
+      ".s2t.ListS2tLanguageModelsRequest\032).onde" +
+      "wo.s2t.ListS2tLanguageModelsResponse\"\000\022_" +
+      "\n\027CreateUserLanguageModel\022*.ondewo.s2t.C" +
+      "reateUserLanguageModelRequest\032\026.google.p" +
+      "rotobuf.Empty\"\000\022_\n\027DeleteUserLanguageMod" +
+      "el\022*.ondewo.s2t.DeleteUserLanguageModelR" +
+      "equest\032\026.google.protobuf.Empty\"\000\022e\n\032AddD" +
+      "ataToUserLanguageModel\022-.ondewo.s2t.AddD" +
+      "ataToUserLanguageModelRequest\032\026.google.p" +
+      "rotobuf.Empty\"\000\022]\n\026TrainUserLanguageMode" +
+      "l\022).ondewo.s2t.TrainUserLanguageModelReq" +
+      "uest\032\026.google.protobuf.Empty\"\000\022\204\001\n\035ListS" +
+      "2tNormalizationPipelines\0220.ondewo.s2t.Li" +
+      "stS2tNormalizationPipelinesRequest\0321.ond" +
+      "ewo.s2t.ListS2tNormalizationPipelinesRes" +
+      "ponseb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -103130,7 +110885,7 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscribeRequestConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeRequestConfig_descriptor,
-        new java.lang.String[] { "S2TPipelineId", "Decoding", "LanguageModelName", "PostProcessing", "UtteranceDetection", "Pyannote", "ReturnOptions", "Language", "Task", "S2TServiceConfig", "S2TCloudProviderConfig", "OneofLanguageModelName", "OneofPostProcessing", "OneofUtteranceDetection", "VoiceActivityDetection", "OneofReturnOptions", });
+        new java.lang.String[] { "S2TPipelineId", "Decoding", "LanguageModelName", "PostProcessing", "UtteranceDetection", "Pyannote", "Silero", "ReturnOptions", "Language", "Task", "S2TServiceConfig", "S2TCloudProviderConfig", "AcousticModelLookahead", "OneofLanguageModelName", "OneofPostProcessing", "OneofUtteranceDetection", "VoiceActivityDetection", "OneofReturnOptions", });
     internal_static_ondewo_s2t_S2tCloudProviderConfig_descriptor =
       getDescriptor().getMessageType(1);
     internal_static_ondewo_s2t_S2tCloudProviderConfig_fieldAccessorTable = new
@@ -103166,7 +110921,7 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscriptionReturnOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscriptionReturnOptions_descriptor,
-        new java.lang.String[] { "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate", "ReturnTurnDecisions", });
+        new java.lang.String[] { "ReturnStartOfSpeech", "ReturnAudio", "ReturnConfidenceScore", "ReturnAlternativeTranscriptions", "ReturnAlternativeTranscriptionsNr", "ReturnAlternativeWords", "ReturnAlternativeWordsNr", "ReturnWordTiming", "ReturnEndOfSpeechCandidate", "ReturnTurnDecisions", "ReturnProcessingMetrics", });
     internal_static_ondewo_s2t_UtteranceDetectionOptions_descriptor =
       getDescriptor().getMessageType(7);
     internal_static_ondewo_s2t_UtteranceDetectionOptions_fieldAccessorTable = new
@@ -103184,7 +110939,7 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_Transcription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Transcription_descriptor,
-        new java.lang.String[] { "Transcription", "ConfidenceScore", "Words", "Alternatives", });
+        new java.lang.String[] { "Transcription", "ConfidenceScore", "Words", "Alternatives", "DetectedLanguage", });
     internal_static_ondewo_s2t_TranscriptionAlternative_descriptor =
       getDescriptor().getMessageType(10);
     internal_static_ondewo_s2t_TranscriptionAlternative_fieldAccessorTable = new
@@ -103214,7 +110969,7 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscribeStreamResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeStreamResponse_descriptor,
-        new java.lang.String[] { "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "TurnDecision", "Config", "OneofConfig", });
+        new java.lang.String[] { "Transcriptions", "Time", "Final", "ReturnAudio", "Audio", "UtteranceStart", "AudioUuid", "EndOfSpeechCandidate", "TurnDecision", "ProcessingMetrics", "Config", "OneofConfig", });
     internal_static_ondewo_s2t_TurnDecision_descriptor =
       getDescriptor().getMessageType(15);
     internal_static_ondewo_s2t_TurnDecision_fieldAccessorTable = new
@@ -103232,225 +110987,249 @@ java.lang.String defaultValue) {
     internal_static_ondewo_s2t_TranscribeFileResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TranscribeFileResponse_descriptor,
-        new java.lang.String[] { "Transcriptions", "Time", "AudioUuid", });
-    internal_static_ondewo_s2t_S2tPipelineId_descriptor =
+        new java.lang.String[] { "Transcriptions", "Time", "AudioUuid", "ProcessingMetrics", });
+    internal_static_ondewo_s2t_ProcessingMetrics_descriptor =
       getDescriptor().getMessageType(18);
+    internal_static_ondewo_s2t_ProcessingMetrics_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ondewo_s2t_ProcessingMetrics_descriptor,
+        new java.lang.String[] { "Steps", "DroppedSteps", "AudioReceivedSeconds", "ElapsedSeconds", });
+    internal_static_ondewo_s2t_ProcessingStep_descriptor =
+      getDescriptor().getMessageType(19);
+    internal_static_ondewo_s2t_ProcessingStep_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ondewo_s2t_ProcessingStep_descriptor,
+        new java.lang.String[] { "Component", "Step", "StreamTimeSeconds", "StartSeconds", "DurationMs", "Score", "Threshold", "Decision", "Details", });
+    internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_descriptor =
+      internal_static_ondewo_s2t_ProcessingStep_descriptor.getNestedType(0);
+    internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ondewo_s2t_ProcessingStep_DetailsEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_ondewo_s2t_S2tPipelineId_descriptor =
+      getDescriptor().getMessageType(20);
     internal_static_ondewo_s2t_S2tPipelineId_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tPipelineId_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_ondewo_s2t_ListS2tPipelinesRequest_descriptor =
-      getDescriptor().getMessageType(19);
+      getDescriptor().getMessageType(21);
     internal_static_ondewo_s2t_ListS2tPipelinesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tPipelinesRequest_descriptor,
         new java.lang.String[] { "Languages", "PipelineOwners", "Domains", "RegisteredOnly", });
     internal_static_ondewo_s2t_ListS2tPipelinesResponse_descriptor =
-      getDescriptor().getMessageType(20);
+      getDescriptor().getMessageType(22);
     internal_static_ondewo_s2t_ListS2tPipelinesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tPipelinesResponse_descriptor,
         new java.lang.String[] { "PipelineConfigs", });
     internal_static_ondewo_s2t_ListS2tLanguagesRequest_descriptor =
-      getDescriptor().getMessageType(21);
+      getDescriptor().getMessageType(23);
     internal_static_ondewo_s2t_ListS2tLanguagesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguagesRequest_descriptor,
         new java.lang.String[] { "Domains", "PipelineOwners", });
     internal_static_ondewo_s2t_ListS2tLanguagesResponse_descriptor =
-      getDescriptor().getMessageType(22);
+      getDescriptor().getMessageType(24);
     internal_static_ondewo_s2t_ListS2tLanguagesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguagesResponse_descriptor,
         new java.lang.String[] { "Languages", });
     internal_static_ondewo_s2t_ListS2tDomainsRequest_descriptor =
-      getDescriptor().getMessageType(23);
+      getDescriptor().getMessageType(25);
     internal_static_ondewo_s2t_ListS2tDomainsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tDomainsRequest_descriptor,
         new java.lang.String[] { "Languages", "PipelineOwners", });
     internal_static_ondewo_s2t_ListS2tDomainsResponse_descriptor =
-      getDescriptor().getMessageType(24);
+      getDescriptor().getMessageType(26);
     internal_static_ondewo_s2t_ListS2tDomainsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tDomainsResponse_descriptor,
         new java.lang.String[] { "Domains", });
     internal_static_ondewo_s2t_S2tGetServiceInfoResponse_descriptor =
-      getDescriptor().getMessageType(25);
+      getDescriptor().getMessageType(27);
     internal_static_ondewo_s2t_S2tGetServiceInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tGetServiceInfoResponse_descriptor,
         new java.lang.String[] { "Version", });
     internal_static_ondewo_s2t_Speech2TextConfig_descriptor =
-      getDescriptor().getMessageType(26);
+      getDescriptor().getMessageType(28);
     internal_static_ondewo_s2t_Speech2TextConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Speech2TextConfig_descriptor,
         new java.lang.String[] { "Id", "Description", "Active", "Inference", "StreamingServer", "VoiceActivityDetection", "PostProcessing", "Logging", });
     internal_static_ondewo_s2t_S2tDescription_descriptor =
-      getDescriptor().getMessageType(27);
+      getDescriptor().getMessageType(29);
     internal_static_ondewo_s2t_S2tDescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tDescription_descriptor,
         new java.lang.String[] { "Language", "PipelineOwner", "Domain", "Comments", });
     internal_static_ondewo_s2t_S2tInference_descriptor =
-      getDescriptor().getMessageType(28);
+      getDescriptor().getMessageType(30);
     internal_static_ondewo_s2t_S2tInference_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tInference_descriptor,
         new java.lang.String[] { "AcousticModels", "LanguageModels", "InferenceBackend", });
     internal_static_ondewo_s2t_AcousticModels_descriptor =
-      getDescriptor().getMessageType(29);
+      getDescriptor().getMessageType(31);
     internal_static_ondewo_s2t_AcousticModels_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_AcousticModels_descriptor,
-        new java.lang.String[] { "Type", "Wav2Vec", "Wav2VecTriton", "Whisper", "WhisperTriton", "S2TCloudServiceAmazon", "S2TCloudServiceDeepgram", "S2TCloudServiceGoogle", "S2TCloudServiceMicrosoft", "Parakeet", });
+        new java.lang.String[] { "Type", "Wav2Vec", "Wav2VecTriton", "Whisper", "WhisperTriton", "S2TCloudServiceAmazon", "S2TCloudServiceDeepgram", "S2TCloudServiceGoogle", "S2TCloudServiceMicrosoft", "Parakeet", "NemotronStreaming", });
     internal_static_ondewo_s2t_S2tCloudServiceAmazon_descriptor =
-      getDescriptor().getMessageType(30);
+      getDescriptor().getMessageType(32);
     internal_static_ondewo_s2t_S2tCloudServiceAmazon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceAmazon_descriptor,
         new java.lang.String[] { "Language", "StreamingAvailable", "EnablePartialResultsStabilization", "PartialResultsStability", "LanguageModelName", "VocabularyName", });
     internal_static_ondewo_s2t_S2tCloudServiceDeepgram_descriptor =
-      getDescriptor().getMessageType(31);
+      getDescriptor().getMessageType(33);
     internal_static_ondewo_s2t_S2tCloudServiceDeepgram_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceDeepgram_descriptor,
         new java.lang.String[] { "ModelName", "Language", "Punctuate", "SmartFormat", "Numerals", "Measurements", "Dictation", });
     internal_static_ondewo_s2t_S2tCloudServiceGoogle_descriptor =
-      getDescriptor().getMessageType(32);
+      getDescriptor().getMessageType(34);
     internal_static_ondewo_s2t_S2tCloudServiceGoogle_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceGoogle_descriptor,
         new java.lang.String[] { "ModelName", "Language", "EnableAutomaticPunctuation", "EnableWordTimeOffsets", "EnableWordConfidence", "TranscriptNormalization", "MaxAlternatives", });
     internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_descriptor =
-      getDescriptor().getMessageType(33);
+      getDescriptor().getMessageType(35);
     internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tCloudServiceMicrosoft_descriptor,
         new java.lang.String[] { "Language", "UseFastTranscriptionApi", "UseDetailedOutputFormat", });
     internal_static_ondewo_s2t_Whisper_descriptor =
-      getDescriptor().getMessageType(34);
+      getDescriptor().getMessageType(36);
     internal_static_ondewo_s2t_Whisper_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Whisper_descriptor,
         new java.lang.String[] { "ModelPath", "UseGpu", "Language", "Task", });
     internal_static_ondewo_s2t_WhisperTriton_descriptor =
-      getDescriptor().getMessageType(35);
+      getDescriptor().getMessageType(37);
     internal_static_ondewo_s2t_WhisperTriton_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_WhisperTriton_descriptor,
         new java.lang.String[] { "ProcessorPath", "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "Language", "Task", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Wav2Vec_descriptor =
-      getDescriptor().getMessageType(36);
+      getDescriptor().getMessageType(38);
     internal_static_ondewo_s2t_Wav2Vec_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Wav2Vec_descriptor,
         new java.lang.String[] { "ModelPath", "UseGpu", });
     internal_static_ondewo_s2t_Wav2VecTriton_descriptor =
-      getDescriptor().getMessageType(37);
+      getDescriptor().getMessageType(39);
     internal_static_ondewo_s2t_Wav2VecTriton_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Wav2VecTriton_descriptor,
         new java.lang.String[] { "ProcessorPath", "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Parakeet_descriptor =
-      getDescriptor().getMessageType(38);
+      getDescriptor().getMessageType(40);
     internal_static_ondewo_s2t_Parakeet_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Parakeet_descriptor,
         new java.lang.String[] { "TritonModelName", "TritonModelVersion", "CheckStatusTimeout", "TritonServerHost", "TritonServerPort", });
+    internal_static_ondewo_s2t_NemotronStreaming_descriptor =
+      getDescriptor().getMessageType(41);
+    internal_static_ondewo_s2t_NemotronStreaming_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ondewo_s2t_NemotronStreaming_descriptor,
+        new java.lang.String[] { "TritonModelName", "TritonModelVersion", "OfflineTritonModelName", "OfflineTritonModelVersion", "CheckStatusTimeout", "TritonServerHost", "TritonServerPort", "Language", "Lookahead", "WordTiming", "FinalFromOffline", "ApplyTranscribeNotFinalPeriod", "RequestTimeoutSeconds", });
     internal_static_ondewo_s2t_PtFiles_descriptor =
-      getDescriptor().getMessageType(39);
+      getDescriptor().getMessageType(42);
     internal_static_ondewo_s2t_PtFiles_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PtFiles_descriptor,
         new java.lang.String[] { "Path", "Step", });
     internal_static_ondewo_s2t_CkptFile_descriptor =
-      getDescriptor().getMessageType(40);
+      getDescriptor().getMessageType(43);
     internal_static_ondewo_s2t_CkptFile_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_CkptFile_descriptor,
         new java.lang.String[] { "Path", });
     internal_static_ondewo_s2t_LanguageModels_descriptor =
-      getDescriptor().getMessageType(41);
+      getDescriptor().getMessageType(44);
     internal_static_ondewo_s2t_LanguageModels_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_LanguageModels_descriptor,
         new java.lang.String[] { "Path", "BeamSize", "DefaultLm", "BeamSearchScorerAlpha", "BeamSearchScorerBeta", });
     internal_static_ondewo_s2t_StreamingServer_descriptor =
-      getDescriptor().getMessageType(42);
+      getDescriptor().getMessageType(45);
     internal_static_ondewo_s2t_StreamingServer_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_StreamingServer_descriptor,
         new java.lang.String[] { "Host", "Port", "OutputStyle", "StreamingSpeechRecognition", });
     internal_static_ondewo_s2t_StreamingSpeechRecognition_descriptor =
-      getDescriptor().getMessageType(43);
+      getDescriptor().getMessageType(46);
     internal_static_ondewo_s2t_StreamingSpeechRecognition_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_StreamingSpeechRecognition_descriptor,
         new java.lang.String[] { "TranscribeNotFinal", "DecodingMethod", "SamplingRate", "MinAudioChunkSize", "NextChunkTimeout", "TurnDetection", "TranscribeNotFinalPeriodSeconds", });
     internal_static_ondewo_s2t_TurnDetectionOptions_descriptor =
-      getDescriptor().getMessageType(44);
+      getDescriptor().getMessageType(47);
     internal_static_ondewo_s2t_TurnDetectionOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOptions_descriptor,
         new java.lang.String[] { "Active", "FullUtteranceDeployment", "TurnDetectionSystemPrompt", "TurnDetectionUserPrompt", "TurnDetectionLlmOpenaiOptions", "IncompleteMaxSilenceSeconds", "TurnDetectionConversationContext", "TurnDetectionChatLlmOptions", "TurnDetectionEndOfUtteranceLlmOptions", "TurnDetectionOndewoDeOptions", "TurnDetectionOndewoDeFusionOptions", "TurnDetectionPipecatSmartTurnOptions", "OneofTurnDetector", });
     internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_descriptor =
-      getDescriptor().getMessageType(45);
+      getDescriptor().getMessageType(48);
     internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionChatLlmOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "SystemPrompt", "UserPrompt", });
     internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_descriptor =
-      getDescriptor().getMessageType(46);
+      getDescriptor().getMessageType(49);
     internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionEndOfUtteranceLlmOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", "TurnDetectionHoldBands", "UncertainMinWords", "ExactProbability", });
     internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_descriptor =
-      getDescriptor().getMessageType(47);
+      getDescriptor().getMessageType(50);
     internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOndewoDeOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_descriptor =
-      getDescriptor().getMessageType(48);
+      getDescriptor().getMessageType(51);
     internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionOndewoDeFusionOptions_descriptor,
         new java.lang.String[] { "OpenaiLlmOptions", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_descriptor =
-      getDescriptor().getMessageType(49);
+      getDescriptor().getMessageType(52);
     internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionPipecatSmartTurnOptions_descriptor,
         new java.lang.String[] { "ModelName", "TritonServerHost", "TritonServerPort", "MaxAudioSeconds", "TimeoutSeconds", "EndOfTurnProbabilityThreshold", });
     internal_static_ondewo_s2t_TurnDetectionConversationContext_descriptor =
-      getDescriptor().getMessageType(50);
+      getDescriptor().getMessageType(53);
     internal_static_ondewo_s2t_TurnDetectionConversationContext_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionConversationContext_descriptor,
         new java.lang.String[] { "TurnDetectionContextTurns", });
     internal_static_ondewo_s2t_TurnDetectionContextTurn_descriptor =
-      getDescriptor().getMessageType(51);
+      getDescriptor().getMessageType(54);
     internal_static_ondewo_s2t_TurnDetectionContextTurn_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionContextTurn_descriptor,
         new java.lang.String[] { "Role", "Text", });
     internal_static_ondewo_s2t_TurnDetectionHoldBands_descriptor =
-      getDescriptor().getMessageType(52);
+      getDescriptor().getMessageType(55);
     internal_static_ondewo_s2t_TurnDetectionHoldBands_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionHoldBands_descriptor,
         new java.lang.String[] { "TurnDetectionHoldBands", });
     internal_static_ondewo_s2t_TurnDetectionHoldBand_descriptor =
-      getDescriptor().getMessageType(53);
+      getDescriptor().getMessageType(56);
     internal_static_ondewo_s2t_TurnDetectionHoldBand_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TurnDetectionHoldBand_descriptor,
         new java.lang.String[] { "UpperProbability", "MaxSilenceSeconds", });
     internal_static_ondewo_s2t_OpenaiLlmOptions_descriptor =
-      getDescriptor().getMessageType(54);
+      getDescriptor().getMessageType(57);
     internal_static_ondewo_s2t_OpenaiLlmOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_OpenaiLlmOptions_descriptor,
@@ -103468,145 +111247,145 @@ java.lang.String defaultValue) {
         internal_static_ondewo_s2t_OpenaiLlmOptions_LogitBiasEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_ondewo_s2t_VoiceActivityDetection_descriptor =
-      getDescriptor().getMessageType(55);
+      getDescriptor().getMessageType(58);
     internal_static_ondewo_s2t_VoiceActivityDetection_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_VoiceActivityDetection_descriptor,
         new java.lang.String[] { "Active", "SamplingRate", "Pyannote", "Silero", "WespeakerTsd", "VadMethod", "TsdMethod", });
     internal_static_ondewo_s2t_Pyannote_descriptor =
-      getDescriptor().getMessageType(56);
+      getDescriptor().getMessageType(59);
     internal_static_ondewo_s2t_Pyannote_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Pyannote_descriptor,
         new java.lang.String[] { "ModelName", "MinAudioSize", "MinDurationOff", "MinDurationOn", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_Silero_descriptor =
-      getDescriptor().getMessageType(57);
+      getDescriptor().getMessageType(60);
     internal_static_ondewo_s2t_Silero_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Silero_descriptor,
         new java.lang.String[] { "ModelName", "MinAudioSize", "Threshold", "MinSpeechDurationMs", "MinSilenceDurationMs", "SpeechPadMs", "TritonServerHost", "TritonServerPort", });
     internal_static_ondewo_s2t_WespeakerTsd_descriptor =
-      getDescriptor().getMessageType(58);
+      getDescriptor().getMessageType(61);
     internal_static_ondewo_s2t_WespeakerTsd_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_WespeakerTsd_descriptor,
         new java.lang.String[] { "Active", "ModelName", "TritonServerHost", "TritonServerPort", "SimilarityThreshold", "MinAudioLength", "ReferenceMaxLength", });
     internal_static_ondewo_s2t_PostProcessing_descriptor =
-      getDescriptor().getMessageType(59);
+      getDescriptor().getMessageType(62);
     internal_static_ondewo_s2t_PostProcessing_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PostProcessing_descriptor,
         new java.lang.String[] { "Pipeline", "PostProcessors", });
     internal_static_ondewo_s2t_PostProcessors_descriptor =
-      getDescriptor().getMessageType(60);
+      getDescriptor().getMessageType(63);
     internal_static_ondewo_s2t_PostProcessors_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_PostProcessors_descriptor,
         new java.lang.String[] { "SymSpell", "Normalization", "LlmPostProcessing", });
     internal_static_ondewo_s2t_SymSpell_descriptor =
-      getDescriptor().getMessageType(61);
+      getDescriptor().getMessageType(64);
     internal_static_ondewo_s2t_SymSpell_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_SymSpell_descriptor,
         new java.lang.String[] { "DictPath", "MaxDictionaryEditDistance", "PrefixLength", });
     internal_static_ondewo_s2t_S2tNormalization_descriptor =
-      getDescriptor().getMessageType(62);
+      getDescriptor().getMessageType(65);
     internal_static_ondewo_s2t_S2tNormalization_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tNormalization_descriptor,
         new java.lang.String[] { "Language", "Pipeline", });
     internal_static_ondewo_s2t_S2tLlmPostProcessing_descriptor =
-      getDescriptor().getMessageType(63);
+      getDescriptor().getMessageType(66);
     internal_static_ondewo_s2t_S2tLlmPostProcessing_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessing_descriptor,
         new java.lang.String[] { "S2TLlmPostProcessingOpenaiOptions", "S2TLlmPostProcessingSystemPrompt", "S2TLlmPostProcessingEndingPrompt", "S2TLlmPostProcessingCasingOptions", "S2TLlmPostProcessingPunctuationOptions", "S2TLlmPostProcessingSpellingCorrectionOptions", "S2TLlmPostProcessingSemanticCorrectionOptions", "S2TLlmPostProcessingTranslationOptions", "S2TLlmPostProcessingInverseNormalizationOptions", "S2TLlmPostProcessingNormalizationOptions", "S2TLlmPostProcessingSummarizationOptions", "S2TLlmPostProcessingUserPromptOptions", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_descriptor =
-      getDescriptor().getMessageType(64);
+      getDescriptor().getMessageType(67);
     internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingTranslationOptions_descriptor,
         new java.lang.String[] { "Active", "Language", "Prompt", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_descriptor =
-      getDescriptor().getMessageType(65);
+      getDescriptor().getMessageType(68);
     internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingInverseNormalizationOptions_descriptor,
         new java.lang.String[] { "Active", "Email", "PhoneNumber", "DateAndTime", "CreditCardNumber", "SocialSecurityNumber", "TimeZone", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_descriptor =
-      getDescriptor().getMessageType(66);
+      getDescriptor().getMessageType(69);
     internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingNormalizationOptions_descriptor,
         new java.lang.String[] { "Active", "Email", "PhoneNumber", "DateAndTime", "CreditCardNumber", "SocialSecurityNumber", "TimeZone", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_descriptor =
-      getDescriptor().getMessageType(67);
+      getDescriptor().getMessageType(70);
     internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingSummarizationOptions_descriptor,
         new java.lang.String[] { "Active", "Prompt", "MinChars", "MaxChars", });
     internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_descriptor =
-      getDescriptor().getMessageType(68);
+      getDescriptor().getMessageType(71);
     internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_S2tLlmPostProcessingSubTaskOptions_descriptor,
         new java.lang.String[] { "Active", "Prompt", });
     internal_static_ondewo_s2t_Logging_descriptor =
-      getDescriptor().getMessageType(69);
+      getDescriptor().getMessageType(72);
     internal_static_ondewo_s2t_Logging_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_Logging_descriptor,
         new java.lang.String[] { "Type", "Path", });
     internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_descriptor =
-      getDescriptor().getMessageType(70);
+      getDescriptor().getMessageType(73);
     internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguageModelsRequest_descriptor,
         new java.lang.String[] { "Ids", });
     internal_static_ondewo_s2t_LanguageModelPipelineId_descriptor =
-      getDescriptor().getMessageType(71);
+      getDescriptor().getMessageType(74);
     internal_static_ondewo_s2t_LanguageModelPipelineId_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_LanguageModelPipelineId_descriptor,
         new java.lang.String[] { "PipelineId", "ModelNames", });
     internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_descriptor =
-      getDescriptor().getMessageType(72);
+      getDescriptor().getMessageType(75);
     internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tLanguageModelsResponse_descriptor,
         new java.lang.String[] { "LmPipelineIds", });
     internal_static_ondewo_s2t_CreateUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(73);
+      getDescriptor().getMessageType(76);
     internal_static_ondewo_s2t_CreateUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_CreateUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", });
     internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(74);
+      getDescriptor().getMessageType(77);
     internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_DeleteUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", });
     internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(75);
+      getDescriptor().getMessageType(78);
     internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_AddDataToUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", "ZippedData", });
     internal_static_ondewo_s2t_TrainUserLanguageModelRequest_descriptor =
-      getDescriptor().getMessageType(76);
+      getDescriptor().getMessageType(79);
     internal_static_ondewo_s2t_TrainUserLanguageModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_TrainUserLanguageModelRequest_descriptor,
         new java.lang.String[] { "LanguageModelName", "Order", });
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_descriptor =
-      getDescriptor().getMessageType(77);
+      getDescriptor().getMessageType(80);
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tNormalizationPipelinesRequest_descriptor,
         new java.lang.String[] { "Language", });
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_descriptor =
-      getDescriptor().getMessageType(78);
+      getDescriptor().getMessageType(81);
     internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ondewo_s2t_ListS2tNormalizationPipelinesResponse_descriptor,
